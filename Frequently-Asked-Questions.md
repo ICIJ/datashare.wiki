@@ -1,4 +1,5 @@
-Which operating system do you use? Click on the following OS you use to access their specific FAQ:
+Which operating system do you use? 
+Please click on the OS you use to access their specific FAQ:
 - Mac
 - Windows
 - Linux
