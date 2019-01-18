@@ -1,6 +1,6 @@
-Please find here our User Guide and FAQ [in our Gitbook here](https://icij.gitbook.io/datashare/).
+Please find Datashare's User Guide and FAQ [in our Gitbook here](https://icij.gitbook.io/datashare/).
 
-If you want to report a bug, please contribute [in our GitHub here](https://github.com/ICIJ/datashare/issues) detailing your logs. 
+To report a bug, please contribute [in our GitHub here](https://github.com/ICIJ/datashare/issues) detailing your logs.
 
 Or write to datashare@icij.org detailing:
 - your Operating System (Mac, Windows or Linux) 
