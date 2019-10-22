@@ -13,6 +13,7 @@ curl localhost:8080/api/batch/search
 Retrieve the batch search with the given id
 
 **Parameter** batchId
+
 **Return** 200 and the batch search
 
 Example :
