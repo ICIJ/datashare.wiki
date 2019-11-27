@@ -1,63 +1,72 @@
 Generated with https://github.com/ICIJ/fluent-http-apigen
-- [Get /api/batch/search](#get__api_batch_search)
-- [Get /api/batch/search/:batchid](#get__api_batch_search__batchid)
-- [Options /api/batch/search](#options__api_batch_search)
-- [Options /api/batch/search/:batchid](#options__api_batch_search__batchid)
-- [Delete /api/batch/search/:batchid](#delete__api_batch_search__batchid)
-- [Patch /api/batch/search/:batchid](#patch__api_batch_search__batchid)
-- [Post /api/batch/search/:project](#post__api_batch_search__project)
-- [Post /api/batch/search/result/:batchid](#post__api_batch_search_result__batchid)
-- [Get /api/batch/search/result/csv/:batchid](#get__api_batch_search_result_csv__batchid)
-- [Delete /api/batch/search](#delete__api_batch_search)
-- [Get /api/config](#get__api_config)
-- [Patch /api/config](#patch__api_config)
-- [Get /api/:project/documents/src/:id?routing=:routing](#get__api__project_documents_src__id?routing=_routing)
-- [Post /api/:project/documents/batchUpdate/star](#post__api__project_documents_batchupdate_star)
-- [Post /api/:project/documents/batchUpdate/unstar](#post__api__project_documents_batchupdate_unstar)
-- [Get /api/:project/documents/starred](#get__api__project_documents_starred)
-- [Options /api/:project/documents/tags/:docId](#options__api__project_documents_tags__docid)
-- [Put /api/:project/documents/tags/:docId?routing=:routing](#put__api__project_documents_tags__docid?routing=_routing)
-- [Get /api/:project/documents/tags/:docId](#get__api__project_documents_tags__docid)
-- [Post /api/:projectId/documents/batchUpdate/tag](#post__api__projectid_documents_batchupdate_tag)
-- [Post /api/:project/documents/batchUpdate/untag](#post__api__project_documents_batchupdate_untag)
-- [Options /api/:project/documents/untag/:docId](#options__api__project_documents_untag__docid)
-- [Put /api/:project/documents/untag/:docId?routing=:routing](#put__api__project_documents_untag__docid?routing=_routing)
-- [Get /api/documents/starred](#get__api_documents_starred)
-- [Options /api/documents/star/:docId](#options__api_documents_star__docid)
-- [Put /api/documents/star/:docId](#put__api_documents_star__docid)
-- [Options /api/documents/unstar/:docId](#options__api_documents_unstar__docid)
-- [Put /api/documents/unstar/:docId](#put__api_documents_unstar__docid)
-- [Put /api/index/:index](#put__api_index__index)
-- [Options /api/index/:index](#options__api_index__index)
-- [Post /api/index/search/:index/:path:](#post__api_index_search__index__path_)
-- [Get /api/index/search/:index/:path:](#get__api_index_search__index__path_)
-- [Head /api/index/search/:index/:path:](#head__api_index_search__index__path_)
-- [Options /api/index/search/:index/:path:](#options__api_index_search__index__path_)
-- [Get /api/:project/namedEntities/:id?routing=:documentId](#get__api__project_namedentities__id?routing=_documentid)
-- [Options /api/:project/namedEntities/hide/:mentionNorm](#options__api__project_namedentities_hide__mentionnorm)
-- [Put /api/:project/namedEntities/hide/:mentionNorm](#put__api__project_namedentities_hide__mentionnorm)
-- [Post /ner/findNames/:pipeline](#post__ner_findnames__pipeline)
-- [Get /api/project/:id](#get__api_project__id)
-- [Get /api/project/isDownloadAllowed/:id](#get__api_project_isdownloadallowed__id)
-- [Options /api/project/:id](#options__api_project__id)
-- [Delete /api/project/:id](#delete__api_project__id)
-- [Get /config](#get__config)
-- [Get /version](#get__version)
-- [Get /api/task/all](#get__api_task_all)
-- [Get /api/task/:name](#get__api_task__name)
-- [Post /api/task/batchUpdate/index](#post__api_task_batchupdate_index)
-- [Post /api/task/batchUpdate/index/file](#post__api_task_batchupdate_index_file)
-- [Post /api/task/batchUpdate/index/:filePath:](#post__api_task_batchupdate_index__filepath_)
-- [Post /api/task/batchUpdate/scan/:filePath:](#post__api_task_batchupdate_scan__filepath_)
-- [Post /api/task/clean](#post__api_task_clean)
-- [Post /api/task/batchSearch](#post__api_task_batchsearch)
-- [Put /api/task/stop/:taskId:](#put__api_task_stop__taskid_)
-- [Put /api/task/stopAll](#put__api_task_stopall)
-- [Post /api/task/findNames/:pipeline](#post__api_task_findnames__pipeline)
+# Table of Content
+- [/api/batch](#/api/batch)
+  - [Get /api/batch/search](#get__api_batch_search)
+  - [Get /api/batch/search/:batchid](#get__api_batch_search__batchid)
+  - [Options /api/batch/search](#options__api_batch_search)
+  - [Options /api/batch/search/:batchid](#options__api_batch_search__batchid)
+  - [Delete /api/batch/search/:batchid](#delete__api_batch_search__batchid)
+  - [Patch /api/batch/search/:batchid](#patch__api_batch_search__batchid)
+  - [Post /api/batch/search/:project](#post__api_batch_search__project)
+  - [Post /api/batch/search/result/:batchid](#post__api_batch_search_result__batchid)
+  - [Get /api/batch/search/result/csv/:batchid](#get__api_batch_search_result_csv__batchid)
+  - [Delete /api/batch/search](#delete__api_batch_search)
+- [/api](#/api)
+  - [Get /api/config](#get__api_config)
+  - [Patch /api/config](#patch__api_config)
+- [/api](#/api)
+  - [Get /api/:project/documents/src/:id?routing=:routing](#get__api__project_documents_src__id?routing=_routing)
+  - [Post /api/:project/documents/batchUpdate/star](#post__api__project_documents_batchupdate_star)
+  - [Post /api/:project/documents/batchUpdate/unstar](#post__api__project_documents_batchupdate_unstar)
+  - [Get /api/:project/documents/starred](#get__api__project_documents_starred)
+  - [Options /api/:project/documents/tags/:docId](#options__api__project_documents_tags__docid)
+  - [Put /api/:project/documents/tags/:docId?routing=:routing](#put__api__project_documents_tags__docid?routing=_routing)
+  - [Get /api/:project/documents/tags/:docId](#get__api__project_documents_tags__docid)
+  - [Post /api/:projectId/documents/batchUpdate/tag](#post__api__projectid_documents_batchupdate_tag)
+  - [Post /api/:project/documents/batchUpdate/untag](#post__api__project_documents_batchupdate_untag)
+  - [Options /api/:project/documents/untag/:docId](#options__api__project_documents_untag__docid)
+  - [Put /api/:project/documents/untag/:docId?routing=:routing](#put__api__project_documents_untag__docid?routing=_routing)
+  - [Get /api/documents/starred](#get__api_documents_starred)
+  - [Options /api/documents/star/:docId](#options__api_documents_star__docid)
+  - [Put /api/documents/star/:docId](#put__api_documents_star__docid)
+  - [Options /api/documents/unstar/:docId](#options__api_documents_unstar__docid)
+  - [Put /api/documents/unstar/:docId](#put__api_documents_unstar__docid)
+- [/api/index](#/api/index)
+  - [Put /api/index/:index](#put__api_index__index)
+  - [Options /api/index/:index](#options__api_index__index)
+  - [Post /api/index/search/:index/:path:](#post__api_index_search__index__path_)
+  - [Get /api/index/search/:index/:path:](#get__api_index_search__index__path_)
+  - [Head /api/index/search/:index/:path:](#head__api_index_search__index__path_)
+  - [Options /api/index/search/:index/:path:](#options__api_index_search__index__path_)
+- [/api](#/api)
+  - [Get /api/:project/namedEntities/:id?routing=:documentId](#get__api__project_namedentities__id?routing=_documentid)
+  - [Options /api/:project/namedEntities/hide/:mentionNorm](#options__api__project_namedentities_hide__mentionnorm)
+  - [Put /api/:project/namedEntities/hide/:mentionNorm](#put__api__project_namedentities_hide__mentionnorm)
+- [/ner](#/ner)
+  - [Post /ner/findNames/:pipeline](#post__ner_findnames__pipeline)
+- [/api/project](#/api/project)
+  - [Get /api/project/:id](#get__api_project__id)
+  - [Get /api/project/isDownloadAllowed/:id](#get__api_project_isdownloadallowed__id)
+  - [Options /api/project/:id](#options__api_project__id)
+  - [Delete /api/project/:id](#delete__api_project__id)
+- [/](#/)
+  - [Get /config](#get__config)
+  - [Get /version](#get__version)
+- [/api/task](#/api/task)
+  - [Get /api/task/all](#get__api_task_all)
+  - [Get /api/task/:name](#get__api_task__name)
+  - [Post /api/task/batchUpdate/index](#post__api_task_batchupdate_index)
+  - [Post /api/task/batchUpdate/index/file](#post__api_task_batchupdate_index_file)
+  - [Post /api/task/batchUpdate/index/:filePath:](#post__api_task_batchupdate_index__filepath_)
+  - [Post /api/task/batchUpdate/scan/:filePath:](#post__api_task_batchupdate_scan__filepath_)
+  - [Post /api/task/clean](#post__api_task_clean)
+  - [Post /api/task/batchSearch](#post__api_task_batchsearch)
+  - [Put /api/task/stop/:taskId:](#put__api_task_stop__taskid_)
+  - [Put /api/task/stopAll](#put__api_task_stopall)
+  - [Post /api/task/findNames/:pipeline](#post__api_task_findnames__pipeline)
 
 
-
-
+# <a name="/api/batch"></a>/api/batch
 ## <a name="get__api_batch_search"></a> Get /api/batch/search
 Retrieve the batch search list for the user issuing the request.
 
@@ -66,7 +75,7 @@ Retrieve the batch search list for the user issuing the request.
 Example :
 ```
 curl localhost:8080/api/batch/search 
-[{"uuid":"f74432db-9ae8-401d-977c-5c44a124f2c8","published":true,"project":{"name":"apigen-datashare","sourcePath":"file:///vault/apigen-datashare","id":"apigen-datashare"},"name":"test1","description":"desc 1","queries":{"Skype":0,"Trump":0},"state":"SUCCESS","user":{"id":"apigen"},"date":"2019-10-15T15:41:18.634+0000","fileTypes":[],"paths":[],"fuzziness":0,"phraseMatches":true,"nbResults":0,"errorMessage":null},{"uuid":"b7bee2d8-5ede-4c56-8b69-987629742146","published":true,"project":{"name":"apigen-datashare","sourcePath":"file:///vault/apigen-datashare","id":"apigen-datashare"},"name":"search1","description":"desc 1","queries":{"Skype":0,"Trump":0},"state":"SUCCESS","user":{"id":"apigen"},"date":"2019-10-15T14:01:21.008+0000","fileTypes":[],"paths":[],"fuzziness":0,"phraseMatches":true,"nbResults":0,"errorMessage":null}]
+[]
 ```
 ## <a name="get__api_batch_search__batchid"></a> Get /api/batch/search/:batchid
 Retrieve the batch search with the given id
@@ -77,7 +86,7 @@ Retrieve the batch search with the given id
 Example :
 ```
 curl localhost:8080/api/batch/search/b7bee2d8-5ede-4c56-8b69-987629742146 
-{"uuid":"b7bee2d8-5ede-4c56-8b69-987629742146","published":true,"project":{"name":"apigen-datashare","sourcePath":"file:///vault/apigen-datashare","id":"apigen-datashare"},"name":"search1","description":"desc 1","queries":{"Skype":0,"Trump":0},"state":"SUCCESS","user":{"id":"apigen"},"date":"2019-10-15T14:01:21.008+0000","fileTypes":[],"paths":[],"fuzziness":0,"phraseMatches":true,"nbResults":0,"errorMessage":null}
+{"error":"java.lang.IndexOutOfBoundsException: Index: 0, Size: 0"}
 ```
 ## <a name="options__api_batch_search"></a> Options /api/batch/search
 preflight request
@@ -98,12 +107,15 @@ Returns 204 (No Content) if rows have been removed and 404 if nothing has been d
 Example :
 ```
 curl -i -XDELETE localhost:8080/api/batch/search/f74432db-9ae8-401d-977c-5c44a124f2c8
-HTTP/1.1 204 No Content
+HTTP/1.1 404 Not Found
 Access-Control-Allow-Origin: *
-Content-Length: 0
+Content-Type: application/json;charset=UTF-8
+ETag: b71633c3c6c82e3d187d0ef9cde9ad65
+Content-Length: 12
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:35:59 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:59:24 GMT; max-age=2147483647
 
+{"error":""}
 ```
 
 ## <a name="patch__api_batch_search__batchid"></a> Patch /api/batch/search/:batchid
@@ -123,7 +135,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: b71633c3c6c82e3d187d0ef9cde9ad65
 Content-Length: 12
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:35:59 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:59:24 GMT; max-age=2147483647
 
 {"error":""}
 ```
@@ -188,7 +200,7 @@ If from/size are not given their default values are 0, meaning that all the resu
 Example :
 ```
 curl -XPOST localhost:8080/api/batch/search/result/b7bee2d8-5ede-4c56-8b69-987629742146 -d "{\"from\":0, \"size\": 2}"
-[{"query":"Skype","documentId":"bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f","rootId":"bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f","documentName":"doc1.txt","contentType":"text/plain","contentLength":854,"creationDate":null,"documentNumber":0},{"query":"Trump","documentId":"bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f","rootId":"bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f","documentName":"doc1.txt","contentType":"text/plain","contentLength":854,"creationDate":null,"documentNumber":0}]
+[]
 ```
 ## <a name="get__api_batch_search_result_csv__batchid"></a> Get /api/batch/search/result/csv/:batchid
 Retrieve the results of a batch search as a CSV file.
@@ -219,8 +231,9 @@ Returns 204 (No Content) if rows have been removed and 404 if nothing has been d
 Example :
 ```
 curl -XDELETE localhost:8080/api/batch/search
-
+{"error":""}
 ```
+# <a name="/api"></a>/api
 ## <a name="get__api_config"></a> Get /api/config
 gets the private datashare configuration with user's information
 
@@ -232,12 +245,12 @@ curl -i localhost:8080/api/config
 HTTP/1.1 200 OK
 Access-Control-Allow-Origin: *
 Content-Type: application/json;charset=UTF-8
-ETag: 48cd4b6dfda5871596cc349a86375f82
-Content-Length: 620
+ETag: a236163de69cbe2f888fb500a73dfc1a
+Content-Length: 632
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:35:59 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:59:24 GMT; max-age=2147483647
 
-{"parserParallelism":"1","oauthAuthorizeUrl":"http://xemx:3001/oauth/authorize","dataSourceUrl":"jdbc:sqlite:file:/home/dev/src/datashare/doc/apigen/apigen.db","cors":"*","oauthTokenUrl":"http://xemx:3001/oauth/token","defaultUserName":"apigen","dataDir":"doc/apigen/docs","parallelism":"8","protectedUriPrefix":"/api/","tcpListenPort":"8080","mode":"LOCAL","queueName":"extract:queue","oauthApiUrl":"http://xemx:3001/api/v1/me.json","userProjects":["apigen-datashare"],"clusterName":"datashare","stages":"SCAN,INDEX,NLP","nlpParallelism":"1","defaultProject":"apigen-datashare","ocr":"true","sessionTtlSeconds":"43200"}
+{"parserParallelism":"1","oauthAuthorizeUrl":"http://xemx:3001/oauth/authorize","dataSourceUrl":"jdbc:sqlite:file:/home/dev/src/datashare/doc/apigen/apigen.db","cors":"*","oauthTokenUrl":"http://xemx:3001/oauth/token","defaultUserName":"apigen","dataDir":"doc/apigen/docs","parallelism":"8","foo":"bar","protectedUriPrefix":"/api/","tcpListenPort":"8080","mode":"LOCAL","queueName":"extract:queue","oauthApiUrl":"http://xemx:3001/api/v1/me.json","userProjects":["apigen-datashare"],"clusterName":"datashare","stages":"SCAN,INDEX,NLP","nlpParallelism":"1","defaultProject":"apigen-datashare","ocr":"true","sessionTtlSeconds":"43200"}
 ```
 ## <a name="patch__api_config"></a> Patch /api/config
 update the datashare configuration with provided body. It will save the configuration on disk.
@@ -263,10 +276,11 @@ Content-Type: application/json;charset=UTF-8
 ETag: b71633c3c6c82e3d187d0ef9cde9ad65
 Content-Length: 12
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:35:59 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:59:24 GMT; max-age=2147483647
 
 {"error":""}
 ```
+# <a name="/api"></a>/api
 ## <a name="get__api__project_documents_src__id?routing=_routing"></a> Get /api/:project/documents/src/:id?routing=:routing
 Returns the file from the index with the index id and the root document (if embedded document).
 
@@ -292,7 +306,7 @@ Content-Type: text/plain
 ETag: 8f1cdb75be4a54bfc6bcfe8be5a2c6f4
 Content-Length: 854
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:35:59 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:59:24 GMT; max-age=2147483647
 
 This is an embedded doc test on behalf of our client 'Skype Ltd.'.
 
@@ -323,7 +337,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: c4ca4238a0b923820dcc509a6f75849b
 Content-Length: 1
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:35:59 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:59:24 GMT; max-age=2147483647
 
 1
 ```
@@ -345,7 +359,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: c4ca4238a0b923820dcc509a6f75849b
 Content-Length: 1
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:35:59 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:59:24 GMT; max-age=2147483647
 
 1
 ```
@@ -366,7 +380,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: d751713988987e9331980363e24189ce
 Content-Length: 2
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:35:59 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:59:24 GMT; max-age=2147483647
 
 []
 ```
@@ -398,7 +412,7 @@ Gets all the tags from a document with the user and timestamp.
 Example :
 ```
 curl  http://localhost:8080/api/apigen-datashare/documents/tags/bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f
-[]
+[{"label":"bar","creationDate":"2019-11-27T17:21:52.864+0000","user":{"id":"apigen"}},{"label":"foo","creationDate":"2019-11-27T17:21:52.864+0000","user":{"id":"apigen"}}]
 ```
 ## <a name="post__api__projectid_documents_batchupdate_tag"></a> Post /api/:projectId/documents/batchUpdate/tag
 Group tag the documents. The document id list and the tag list are passed in the request body.
@@ -416,7 +430,7 @@ HTTP/1.1 200 OK
 Access-Control-Allow-Origin: *
 Content-Length: 0
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:35:59 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:59:25 GMT; max-age=2147483647
 
 ```
 ## <a name="post__api__project_documents_batchupdate_untag"></a> Post /api/:project/documents/batchUpdate/untag
@@ -437,7 +451,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: b71633c3c6c82e3d187d0ef9cde9ad65
 Content-Length: 12
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:36:00 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:59:25 GMT; max-age=2147483647
 
 {"error":""}
 ```
@@ -502,6 +516,7 @@ Star the document with id docId
 curl localhost:8080/api/document/unstar/bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f
 {"error":""}
 ```
+# <a name="/api/index"></a>/api/index
 ## <a name="put__api_index__index"></a> Put /api/index/:index
 Create the index for the current user if it doesn't exist.
 
@@ -514,7 +529,7 @@ HTTP/1.1 200 OK
 Access-Control-Allow-Origin: *
 Content-Length: 0
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:36:00 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:59:25 GMT; max-age=2147483647
 
 ```
 ## <a name="options__api_index__index"></a> Options /api/index/:index
@@ -564,6 +579,7 @@ Prefligth option request
 * **Parameter** index
 * **Parameter** path
 * **Return** 200
+# <a name="/api"></a>/api
 ## <a name="get__api__project_namedentities__id?routing=_documentid"></a> Get /api/:project/namedEntities/:id?routing=:documentId
 Returns the named entity with given id and document id.
 
@@ -596,10 +612,11 @@ Content-Type: application/json;charset=UTF-8
 ETag: b71633c3c6c82e3d187d0ef9cde9ad65
 Content-Length: 12
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:36:00 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:59:25 GMT; max-age=2147483647
 
 {"error":""}
 ```
+# <a name="/ner"></a>/ner
 ## <a name="post__ner_findnames__pipeline"></a> Post /ner/findNames/:pipeline
 When datashare is launched in NER mode (without index) it exposes a name finding HTTP API. The text is sent with the HTTP body.
 
@@ -612,6 +629,7 @@ Example :
 curl -XPOST http://dsenv:8080/ner/findNames/CORENLP -d "Please find attached a PDF copy of the advance tax clearance obtained for our client"
 {"error":""}
 ```
+# <a name="/api/project"></a>/api/project
 ## <a name="get__api_project__id"></a> Get /api/project/:id
 Gets the project information for the given project id.
 
@@ -668,9 +686,10 @@ Content-Type: application/json;charset=UTF-8
 ETag: b71633c3c6c82e3d187d0ef9cde9ad65
 Content-Length: 12
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:36:00 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:59:25 GMT; max-age=2147483647
 
 ```
+# <a name="/"></a>/
 ## <a name="get__config"></a> Get /config
 gets the public (i.e. without user's information) datashare configuration parameters.
 
@@ -685,7 +704,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: 78151819fa9c21122558901fde85b8ed
 Content-Length: 596
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:36:00 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:59:25 GMT; max-age=2147483647
 
 {"parserParallelism":"1","oauthAuthorizeUrl":"http://xemx:3001/oauth/authorize","dataSourceUrl":"jdbc:sqlite:file:/home/dev/src/datashare/doc/apigen/apigen.db","cors":"*","oauthTokenUrl":"http://xemx:3001/oauth/token","defaultUserName":"apigen","dataDir":"doc/apigen/docs","parallelism":"8","foo":"bar","protectedUriPrefix":"/api/","tcpListenPort":"8080","mode":"LOCAL","queueName":"extract:queue","oauthApiUrl":"http://xemx:3001/api/v1/me.json","clusterName":"datashare","stages":"SCAN,INDEX,NLP","nlpParallelism":"1","defaultProject":"apigen-datashare","ocr":"true","sessionTtlSeconds":"43200"}
 ```
@@ -703,10 +722,11 @@ Content-Type: application/json;charset=UTF-8
 ETag: 10fe8c5edbf31faac4c13a36b7a6b73a
 Content-Length: 755
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:36:00 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 15-Dec-2087 20:59:25 GMT; max-age=2147483647
 
 {"git.build.user.email":"bthomas@icij.org","git.build.host":"dev","git.dirty":"false","git.remote.origin.url":"git@github.com:ICIJ/datashare.git","git.closest.tag.name":"","git.commit.id.describe-short":"01a5fac","git.commit.user.email":"bthomas@icij.org","git.commit.time":"2019-11-27T09:04:04+0000","git.commit.message.full":"[#310] adds doc for PATCH","git.build.version":"4.21.8","git.commit.message.short":"[#310] adds doc for PATCH","git.commit.id.abbrev":"01a5fac","git.branch":"master","git.build.user.name":"Bruno Thomas","git.closest.tag.commit.count":"","git.commit.id.describe":"01a5fac","git.commit.id":"01a5faca75eab7f9836f27684cdc643d130ea1a8","git.tags":"","git.build.time":"2019-11-27T09:04:15+0000","git.commit.user.name":"Bruno Thomas"}
 ```
+# <a name="/api/task"></a>/api/task
 ## <a name="get__api_task_all"></a> Get /api/task/all
 gets all the user tasks
 
@@ -715,7 +735,7 @@ gets all the user tasks
 Example :
 ```
 curl localhost:8080/api/task/all
-[]
+[{"name":"org.icij.datashare.tasks.BatchSearchRunner@5b44eaf5","state":"DONE","progress":1.0}]
 ```
 ## <a name="get__api_task__name"></a> Get /api/task/:name
 gets one task with its id
@@ -788,7 +808,7 @@ Run batch searches
 Example :
 ```
 curl -XPOST localhost:8080/api/task/batchSearch
-{"name":"org.icij.datashare.tasks.BatchSearchRunner@5b44eaf5","state":"RUNNING","progress":0.0}
+{"name":"org.icij.datashare.tasks.BatchSearchRunner@2b0ba784","state":"RUNNING","progress":0.0}
 ```
 ## <a name="put__api_task_stop__taskid_"></a> Put /api/task/stop/:taskId:
 Cancels the task with the given name. It answers 200 with the cancellation status `true|false`
