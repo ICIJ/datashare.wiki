@@ -47,7 +47,7 @@ Generated with https://github.com/ICIJ/fluent-http-apigen
 - [/ner](#/ner)
   - [Post /ner/findNames/:pipeline](#post__ner_findnames__pipeline)
 - [/api](#/api)
-  - [Get /api/:project/notes/:url:](#get__api__project_notes__url_)
+  - [Get /api/:project/notes/:path:](#get__api__project_notes__path_)
 - [/api/project](#/api/project)
   - [Get /api/project/:id](#get__api_project__id)
   - [Get /api/project/isDownloadAllowed/:id](#get__api_project_isdownloadallowed__id)
@@ -118,7 +118,7 @@ HTTP/1.1 204 No Content
 Access-Control-Allow-Origin: *
 Content-Length: 0
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 17:07:00 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 20:08:06 GMT; max-age=2147483647
 
 ```
 
@@ -139,7 +139,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: b71633c3c6c82e3d187d0ef9cde9ad65
 Content-Length: 12
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 17:07:00 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 20:08:06 GMT; max-age=2147483647
 
 {"error":""}
 ```
@@ -252,7 +252,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: 3a33bc1b576eabcf21213ade0f04a4b8
 Content-Length: 805
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 17:07:01 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 20:08:06 GMT; max-age=2147483647
 
 {"parserParallelism":"1","cors":"*","dataDir":"doc/apigen/docs","parallelism":"8","backHost":"http://localhost:8888","protectedUriPrefix":"/api/","mode":"LOCAL","previewHost":"http://localhost:5000","userProjects":["apigen-datashare"],"clusterName":"datashare","nlpParallelism":"1","defaultProject":"apigen-datashare","scrollSize":"1000","ocr":"true","oauthAuthorizeUrl":"http://xemx:3001/oauth/authorize","dataSourceUrl":"jdbc:sqlite:file:/home/dev/src/datashare/doc/apigen/apigen.db","oauthTokenUrl":"http://xemx:3001/oauth/token","defaultUserName":"apigen","frontHost":"http://localhost:9999","tcpListenPort":"8080","queueName":"extract:queue","oauthApiUrl":"http://xemx:3001/api/v1/me.json","stages":"SCAN,SCANIDX,DEDUPLICATE,FILTER,INDEX,NLP","filterSet":"extract:filter","sessionTtlSeconds":"43200"}
 ```
@@ -287,7 +287,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: b71633c3c6c82e3d187d0ef9cde9ad65
 Content-Length: 12
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 17:07:01 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 20:08:06 GMT; max-age=2147483647
 
 {"error":""}
 ```
@@ -317,7 +317,7 @@ Content-Type: text/plain
 ETag: 8f1cdb75be4a54bfc6bcfe8be5a2c6f4
 Content-Length: 854
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 17:07:01 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 20:08:06 GMT; max-age=2147483647
 
 This is an embedded doc test on behalf of our client 'Skype Ltd.'.
 
@@ -348,7 +348,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: c4ca4238a0b923820dcc509a6f75849b
 Content-Length: 1
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 17:07:01 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 20:08:06 GMT; max-age=2147483647
 
 1
 ```
@@ -370,7 +370,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: c4ca4238a0b923820dcc509a6f75849b
 Content-Length: 1
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 17:07:01 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 20:08:06 GMT; max-age=2147483647
 
 1
 ```
@@ -391,7 +391,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: d751713988987e9331980363e24189ce
 Content-Length: 2
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 17:07:01 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 20:08:06 GMT; max-age=2147483647
 
 []
 ```
@@ -413,7 +413,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: d751713988987e9331980363e24189ce
 Content-Length: 2
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 17:07:01 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 20:08:06 GMT; max-age=2147483647
 
 []
 ```
@@ -463,7 +463,7 @@ HTTP/1.1 200 OK
 Access-Control-Allow-Origin: *
 Content-Length: 0
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 17:07:01 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 20:08:07 GMT; max-age=2147483647
 
 ```
 ## <a name="post__api__project_documents_batchupdate_untag"></a> Post /api/:project/documents/batchUpdate/untag
@@ -484,7 +484,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: b71633c3c6c82e3d187d0ef9cde9ad65
 Content-Length: 12
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 17:07:01 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 20:08:07 GMT; max-age=2147483647
 
 {"error":""}
 ```
@@ -562,7 +562,7 @@ HTTP/1.1 200 OK
 Access-Control-Allow-Origin: *
 Content-Length: 0
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 17:07:01 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 20:08:07 GMT; max-age=2147483647
 
 ```
 ## <a name="options__api_index__index"></a> Options /api/index/:index
@@ -645,7 +645,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: b71633c3c6c82e3d187d0ef9cde9ad65
 Content-Length: 12
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 17:07:01 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 20:08:07 GMT; max-age=2147483647
 
 {"error":""}
 ```
@@ -663,19 +663,39 @@ curl -XPOST http://dsenv:8080/ner/findNames/CORENLP -d "Please find attached a P
 [{"category":"PERSON","mention":"John Doe","offset":85,"documentId":"inline","rootDocument":"inline","extractor":"CORENLP","extractorLanguage":"ENGLISH","mentionNorm":"john doe","id":"0f3d791ebfdb2e5ff8f496f7ea7a209831d468732e7237795df9036cf4f7e30565dac54a515f03e75a93e5beb390ec3c","partsOfSpeech":null,"hidden":false}]
 ```
 # <a name="/api"></a>/api
-## <a name="get__api__project_notes__url_"></a> Get /api/:project/notes/:url:
-Gets the list of notes for a project and an url
+## <a name="get__api__project_notes__path_"></a> Get /api/:project/notes/:path:
+Gets the list of notes for a project and a document path.
+
+if we have on disk:
+
+```
+/a/b/doc1
+/a/c/doc2
+/d/doc3
+```
+
+And in database
+
+projectId | path | note | variant
+--- | --- | --- | ---
+p1 | a | note A | info
+p1 | a/b | note B | danger
+
+then :
+- `GET /api/p1/notes/a/b/doc1` will return note A and B
+- `GET /api/p1/notes/a/c/doc2` will return note A
+- `GET /api/p1/notes/d/doc3` will return an empty list
 
 If the user doesn't have access to the project she gets a 403 Forbidden
 
 * **Parameter** project the project the note belongs to
-* **Parameter** pathPrefix the path prefix matching the notes
+* **Parameter** documentPath the document path
 * **Parameter** context HTTP context containing the user
-* **Return** list of Note
+* **Return** list of Note that match the document path
 
 Example:
 ```
-curl localhost:8080/api/apigen-datashare/notes/path/to/note
+curl localhost:8080/api/apigen-datashare/notes/path/to/note/for/doc.txt
 [{"project":{"name":"apigen-datashare","sourcePath":"file:///vault/apigen-datashare","id":"apigen-datashare"},"note":"this is a note","path":"file:///home/dev/src/datashare/path/to/note","variant":"info"}]
 ```
 # <a name="/api/project"></a>/api/project
@@ -707,7 +727,7 @@ HTTP/1.1 200 OK
 Access-Control-Allow-Origin: *
 Content-Length: 0
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 17:07:08 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 20:08:14 GMT; max-age=2147483647
 
 ```
 Example :
@@ -719,7 +739,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: b71633c3c6c82e3d187d0ef9cde9ad65
 Content-Length: 12
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 17:07:08 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 20:08:14 GMT; max-age=2147483647
 
 {"error":""}
 ```
@@ -748,7 +768,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: b71633c3c6c82e3d187d0ef9cde9ad65
 Content-Length: 12
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 17:07:08 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 20:08:14 GMT; max-age=2147483647
 
 ```
 # <a name="/"></a>/
@@ -766,7 +786,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: 1fcf798216499013d43fb9357412ac6f
 Content-Length: 781
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 17:07:08 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 20:08:14 GMT; max-age=2147483647
 
 {"parserParallelism":"1","oauthAuthorizeUrl":"http://xemx:3001/oauth/authorize","dataSourceUrl":"jdbc:sqlite:file:/home/dev/src/datashare/doc/apigen/apigen.db","cors":"*","oauthTokenUrl":"http://xemx:3001/oauth/token","defaultUserName":"apigen","dataDir":"doc/apigen/docs","parallelism":"8","foo":"bar","frontHost":"http://localhost:9999","backHost":"http://localhost:8888","protectedUriPrefix":"/api/","tcpListenPort":"8080","mode":"LOCAL","queueName":"extract:queue","previewHost":"http://localhost:5000","oauthApiUrl":"http://xemx:3001/api/v1/me.json","clusterName":"datashare","stages":"SCAN,SCANIDX,DEDUPLICATE,FILTER,INDEX,NLP","nlpParallelism":"1","defaultProject":"apigen-datashare","filterSet":"extract:filter","scrollSize":"1000","ocr":"true","sessionTtlSeconds":"43200"}
 ```
@@ -781,12 +801,12 @@ curl -i localhost:8080/version
 HTTP/1.1 200 OK
 Access-Control-Allow-Origin: *
 Content-Type: application/json;charset=UTF-8
-ETag: fd16c504a84985673cc4cb178fd8f796
-Content-Length: 790
+ETag: 6e429647c38861008fbef74659f1899e
+Content-Length: 785
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 17:07:08 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 20:08:14 GMT; max-age=2147483647
 
-{"git.build.user.email":"bthomas@icij.org","git.build.host":"dev","git.dirty":"true","git.remote.origin.url":"git@github.com:ICIJ/datashare.git","git.closest.tag.name":"","git.commit.id.describe-short":"bf35f1d-dirty","git.commit.user.email":"bthomas@icij.org","git.commit.time":"2020-01-03T13:21:50+0000","git.commit.message.full":"[#322][db] updates enum in lower case","git.build.version":"4.24.1","git.commit.message.short":"[#322][db] updates enum in lower case","git.commit.id.abbrev":"bf35f1d","git.branch":"master","git.build.user.name":"Bruno Thomas","git.closest.tag.commit.count":"","git.commit.id.describe":"bf35f1d-dirty","git.commit.id":"bf35f1d9927c5d0daebd9c77db17436df016cd58","git.tags":"","git.build.time":"2020-01-03T13:45:44+0000","git.commit.user.name":"Bruno Thomas"}
+{"git.build.user.email":"bthomas@icij.org","git.build.host":"dev","git.dirty":"false","git.remote.origin.url":"git@github.com:ICIJ/datashare.git","git.closest.tag.name":"","git.commit.id.describe-short":"5bd24e4","git.commit.user.email":"bthomas@icij.org","git.commit.time":"2020-01-03T16:51:46+0000","git.commit.message.full":"[#322][db] fixes path reversed condition","git.build.version":"4.24.1","git.commit.message.short":"[#322][db] fixes path reversed condition","git.commit.id.abbrev":"5bd24e4","git.branch":"master","git.build.user.name":"Bruno Thomas","git.closest.tag.commit.count":"","git.commit.id.describe":"5bd24e4","git.commit.id":"5bd24e42181333827fa1399120e0adf144795b72","git.tags":"","git.build.time":"2020-01-03T16:52:23+0000","git.commit.user.name":"Bruno Thomas"}
 ```
 # <a name="/api/task"></a>/api/task
 ## <a name="get__api_task_all"></a> Get /api/task/all
@@ -819,7 +839,7 @@ index files from the queue
 Example :
 ```
 curl -XPOST localhost:8080/api/task/batchUpdate/index -d '{}'
-{"name":"org.icij.datashare.tasks.IndexTask@ad0563","state":"RUNNING","progress":"NaN"}
+{"name":"org.icij.datashare.tasks.IndexTask@99a50eb","state":"RUNNING","progress":"NaN"}
 ```
 ## <a name="post__api_task_batchupdate_index_file"></a> Post /api/task/batchUpdate/index/file
 Indexes files in a directory (with docker, it is the mounted directory that is scanned)
@@ -830,7 +850,7 @@ Indexes files in a directory (with docker, it is the mounted directory that is s
 Example :
 ```
 curl -XPOST localhost:8080/api/task/batchUpdate/index/file -d '{}'
-[{"name":"org.icij.datashare.tasks.ScanTask@7933a89c","state":"RUNNING","progress":-2.0},{"name":"org.icij.datashare.tasks.IndexTask@75ed880f","state":"RUNNING","progress":"Infinity"}]
+[{"name":"org.icij.datashare.tasks.ScanTask@198d0b4","state":"RUNNING","progress":-2.0},{"name":"org.icij.datashare.tasks.IndexTask@4a0df1d1","state":"RUNNING","progress":"Infinity"}]
 ```
 ## <a name="post__api_task_batchupdate_index__filepath_"></a> Post /api/task/batchUpdate/index/:filePath:
 Indexes all files of a directory with the given path.
@@ -870,7 +890,7 @@ Run batch searches
 Example :
 ```
 curl -XPOST localhost:8080/api/task/batchSearch
-{"name":"org.icij.datashare.tasks.BatchSearchRunner@189a2790","state":"RUNNING","progress":0.0}
+{"name":"org.icij.datashare.tasks.BatchSearchRunner@7b6054c","state":"RUNNING","progress":0.0}
 ```
 ## <a name="put__api_task_stop__taskid_"></a> Put /api/task/stop/:taskId:
 Cancels the task with the given name. It answers 200 with the cancellation status `true|false`
@@ -922,7 +942,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: 1f5a894b79daed5b6a03094e6ac958e6
 Content-Length: 16
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 17:07:10 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 21-Jan-2088 20:08:15 GMT; max-age=2147483647
 
 {"uid":"apigen"}
 ```
