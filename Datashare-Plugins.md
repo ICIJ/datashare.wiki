@@ -6,8 +6,9 @@ Since [version 5.6.1](https://github.com/ICIJ/datashare/releases/tag/5.6.1), Ins
 
 <!-- TOC depthFrom:0 depthTo:2 withLinks:1 updateOnSave:1 orderedList:1 -->
 
-1. [Plugins Directory](#plugins-directory)
+1. [Getting started](#getting-started)
 2. [Create your first plugin](#create-your-first-plugin)
+3. [Adding elements to the Datashare user interface](#adding-elements-to-the-datashare-user-interface)
 
 <!-- /TOC -->
 
@@ -80,7 +81,7 @@ document.addEventListener('datashare:ready', ({ detail }) => {
       }
     },
     template: `<div class="text-center bg-info p-2 width-100">
-      It's {{ weekday }}, have a lovely day!
+      It's {{ weekday }}, have a lovely day!
     </div>`
   }
 
