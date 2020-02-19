@@ -7,12 +7,12 @@
 <a href="https://github.com/ICIJ/datashare/wiki/Datashare-API">API
 </p>
 
-1. What is Datashare?
-1. Who uses it?
-1. Where can I ask for help?
-1. Where can I see it in action?
-1. Can I run it on my server?
-1. Can I customize Datashare?
+1. [What is Datashare](#what-is-datashare)
+1. [Who uses it?](#who-uses-it)
+1. [Where can I ask for help?](#where-can-i-ask-for-help)
+1. [Where can I see it in action?](#where-can-i-see-it-in-action)
+1. [Can I run it on my server?](#can-i-run-it-on-my-server)
+1. [Can I customize Datashare?](#can-i-customize-datashare)
 
 ## What is Datashare?
 
