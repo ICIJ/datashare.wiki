@@ -20,7 +20,7 @@ Welcome to Datashare - a self-hosted documents search software. It is a free ope
 
 ## Who uses it?
 
-Datashare is developed by the ICIJ, a collective of investigative journalists. Datashare is build at the top of technologies and methods already tested with investigations like the [Panama Papers](https://www.icij.org/investigations/panama-papers) or the [Luanda Leaks](https://www.icij.org/investigations/luanda-leaks/). Seeing the growing interested for ICIJ's technology, we decided to open source one this key component of our investigations so a single journalist as well as big media organizations could use it on their own documents.
+Datashare is developed by the ICIJ, a collective of investigative journalists. Datashare is build at the top of technologies and methods already tested with investigations like the [Panama Papers](https://www.icij.org/investigations/panama-papers) or the [Luanda Leaks](https://www.icij.org/investigations/luanda-leaks/). Seeing the growing interested for ICIJ's technology, we decided to open source this key component of our investigations so a single journalist as well as big media organizations could use it on their own documents.
 
 Curious to know more about how we use Datashare?
 
