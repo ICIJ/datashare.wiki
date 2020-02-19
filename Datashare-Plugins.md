@@ -4,6 +4,13 @@ What if you want to integrate text translations to Datashare’s interface? Or m
 
 Since [version 5.6.0](https://github.com/ICIJ/datashare/releases/tag/5.6.0), Instead of modifying Datashare directly, you can now isolate your code with a specific set of features and then configure Datashare to use it. Each Datashare user could pick the plugins they need or want, and have a fully customized installation of our search platform.
 
+<!-- TOC depthFrom:0 depthTo:2 withLinks:1 updateOnSave:1 orderedList:1 -->
+
+1. [Plugins Directory](#plugins-directory)
+2. [Create your first plugin](#create-your-first-plugin)
+
+<!-- /TOC -->
+
 ## Plugins Directory
 
 When starting, Datashare can received a `pluginsDir` option, pointing to your plugins' directory. For instance, here we start a one-liner Docker container with Datashare pointing to several volumes in your home dir. The one containing the plugins is called `~/Datashare/plugins`:
