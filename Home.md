@@ -31,7 +31,7 @@ Curious to know more about how we use Datashare?
 
 ## Where can I ask for help?
 
-Datashare's [User Guide](https://icij.gitbook.io/datashare/) and [FAQ](https://icij.gitbook.io/datashare/faq/table-of-contents) are publish on Gitbook. Please refer to the [Support](https://github.com/ICIJ/datashare/wiki/Datashare-Support) page to report any problem installing Datashare. If you're used to Github, you can also [report an issue](https://github.com/ICIJ/datashare/issues) to get in touch quickly with our team.
+Datashare's [User Guide](https://icij.gitbook.io/datashare/) and [FAQ](https://icij.gitbook.io/datashare/faq/table-of-contents) are published on Gitbook. Please refer to the [Support](https://github.com/ICIJ/datashare/wiki/Datashare-Support) page to report any problem installing Datashare. If you're used to Github, you can also [report an issue](https://github.com/ICIJ/datashare/issues) to get in touch quickly with our team.
 
 ## Where can I see it in action?
 
