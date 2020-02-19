@@ -16,7 +16,7 @@
 
 ## What is Datashare?
 
-Welcome to the Datashare - a self-hosted documents search software. It is a free open-source software developed by the [International Consortium of Investigative Journalists](https://www.icij.org) (ICIJ). Initially created to combine multiple [named-entity recognition](https://en.wikipedia.org/wiki/Named-entity_recognition) pipelines, this tool is now a fully-featured search interface to dig into your documents. With the help of several open source ([Extract](https://github.com/icij/extract), Apache Tika, Apache Tesseract, CoreNLP, OpenNLP, Elasticsearch, etc), Datashare can be use on one single personal computer as well as on 100 interconnected servers.
+Welcome to Datashare - a self-hosted documents search software. It is a free open-source software developed by the [International Consortium of Investigative Journalists](https://www.icij.org) (ICIJ). Initially created to combine multiple [named-entity recognition](https://en.wikipedia.org/wiki/Named-entity_recognition) pipelines, this tool is now a fully-featured search interface to dig into your documents. With the help of several open source tools ([Extract](https://github.com/icij/extract), Apache Tika, Apache Tesseract, CoreNLP, OpenNLP, Elasticsearch, etc), Datashare can be used on one single personal computer as well as on 100 interconnected servers.
 
 ## Who uses it?
 
