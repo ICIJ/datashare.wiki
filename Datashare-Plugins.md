@@ -2,7 +2,7 @@ _This is a WIP documentation about Datashare's Plugins, which are not supported 
 
 What if you want to integrate text translations to Datashare’s interface? Or make it display a tweet that you scraped with Twint? Or create a custom form to filter by country? Ask no more: there is plugin for that!
 
-Since [version 5.6.0](https://github.com/ICIJ/datashare/releases/tag/5.6.0), Instead of modifying Datashare directly, you can now isolate your code with a specific set of features and then configure Datashare to use it. Each Datashare user could pick the plugins they need or want, and have a fully customized installation of our search platform.
+Since [version 5.6.1](https://github.com/ICIJ/datashare/releases/tag/5.6.1), Instead of modifying Datashare directly, you can now isolate your code with a specific set of features and then configure Datashare to use it. Each Datashare user could pick the plugins they need or want, and have a fully customized installation of our search platform.
 
 <!-- TOC depthFrom:0 depthTo:2 withLinks:1 updateOnSave:1 orderedList:1 -->
 
@@ -11,7 +11,7 @@ Since [version 5.6.0](https://github.com/ICIJ/datashare/releases/tag/5.6.0), Ins
 
 <!-- /TOC -->
 
-## Plugins Directory
+## Getting started
 
 When starting, Datashare can received a `pluginsDir` option, pointing to your plugins' directory. For instance, here we start a one-liner Docker container with Datashare pointing to several volumes in your home dir. The one containing the plugins is called `~/Datashare/plugins`:
 
@@ -21,7 +21,7 @@ docker run -p 8080:8080 --name datashare --rm \
   -v ~/Datashare/plugins:/home/datashare/plugins \
   -v ~/Datashare/store:/home/datashare/store \
   -v ~/Datashare/es:/home/datashare/es \
-  icij/datashare:5.5.8 \
+  icij/datashare:5.6.1 \
       --mode EMBEDDED \
       -d /home/datashare/data \
       --pluginsDir=/home/datashare/plugins \
@@ -49,3 +49,38 @@ echo "console.log('Welcome to %s', core.config.get('app.name'))" > ~/Datashare/p
 ```
 
 Reload the page, open the console: et voilà :crystal_ball:! Easy, right?
+
+## Adding elements to the Datashare user interface
+
+To allow external developers to add their own components, we added markers in strategic locations of the user interface where a user can define new [Vue Component](https://vuejs.org/v2/guide/components.html). These markers are called "hooks":
+
+| Hooks locations |
+| --- |
+| ![](https://i.imgur.com/jpXt43j.png) <div align="center">Note: You can make all hooks visible by changing the config variables with plugins: `core.config.set('hooksDebug', true)`.</div> |
+
+To register a new component to a hook, use the following method:
+
+```js
+// It's usualy safer to wait for the app to be ready
+document.addEventListener('datashare:ready', ({ detail }) => {
+
+  // Alert is a Vue component meaning it can have computed properties, methods, etc...
+  const Alert = {
+    computed: {
+      weekday () {
+        const today = new Date()
+        return today.toLocaleDateString('en-US', { weekday: 'long' })  
+      }
+    },
+    template: `<div class="text-center bg-info p-2 width-100">
+      It's {{ weekday }}, have a lovely day!
+    </div>`
+  }
+
+  // This is the most important part of this snippet: 
+  // we register the component on the a given `target`
+  // using the core method `registerHook`. 
+  detail.core.registerHook({ target: 'landing.form:before', definition: Alert })
+
+})
+```
