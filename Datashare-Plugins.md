@@ -30,7 +30,7 @@ To inject plugins, Datashare will look for a Node-compatible module in `~/Datash
 * A folder with an index.js file in it.
 ```
 
-Datashare will read the content of each module in the plugins directory to automatically inject them in the user interface. The backend will serve the plugin files. The entrypoint of each plugin (usually the main property of [package.json](https://docs.npmjs.com/files/package.json)) is injected with a <script> tag, right before the closing </body> tag.
+Datashare will read the content of each module in the plugins directory to automatically inject them in the user interface. The backend will serve the plugin files. The entrypoint of each plugin (usually the main property of [package.json](https://docs.npmjs.com/files/package.json)) is injected with a `<script>` tag, right before the closing `</body>` tag.
 
 ## Create your first plugin
 
