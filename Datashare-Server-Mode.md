@@ -38,7 +38,7 @@ It is secure as long as the communication to the server is encrypted (with SSL f
 
 On the server side, you have to provide a user store fro datashare. For now we are using a Redis data store.
 
-So you have to provision users. The password are sha256 hex encoded : 
+So you have to provision users. The passwords are sha256 hex encoded (for example with python) : 
 ```
 $ python
 Python 3.6.9 (default, Jul  3 2019, 15:36:16) 
