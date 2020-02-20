@@ -45,7 +45,8 @@ Python 3.6.9 (default, Jul  3 2019, 15:36:16)
 [GCC 5.4.0 20160609] on linux
 Type "help", "copyright", "credits" or "license" for more information.
 >>> import hashlib
->>> hashlib.sha256(b"bar").hexdigest()                                                                                                                                                                          'fcde2b2edba56bf408601fb721fe9b5c338d10ee429ea04fae5511b68fbf8fb9'
+>>> hashlib.sha256(b"bar").hexdigest()
+'fcde2b2edba56bf408601fb721fe9b5c338d10ee429ea04fae5511b68fbf8fb9'
 ```
 
 Then insert the user like this in Redis:
