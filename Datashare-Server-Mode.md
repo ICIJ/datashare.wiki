@@ -19,42 +19,59 @@ Datashare is launched with `--mode SERVER` and you have to provide :
 
 ```
 docker run -ti ICIJ/datashare:version --mode SERVER \
-    --redisAddress=redis://my.redis-server.org:6379 \
-    --elasticsearchAddress=https://my.elastic-server.org:9200 \
-    --messageBusAddress=my.redis-server.org \
-    --dataSourceUrl=jdbc:postgresql://db-server/ds-database?user=ds-user&password=ds-password \
-    --rootHost=https://my.datashare-server.org
+    --redisAddress redis://my.redis-server.org:6379 \
+    --elasticsearchAddress https://my.elastic-server.org:9200 \
+    --messageBusAddress my.redis-server.org \
+    --dataSourceUrl jdbc:postgresql://db-server/ds-database?user=ds-user&password=ds-password \
+    --rootHost https://my.datashare-server.org
     # ... +auth parameters (see below)
 ```
    
-## HTTP Basic Authentication
+## HTTP Server with Basic Authentication
 
-Basic authentication is a simple protocol that uses the HTTP headers and the browser to authenticate users. User credentials are sent to the server in the header `Authorization` with a base64 encoding of `user:password` :
+Basic authentication is a simple protocol that uses the HTTP headers and the browser to authenticate users. User credentials are sent to the server in the header `Authorization` with `user:password` base64 encoded :
 
 ```
 Authorization: Basic dXNlcjpwYXNzd29yZA==
 ```
-It is secure as long as the communication to the server is encrypted with SSL.
+It is secure as long as the communication to the server is encrypted (with SSL for example).
 
-On the server side, for Datashare you have to provide a user store. For now we are using a Redis data store.
+On the server side, you have to provide a user store fro datashare. For now we are using a Redis data store.
+
+So you have to provision users like : 
+
+```
+$ redis-cli -h my.redis-server.org
+
+
+```
 
 ### Example
 
 ```
-
+docker run -ti ICIJ/datashare:version --mode SERVER \
+    --redisAddress redis://my.redis-server.org:6379 \
+    --elasticsearchAddress https://my.elastic-server.org:9200 \
+    --messageBusAddress my.redis-server.org \
+    --dataSourceUrl jdbc:postgresql://db-server/ds-database?user=ds-user&password=ds-password \
+    --rootHost https://my.datashare-server.org \
+    --authFilter org.icij.datashare.session.BasicAuthAdaptorFilter
 ```
-## OAuth2 
+## HTTP server with OAuth2 
 
 ### Example
 
 ```
---oauthClientId=30045255030c6740ce4c95c \
---oauthClientSecret=10af3d46399a8143179271e6b726aaf63f20604092106 \
---oauthAuthorizeUrl=https://my.oauth-server.org/oauth/authorize \
---oauthTokenUrl=https://my.oauth-server.org/oauth/token \
---oauthApiUrl=https://my.oauth-server.org/api/v1/me.json \
---oauthCallbackPath=/auth/callback
+--oauthClientId 30045255030c6740ce4c95c \
+--oauthClientSecret 10af3d46399a8143179271e6b726aaf63f20604092106 \
+--oauthAuthorizeUrl https://my.oauth-server.org/oauth/authorize \
+--oauthTokenUrl https://my.oauth-server.org/oauth/token \
+--oauthApiUrl https://my.oauth-server.org/api/v1/me.json \
+--oauthCallbackPath /auth/callback
 ```
+
+# Indexing
+
+# Find named entities
 
 # Extensions for other Data Base / Session Store / Data Bus
-
