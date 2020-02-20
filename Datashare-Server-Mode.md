@@ -72,15 +72,20 @@ docker run -ti ICIJ/datashare:version --mode SERVER \
 ```
 ## HTTP server with OAuth2 
 
+With OAuth2 you will need an authorization service. The workflow is this :
+
+![oauth](https://i.imgur.com/uHVXObS.png)
+
 ### Example
 
 ```
---oauthClientId 30045255030c6740ce4c95c \
---oauthClientSecret 10af3d46399a8143179271e6b726aaf63f20604092106 \
---oauthAuthorizeUrl https://my.oauth-server.org/oauth/authorize \
---oauthTokenUrl https://my.oauth-server.org/oauth/token \
---oauthApiUrl https://my.oauth-server.org/api/v1/me.json \
---oauthCallbackPath /auth/callback
+docker run -ti ICIJ/datashare:version --mode SERVER \
+    --oauthClientId 30045255030c6740ce4c95c \
+    --oauthClientSecret 10af3d46399a8143179271e6b726aaf63f20604092106 \
+    --oauthAuthorizeUrl https://my.oauth-server.org/oauth/authorize \
+    --oauthTokenUrl https://my.oauth-server.org/oauth/token \
+    --oauthApiUrl https://my.oauth-server.org/api/v1/me.json \
+    --oauthCallbackPath /auth/callback
 ```
 
 # Indexing
