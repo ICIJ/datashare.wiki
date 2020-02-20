@@ -38,11 +38,21 @@ It is secure as long as the communication to the server is encrypted (with SSL f
 
 On the server side, you have to provide a user store fro datashare. For now we are using a Redis data store.
 
-So you have to provision users like : 
+So you have to provision users. The password are sha256 hex encoded : 
+```
+$ python
+Python 3.6.9 (default, Jul  3 2019, 15:36:16) 
+[GCC 5.4.0 20160609] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import hashlib
+>>> hashlib.sha256(b"bar").hexdigest()                                                                                                                                                                          'fcde2b2edba56bf408601fb721fe9b5c338d10ee429ea04fae5511b68fbf8fb9'
+```
 
+Then insert the user like this in Redis:
+ 
 ```
 $ redis-cli -h my.redis-server.org
-redis-server.org:6379> set foo '{"uid":"foo", "password":"bar", "datashare_indices":["local-datashare"]}'
+redis-server.org:6379> set foo '{"uid":"foo", "password":"fcde2b2edba56bf408601fb721fe9b5c338d10ee429ea04fae5511b68fbf8fb9", "datashare_indices":["local-datashare"]}'
 
 ```
 
