@@ -59,7 +59,7 @@ redis-server.org:6379> set foo '{"uid":"foo", "password":"fcde2b2edba56bf408601f
 Then you should see this popup : 
 ![login popup](https://i.imgur.com/UNTZTQR.png)
 
-### Example
+### Example
 
 ```
 docker run -ti ICIJ/datashare:version --mode SERVER \
