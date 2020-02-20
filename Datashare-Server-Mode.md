@@ -15,7 +15,7 @@ Datashare is launched with `--mode SERVER` and you have to provide :
 - an authentication mechanism and its parameters
 - the host of datashare (for batch search results URL generation)
 
-Example : 
+### Example
 
 ```
 docker run -ti ICIJ/datashare:version --mode SERVER \
@@ -29,14 +29,15 @@ docker run -ti ICIJ/datashare:version --mode SERVER \
    
 ## HTTP Basic Authentication
 
-### Example :
+### Example
 
 ```
 
 ```
 ## OAuth2 
 
-### Example : 
+### Example
+
 ```
 --oauthClientId=30045255030c6740ce4c95c \
 --oauthClientSecret=10af3d46399a8143179271e6b726aaf63f20604092106 \
