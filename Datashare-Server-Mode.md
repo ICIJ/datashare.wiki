@@ -76,7 +76,7 @@ With OAuth2 you will need an authorization service. The workflow is this :
 
 ![oauth](https://i.imgur.com/uHVXObS.png)
 
-### Example
+### Example
 
 ```
 docker run -ti ICIJ/datashare:version --mode SERVER \
