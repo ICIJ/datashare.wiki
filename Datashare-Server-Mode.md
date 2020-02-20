@@ -42,7 +42,7 @@ So you have to provision users like :
 
 ```
 $ redis-cli -h my.redis-server.org
-
+redis-server.org:6379> set foo '{"uid":"foo", "password":"bar", "datashare_indices":["local-datashare"]}'
 
 ```
 
