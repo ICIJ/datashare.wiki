@@ -29,6 +29,15 @@ docker run -ti ICIJ/datashare:version --mode SERVER \
    
 ## HTTP Basic Authentication
 
+Basic authentication is a simple protocol that uses the HTTP headers and the browser to authenticate users. User credentials are sent to the server in the header `Authorization` with a base64 encoding of `user:password` :
+
+```
+Authorization: Basic dXNlcjpwYXNzd29yZA==
+```
+It is secure as long as the communication to the server is encrypted with SSL.
+
+On the server side, for Datashare you have to provide a user store. For now we are using a Redis data store.
+
 ### Example
 
 ```
