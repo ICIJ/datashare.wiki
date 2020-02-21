@@ -1,5 +1,3 @@
-# What are you going to install
-
 Datashare server mode is used by ICIJ to share document corpuses (or projects) between several users (journalists). Users are authenticated with [OAuth2](https://oauth.net/2/) or [HTTP Basic authentication](https://en.wikipedia.org/wiki/Basic_access_authentication), and should have in their backend session a list of granted projects.
 
 No external service nor cloud data exchanges are made, except for 
@@ -9,7 +7,30 @@ No external service nor cloud data exchanges are made, except for
 
 Once your container and models are downloaded you can run datashare in an isolated local network.
 
-# How is it done
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:1 -->
+
+1. [Server configuration](#server-configuration)
+	1. [HTTP Server with Basic Authentication](#http-server-with-basic-authentication)
+		1. [Example](#example)
+	2. [HTTP server with OAuth2](#http-server-with-oauth2)
+		1. [Example](#example)
+2. [Processing data](#processing-data)
+	1. [Scanning](#scanning)
+		1. [Example](#example)
+	2. [Indexing](#indexing)
+		1. [Example](#example)
+	3. [Finding named entities](#finding-named-entities)
+		1. [Example](#example)
+3. [Batch searches](#batch-searches)
+4. [Extensions for other Data Base / Session Store / Data Bus](#extensions-for-other-data-base-session-store-data-bus)
+	1. [Database](#database)
+	2. [Session Store](#session-store)
+	3. [Shared queues/maps](#shared-queuesmaps)
+	4. [Databus](#databus)
+
+<!-- /TOC -->
+
+# Server configuration
 
 Datashare is launched with `--mode SERVER` and you have to provide :
 
@@ -19,9 +40,6 @@ Datashare is launched with `--mode SERVER` and you have to provide :
 - a database [JDBC URL](https://docs.oracle.com/cd/E57185_01/ESTUG/apbs02s04s01.html) `dataSourceUrl`
 - the host of datashare (for batch search results URL generation) `rootHost`
 - an authentication mechanism and its parameters 
-
-
-### Example
 
 ```
 docker run -ti ICIJ/datashare:version --mode SERVER \
@@ -90,7 +108,7 @@ docker run -ti ICIJ/datashare:version --mode SERVER \
     --oauthCallbackPath /auth/callback
 ```
 
-# Process data
+# Processing data
 
 Now you have a datashare server, but no data in index/database. We will see here how to index files into Elasticsearch in CLI mode.
 
@@ -127,7 +145,7 @@ docker run -ti ICIJ/datashare:version --mode CLI
     -s INDEX
     --ocr true
     --parserParallelism {{ processor_count_cmd.stdout }}
-    --defaultProject {{ es_index_name }}
+    --defaultProject {{ es_index_name }}
     --redisAddress {{ ds_reddis_url }}
     --queueName {{ ds_queue_name }}
     --reportName {{ ds_report_name }}
@@ -143,7 +161,7 @@ Additional parameters in the index stage are the following
 - `defaultProject` is the project name, it will be used as index name for elasticsearch
 - `reportName`is the name of the map used by datashare/extract to store the results of text extraction. It is the way for this stage to be idempotent : if all files have been indexed with success then if you launch this stage a second time with reportName parameter, it won't index any file
 
-## Find named entities
+## Finding named entities
 
 To find named entities, we will resume the documents that have not been processed for a given pipeline. 
 
@@ -155,7 +173,7 @@ docker run -ti ICIJ/datashare:version --mode CLI
     --nlpp {{ ds_nlpp_pipelines }}
     --resume
     --nlpParallelism {{ processor_count_cmd.stdout }}
-    --defaultProject {{ es_index_name }}
+    --defaultProject {{ es_index_name }}
     --redisAddress {{ ds_reddis_url }}
     --elasticsearchAddress {{ datashare_elasticsearch_url }}
     --messageBusAddress {{ ds_bus_url }}
@@ -226,4 +244,4 @@ We are using a small Redis databus for :
 
 But we already implemented a [memory databus](https://github.com/ICIJ/datashare/blob/master/datashare-api/src/main/java/org/icij/datashare/com/memory/MemoryDataBus.java) for the same reason as above.
 
-That could also be implemented with [RabbitMQ](https://www.rabbitmq.com) or other data buses, take a look at [DataBus](https://github.com/ICIJ/datashare/blob/master/datashare-api/src/main/java/org/icij/datashare/com/DataBus.java).
+That could also be implemented with RabbitMQ or other data buses, take a look at [DataBus](https://github.com/ICIJ/datashare/blob/master/datashare-api/src/main/java/org/icij/datashare/com/DataBus.java).
