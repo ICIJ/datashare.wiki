@@ -169,6 +169,17 @@ The NER parameters are :
 
 # Batch searches
 
+To run user batch searches, you can run this command  : 
+
+```
+docker run --rm icij/datashare:version
+    -m BATCH 
+    --dataSourceUrl '{{ datashare_datasource_url }}' 
+    --elasticsearchAddress '{{ datashare_elasticsearch_url }}'
+```
+
+You can use it in a crontab job for example.
+
 # Extensions for other Data Base / Session Store / Data Bus
 
 Datashare is opensource and easily extensible. You can implement your own component for your architecture.
