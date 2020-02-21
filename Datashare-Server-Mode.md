@@ -198,3 +198,18 @@ We have implemented this with [RedisUsers](https://github.com/ICIJ/datashare/blo
 So sessions/users are stored in Redis, but they could be implemented with another persistence backend component.
 
 ## Shared queues/maps
+
+Here also we used Redis for our needs but in extract there is a MySQL implementation for Queue/Report components. If it is more convenient for you can try to wire this in Datashare and add options for them.
+
+We also implemented memory queues/maps for datashare to be run without dependencies on Redis (only works if run in one machine).
+
+## Databus
+
+We are using a small Redis databus for :
+
+- the progress of indexing 
+- launching NER finding after indexing
+
+But we already implemented a [memory databus](https://github.com/ICIJ/datashare/blob/master/datashare-api/src/main/java/org/icij/datashare/com/memory/MemoryDataBus.java) for the same reason as above.
+
+That could also be implemented with RabbitMQ or other data buses, take a look at [DataBus](https://github.com/ICIJ/datashare/blob/master/datashare-api/src/main/java/org/icij/datashare/com/DataBus.java).
