@@ -88,7 +88,37 @@ docker run -ti ICIJ/datashare:version --mode SERVER \
     --oauthCallbackPath /auth/callback
 ```
 
-# Indexing
+# Process data
+
+Now you have a datashare server, but no data in index/database. We will see here how to index files into Elasticsearch in CLI mode.
+
+You'll have to provide the addresses of Redis (used for queuing files), the index, the index name and you can also play with other indexing parameters (queue name, threading pools size, etc.) for your use cases and performance optimization.
+
+## Scanning
+
+First you have to fill the queue that will be used for indexing on several threads/machines. The scanning process is not parallelized because the bottleneck is the filesystem read, and we've empirically saw that this stage is not that long to execute even for millions of documents.
+
+### Example
+
+```
+docker run -ti -v host/data/path:datashare/container/path ICIJ/datashare:version --mode CLI
+    -s SCAN
+    -d datashare/container/path
+    --defaultProject {{ es_index_name }}
+    --redisAddress {{ ds_reddis_url }}
+    --queueName {{ ds_queue_name }}
+    --elasticsearchAddress {{ datashare_elasticsearch_url }}
+    --messageBusAddress {{ ds_bus_url }}
+    --dataSourceUrl {{ datashare_datasource_url }}
+```
+Let's review the parameters : 
+
+- first you have to provide to the container the access to the document folder (the `-v host/data/path:datashare/container/path` and tell datasahre to use this folder inside docker `-d datashare/container/path`
+- `defaultProject` is the project name, it will be used as index name for elasticsearch
+- `queueName` is the name of the queue used by datashare/extract in Redis
+- other parameters are the addresses of ES/Redis bus/Database
+
+## Indexing
 
 # Find named entities
 
