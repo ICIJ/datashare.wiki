@@ -167,4 +167,34 @@ The NER parameters are :
 - `defaultProject` is the project name, it will be used as index name for elasticsearch
 - `resume` will also bring idem-potency by searching first the documents not processed by the pipeline
 
+# Batch searches
+
 # Extensions for other Data Base / Session Store / Data Bus
+
+Datashare is opensource and easily extensible. You can implement your own component for your architecture.
+
+## Database
+
+For now, the database in datashare is used to store :
+
+- starred documents
+- tags
+- batch searches
+- batch results
+- access rights for downloading sources of documents
+
+It is implemented for PostgreSQL and Sqlite with Jooq (a quite low-level SQL like Java API). Normally it should work "as is" for other databases (MySQL...) supported by Jooq. But the Repositories integration tests are only run on CI for PostgreSQL/Sqlite.
+
+You can try changing the DB URL parameter : `dataSourceUrl`
+
+## Session Store
+
+Datashare is based on [fluent-http](https://github.com/CodeStory/fluent-http). It needs two classes to handle sessions : 
+- [Users](https://github.com/CodeStory/fluent-http/blob/master/src/main/java/net/codestory/http/security/Users.java) is the list of referenced users
+- [SessionIdStore](https://github.com/CodeStory/fluent-http/blob/master/src/main/java/net/codestory/http/security/SessionIdStore.java) that is the list of session ids
+
+We have implemented this with [RedisUsers](https://github.com/ICIJ/datashare/blob/master/datashare-app/src/main/java/org/icij/datashare/session/RedisUsers.java) and [RedisSessionIdStore](https://github.com/ICIJ/datashare/blob/master/datashare-app/src/main/java/org/icij/datashare/session/RedisSessionIdStore.java)
+
+So sessions/users are stored in Redis, but they could be implemented with another persistence backend component.
+
+## Shared queues/maps
