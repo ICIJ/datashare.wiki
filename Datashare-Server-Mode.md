@@ -57,7 +57,7 @@ redis-server.org:6379> set foo '{"uid":"foo", "password":"fcde2b2edba56bf408601f
 ```
 
 Then you should see this popup : 
-![login popup](https://i.imgur.com/UNTZTQR.png)
+![login popup](https://i.imgur.com/WLTMxW6.png)
 
 ### Example
 
