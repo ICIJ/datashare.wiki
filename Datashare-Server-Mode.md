@@ -1,8 +1,6 @@
-# What
+# What are you going to install
 
-Datashare server mode is used by ICIJ to share document corpuses (or projects) between several users (journalists).
-
-Users are authenticated with [OAuth2](https://oauth.net/2/) or [HTTP Basic authentication](https://en.wikipedia.org/wiki/Basic_access_authentication), and should have in their backend session a list of granted projects.
+Datashare server mode is used by ICIJ to share document corpuses (or projects) between several users (journalists). Users are authenticated with [OAuth2](https://oauth.net/2/) or [HTTP Basic authentication](https://en.wikipedia.org/wiki/Basic_access_authentication), and should have in their backend session a list of granted projects.
 
 No external service nor cloud data exchanges are made, except for 
 
@@ -11,7 +9,7 @@ No external service nor cloud data exchanges are made, except for
 
 Once your container and models are downloaded you can run datashare in an isolated local network.
 
-# How
+# How is it done
 
 Datashare is launched with `--mode SERVER` and you have to provide :
 
@@ -44,7 +42,7 @@ Authorization: Basic dXNlcjpwYXNzd29yZA==
 ```
 It is secure as long as the communication to the server is encrypted (with SSL for example).
 
-On the server side, you have to provide a user store fro datashare. For now we are using a Redis data store.
+On the server side, you have to provide a user store for Datashare. For now we are using a Redis data store.
 
 So you have to provision users. The passwords are sha256 hex encoded (for example with python) : 
 ```
@@ -60,7 +58,8 @@ redis-server.org:6379> set foo '{"uid":"foo", "password":"fcde2b2edba56bf408601f
 ```
 
 Then you should see this popup : 
-![login popup](https://i.imgur.com/WLTMxW6.png)
+
+![oauth](https://i.imgur.com/qec6c2k.jpg)
 
 ### Example
 
