@@ -141,6 +141,30 @@ Additional parameters in the index stage are the following
 - `defaultProject` is the project name, it will be used as index name for elasticsearch
 - `reportName`is the name of the map used by datashare/extract to store the results of text extraction. It is the way for this stage to be idempotent : if all files have been indexed with success then if you launch this stage a second time with reportName parameter, it won't index any file
 
-# Find named entities
+## Find named entities
+
+To find named entities, we will resume the documents that have not been processed for a given pipeline. 
+
+### Example
+
+```
+docker run -ti ICIJ/datashare:version --mode CLI
+    -s NER
+    --nlpp {{ ds_nlpp_pipelines }}
+    --resume
+    --nlpParallelism {{ processor_count_cmd.stdout }}
+    --defaultProject {{ es_index_name }}
+    --redisAddress {{ ds_reddis_url }}
+    --elasticsearchAddress {{ datashare_elasticsearch_url }}
+    --messageBusAddress {{ ds_bus_url }}
+    --dataSourceUrl {{ datashare_datasource_url }}
+```
+
+The NER parameters are :
+
+- `nlpp` the pipeline used that could be (CORENLP, OPENNLP, MITIE)
+- `nlpParallelism` number of threads used for Named Entity finding
+- `defaultProject` is the project name, it will be used as index name for elasticsearch
+- `resume` will also bring idem-potency by searching first the documents not processed by the pipeline
 
 # Extensions for other Data Base / Session Store / Data Bus
