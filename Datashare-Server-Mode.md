@@ -198,7 +198,7 @@ For now, the database in datashare is used to store :
 - display banners according to documents path
 - access rights for downloading sources of documents
 
-It is implemented for PostgreSQL and Sqlite with Jooq (a quite low-level SQL like Java API). Normally it should work "as is" for other databases (MySQL...) supported by Jooq. But the Repositories integration tests are only run on CI for PostgreSQL/Sqlite.
+It is implemented for [PostgreSQL](https://www.postgresql.org/) and [Sqlite](https://sqlite.org) with [Jooq](https://www.jooq.org/) (a quite low-level SQL like Java API). Normally it should work "as is" for other databases (MySQL...) supported by Jooq. But the Repositories integration tests are only run [on CI](https://circleci.com/gh/ICIJ/datashare) for PostgreSQL/Sqlite.
 
 You can try changing the DB URL parameter : `dataSourceUrl`
 
