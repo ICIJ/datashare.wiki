@@ -195,6 +195,7 @@ For now, the database in datashare is used to store :
 - tags
 - batch searches
 - batch results
+- display banners according to documents path
 - access rights for downloading sources of documents
 
 It is implemented for PostgreSQL and Sqlite with Jooq (a quite low-level SQL like Java API). Normally it should work "as is" for other databases (MySQL...) supported by Jooq. But the Repositories integration tests are only run on CI for PostgreSQL/Sqlite.
