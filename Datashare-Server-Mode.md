@@ -22,7 +22,7 @@ Once your container and models are downloaded you can run datashare in an isolat
 	3. [Finding named entities](#finding-named-entities)
 		1. [Example](#example)
 3. [Batch searches](#batch-searches)
-4. [Extensions for other Data Base / Session Store / Data Bus](#extensions-for-other-data-base-session-store-data-bus)
+4. [More settings (database, queue, etc)](#more-settings-database-queue-etc)
 	1. [Database](#database)
 	2. [Session Store](#session-store)
 	3. [Shared queues/maps](#shared-queuesmaps)
@@ -200,7 +200,7 @@ docker run --rm icij/datashare:version
 
 You can use it in a crontab job for example.
 
-# Extensions for other Data Base / Session Store / Data Bus
+# More settings (database, queue, etc)
 
 Datashare is opensource and easily extensible. You can implement your own component for your architecture.
 
