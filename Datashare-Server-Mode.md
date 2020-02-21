@@ -4,6 +4,13 @@ Datashare server mode is used by ICIJ to share document corpuses (or projects) b
 
 Users are authenticated with [OAuth2](https://oauth.net/2/) or [HTTP Basic authentication](https://en.wikipedia.org/wiki/Basic_access_authentication), and should have in their backend session a list of granted projects.
 
+No external service nor cloud data exchanges are made, except for 
+
+- datashare docker image downloaded from docker hub
+- NER models that are downloaded from ICIJ S3 service
+
+Once your container and models are downloaded you can run datashare in an isolated local network.
+
 # How
 
 Datashare is launched with `--mode SERVER` and you have to provide :
