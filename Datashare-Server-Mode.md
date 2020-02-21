@@ -118,6 +118,9 @@ Let's review some parameters :
 
 Once the data is in the Redis queue `queueName` then we can launch the indexing on several threads and machines (we use ansible to run this task on up to 30 nodes with 32 threads each).
 
+### Example
+
+```
 docker run -ti ICIJ/datashare:version --mode CLI
     -s INDEX
     --ocr true
@@ -129,6 +132,7 @@ docker run -ti ICIJ/datashare:version --mode CLI
     --elasticsearchAddress {{ datashare_elasticsearch_url }}
     --messageBusAddress {{ ds_bus_url }}
     --dataSourceUrl {{ datashare_datasource_url }}
+```
 
 Additional parameters in the index stage are the following
 
