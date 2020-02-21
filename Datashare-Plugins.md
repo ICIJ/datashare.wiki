@@ -46,7 +46,7 @@ In the plugins directory, create a `hello-world` directory with a single `index.
 
 ```
 mkdir ~/Datashare/plugins/hello-world
-echo "console.log('Welcome to %s', core.config.get('app.name'))" > ~/Datashare/plugins/hello-world/index.js
+echo "console.log('Welcome to %s', datashare.config.get('app.name'))" > ~/Datashare/plugins/hello-world/index.js
 ```
 
 Reload the page, open the console: et voilà :crystal_ball:! Easy, right?
