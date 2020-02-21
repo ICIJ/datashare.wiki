@@ -104,21 +104,38 @@ First you have to fill the queue that will be used for indexing on several threa
 docker run -ti -v host/data/path:datashare/container/path ICIJ/datashare:version --mode CLI
     -s SCAN
     -d datashare/container/path
-    --defaultProject {{ es_index_name }}
     --redisAddress {{ ds_reddis_url }}
     --queueName {{ ds_queue_name }}
-    --elasticsearchAddress {{ datashare_elasticsearch_url }}
-    --messageBusAddress {{ ds_bus_url }}
-    --dataSourceUrl {{ datashare_datasource_url }}
 ```
-Let's review the parameters : 
 
-- first you have to provide to the container the access to the document folder (the `-v host/data/path:datashare/container/path` and tell datasahre to use this folder inside docker `-d datashare/container/path`
-- `defaultProject` is the project name, it will be used as index name for elasticsearch
+Let's review some parameters : 
+
+- you have to provide to the container the access to the document folder (the `-v host/data/path:datashare/container/path` and tell datasahre to use this folder inside docker `-d datashare/container/path`
 - `queueName` is the name of the queue used by datashare/extract in Redis
 - other parameters are the addresses of ES/Redis bus/Database
 
 ## Indexing
+
+Once the data is in the Redis queue `queueName` then we can launch the indexing on several threads and machines (we use ansible to run this task on up to 30 nodes with 32 threads each).
+
+docker run -ti ICIJ/datashare:version --mode CLI
+    -s INDEX
+    --ocr true
+    --parserParallelism {{ processor_count_cmd.stdout }}
+    --defaultProject {{ es_index_name }}
+    --redisAddress {{ ds_reddis_url }}
+    --queueName {{ ds_queue_name }}
+    --reportName {{ ds_report_name }}
+    --elasticsearchAddress {{ datashare_elasticsearch_url }}
+    --messageBusAddress {{ ds_bus_url }}
+    --dataSourceUrl {{ datashare_datasource_url }}
+
+Additional parameters in the index stage are the following
+
+- you can tell datashare/extract/Tika to do Optical Character Recognition (OCR). OCR will detect text in images but the process is dividing the performance by factor of 5 to 10
+- `parserParallelism` is the number of threads that are going to be used for parsing documents
+- `defaultProject` is the project name, it will be used as index name for elasticsearch
+- `reportName`is the name of the map used by datashare/extract to store the results of text extraction. It is the way for this stage to be idempotent : if all files have been indexed with success then if you launch this stage a second time with reportName parameter, it won't index any file
 
 # Find named entities
 
