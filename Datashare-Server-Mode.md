@@ -15,12 +15,13 @@ Once your container and models are downloaded you can run datashare in an isolat
 
 Datashare is launched with `--mode SERVER` and you have to provide :
 
-- the external elasticsearch index address
-- a Redis store address
-- a Redis data bus address
-- a database [JDBC URL](https://docs.oracle.com/cd/E57185_01/ESTUG/apbs02s04s01.html)
-- an authentication mechanism and its parameters
-- the host of datashare (for batch search results URL generation)
+- the external elasticsearch index address `elasticsearchAddress`
+- a Redis store address `redisAddress`
+- a Redis data bus address `messageBusAddress`
+- a database [JDBC URL](https://docs.oracle.com/cd/E57185_01/ESTUG/apbs02s04s01.html) `dataSourceUrl`
+- the host of datashare (for batch search results URL generation) `rootHost`
+- an authentication mechanism and its parameters 
+
 
 ### Example
 
