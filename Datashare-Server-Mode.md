@@ -226,4 +226,4 @@ We are using a small Redis databus for :
 
 But we already implemented a [memory databus](https://github.com/ICIJ/datashare/blob/master/datashare-api/src/main/java/org/icij/datashare/com/memory/MemoryDataBus.java) for the same reason as above.
 
-That could also be implemented with RabbitMQ or other data buses, take a look at [DataBus](https://github.com/ICIJ/datashare/blob/master/datashare-api/src/main/java/org/icij/datashare/com/DataBus.java).
+That could also be implemented with [RabbitMQ](https://www.rabbitmq.com) or other data buses, take a look at [DataBus](https://github.com/ICIJ/datashare/blob/master/datashare-api/src/main/java/org/icij/datashare/com/DataBus.java).
