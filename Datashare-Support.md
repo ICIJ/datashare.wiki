@@ -6,4 +6,4 @@ Or write to datashare@icij.org detailing:
 - your Operating System (Mac, Windows or Linux) 
 - the version of your Operating System
 - screenshots of your issue 
-- and a description of your issue.
+- a description of your issue.
