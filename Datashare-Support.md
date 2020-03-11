@@ -1,4 +1,4 @@
-Please find Datashare's User Guide and FAQ [in our Gitbook here](https://icij.gitbook.io/datashare/).
+Please find Datashare's User Guide and FAQ [in our Gitbook](https://icij.gitbook.io/datashare/).
 
 To report a bug, please contribute [in our GitHub here](https://github.com/ICIJ/datashare/issues) detailing your logs.
 
