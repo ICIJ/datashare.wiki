@@ -1,6 +1,6 @@
-Datashare server mode is used by ICIJ to share document corpuses (or projects) between several users (journalists). Users are authenticated with [OAuth2](https://oauth.net/2/) or [HTTP Basic authentication](https://en.wikipedia.org/wiki/Basic_access_authentication), and should have in their backend session a list of granted projects.
+Datashare server mode is used by ICIJ to share projects (or document corpuses) between several users (journalists). Users are authenticated with [OAuth2](https://oauth.net/2/) or [HTTP Basic authentication](https://en.wikipedia.org/wiki/Basic_access_authentication), and should have in their backend session a list of granted projects.
 
-No external service nor cloud data exchanges are made, except for 
+No external services nor cloud data exchanges are made, except for 
 
 - datashare docker image downloaded from docker hub
 - NER models that are downloaded from ICIJ S3 service
@@ -22,7 +22,7 @@ Once your container and models are downloaded you can run datashare in an isolat
 	3. [Finding named entities](#finding-named-entities)
 		1. [Example](#example)
 3. [Batch searches](#batch-searches)
-4. [More settings (database, queue, etc)](#more-settings-database-queue-etc)
+4. [More settings](#more-settings-database-queue-etc)
 	1. [Database](#database)
 	2. [Session Store](#session-store)
 	3. [Shared queues/maps](#shared-queuesmaps)
@@ -200,7 +200,7 @@ docker run --rm icij/datashare:version
 
 You can use it in a crontab job for example.
 
-# More settings (database, queue, etc)
+# More settings
 
 Datashare is opensource and easily extensible. You can implement your own component for your architecture.
 
