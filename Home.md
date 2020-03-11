@@ -39,7 +39,7 @@ We setup a [Demo instance of Datashare](https://datashare-demo.icij.org) with a 
 
 ## Can I run it on my server ?
 
-Datashare was also built to run on a server. This is how we use it for our collaborative projects. Our team is currently working on a proper documentation to help you setup Datashare on your own server. In the meantime, you can have a look at [our installer for Linux](https://github.com/ICIJ/datashare-installer/blob/master/linux/datashare.sh) which uses Docker Compose to create all the resources needed to run a Datashare instance.
+Datashare was also built to run on a server. This is how we use it for our collaborative projects. Read our [documentation](https://github.com/ICIJ/datashare/wiki/Datashare-Server-Mode) to do so.
 
 ## Can I customize Datashare ?
 
