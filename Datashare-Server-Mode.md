@@ -22,7 +22,7 @@ Once your container and models are downloaded you can run datashare in an isolat
 	3. [Finding named entities](#finding-named-entities)
 		1. [Example](#example)
 3. [Batch searches](#batch-searches)
-4. [More settings](#more-settings-database-queue-etc)
+4. [More settings](#more-settings)
 	1. [Database](#database)
 	2. [Session Store](#session-store)
 	3. [Shared queues/maps](#shared-queuesmaps)
