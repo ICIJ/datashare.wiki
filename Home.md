@@ -3,16 +3,16 @@
 <p align="center">
 <a href="https://datashare-demo.icij.org">Demo</a> |
 <a href="https://datashare.icij.org">Download</a> |
-<a href="https://icij.gitbook.io/datashare/">User Guide |
-<a href="https://github.com/ICIJ/datashare/wiki/Datashare-API">API
+<a href="https://icij.gitbook.io/datashare/">User Guide</a> |
+<a href="https://github.com/ICIJ/datashare/wiki/Datashare-API">API</a>
 </p>
 
 1. [What is Datashare](#what-is-datashare)
-1. [Who uses it?](#who-uses-it)
-1. [Where can I ask for help?](#where-can-i-ask-for-help)
-1. [Where can I see it in action?](#where-can-i-see-it-in-action)
-1. [Can I run it on my server?](#can-i-run-it-on-my-server)
-1. [Can I customize Datashare?](#can-i-customize-datashare)
+2. [Who uses it?](#who-uses-it)
+3. [Where can I ask for help?](#where-can-i-ask-for-help)
+4. [Where can I see it in action?](#where-can-i-see-it-in-action)
+5. [Can I run it on my server?](#can-i-run-it-on-my-server)
+6. [Can I customize Datashare?](#can-i-customize-datashare)
 
 ## What is Datashare?
 
