@@ -27,7 +27,7 @@ Once your container and models are downloaded you can run datashare in an isolat
 
 # Server configuration
 
-Datashare is launched with `--mode SERVER` and you have to provide :
+Datashare is launched with `--mode SERVER` and you have to provide:
 
 - the external elasticsearch index address `elasticsearchAddress`
 - a Redis store address `redisAddress`
@@ -48,7 +48,7 @@ docker run -ti ICIJ/datashare:version --mode SERVER \
    
 ## HTTP Server with Basic Authentication
 
-Basic authentication is a simple protocol that uses the HTTP headers and the browser to authenticate users. User credentials are sent to the server in the header `Authorization` with `user:password` base64 encoded :
+Basic authentication is a simple protocol that uses the HTTP headers and the browser to authenticate users. User credentials are sent to the server in the header `Authorization` with `user:password` base64 encoded:
 
 ```
 Authorization: Basic dXNlcjpwYXNzd29yZA==
@@ -57,7 +57,7 @@ It is secure as long as the communication to the server is encrypted (with SSL f
 
 On the server side, you have to provide a user store for Datashare. For now we are using a Redis data store.
 
-So you have to provision users. The passwords are sha256 hex encoded (for example with python) : 
+So you have to provision users. The passwords are sha256 hex encoded (for example with python): 
 ```
 $ echo -n bar | sha256sum
 fcde2b2edba56bf408601fb721fe9b5c338d10ee429ea04fae5511b68fbf8fb9  -
@@ -70,7 +70,7 @@ $ redis-cli -h my.redis-server.org
 redis-server.org:6379> set foo '{"uid":"foo", "password":"fcde2b2edba56bf408601fb721fe9b5c338d10ee429ea04fae5511b68fbf8fb9", "datashare_projects":["local-datashare"]}'
 ```
 
-Then you should see this popup : 
+Then you should see this popup: 
 
 ![oauth](https://i.imgur.com/qec6c2k.jpg)
 
@@ -87,7 +87,7 @@ docker run -ti ICIJ/datashare:version --mode SERVER \
 ```
 ## HTTP server with OAuth2 
 
-With OAuth2 you will need an authorization service. The workflow is this :
+With OAuth2 you will need an authorization service. The workflow is this:
 
 ![oauth](https://i.imgur.com/uHVXObS.png)
 
@@ -123,7 +123,7 @@ docker run -ti -v host/data/path:datashare/container/path ICIJ/datashare:version
     --queueName {{ ds_queue_name }}
 ```
 
-Let's review some parameters : 
+Let's review some parameters: 
 
 - you have to provide to the container the access to the document folder (the `-v host/data/path:datashare/container/path` and tell datasahre to use this folder inside docker `-d datashare/container/path`
 - `queueName` is the name of the queue used by datashare/extract in Redis
@@ -154,7 +154,7 @@ Additional parameters in the index stage are the following
 - you can tell datashare/extract/Tika to do Optical Character Recognition (OCR). OCR will detect text in images but the process is dividing the performance by factor of 5 to 10
 - `parserParallelism` is the number of threads that are going to be used for parsing documents
 - `defaultProject` is the project name, it will be used as index name for elasticsearch
-- `reportName`is the name of the map used by datashare/extract to store the results of text extraction. It is the way for this stage to be idempotent : if all files have been indexed with success then if you launch this stage a second time with reportName parameter, it won't index any file
+- `reportName`is the name of the map used by datashare/extract to store the results of text extraction. It is the way for this stage to be idempotent: if all files have been indexed with success then if you launch this stage a second time with reportName parameter, it won't index any file
 
 ## Finding named entities
 
@@ -175,7 +175,7 @@ docker run -ti ICIJ/datashare:version --mode CLI
     --dataSourceUrl {{ datashare_datasource_url }}
 ```
 
-The NER parameters are :
+The NER parameters are:
 
 - `nlpp` the pipeline used that could be (CORENLP, OPENNLP, MITIE)
 - `nlpParallelism` number of threads used for Named Entity finding
@@ -184,7 +184,7 @@ The NER parameters are :
 
 # Batch searches
 
-To run user batch searches, you can run this command  : 
+To run user batch searches, you can run this command: 
 
 ```
 docker run --rm icij/datashare:version
@@ -201,7 +201,7 @@ Datashare is opensource and easily extensible. You can implement your own compon
 
 ## Database
 
-For now, the database in datashare is used to store :
+For now, the database in datashare is used to store:
 
 - starred documents
 - tags
@@ -212,11 +212,11 @@ For now, the database in datashare is used to store :
 
 It is implemented for [PostgreSQL](https://www.postgresql.org/) and [Sqlite](https://sqlite.org) with [Jooq](https://www.jooq.org/) (a quite low-level SQL like Java API). Normally it should work "as is" for other databases (MySQL...) supported by Jooq. But the Repositories integration tests are only run [on CI](https://circleci.com/gh/ICIJ/datashare) for PostgreSQL/Sqlite.
 
-You can try changing the DB URL parameter : `dataSourceUrl`
+You can try changing the DB URL parameter: `dataSourceUrl`
 
 ## Session Store
 
-Datashare is based on [fluent-http](https://github.com/CodeStory/fluent-http). It needs two classes to handle sessions : 
+Datashare is based on [fluent-http](https://github.com/CodeStory/fluent-http). It needs two classes to handle sessions: 
 - [Users](https://github.com/CodeStory/fluent-http/blob/master/src/main/java/net/codestory/http/security/Users.java) is the list of referenced users
 - [SessionIdStore](https://github.com/CodeStory/fluent-http/blob/master/src/main/java/net/codestory/http/security/SessionIdStore.java) that is the list of session ids
 
@@ -232,7 +232,7 @@ We also implemented memory queues/maps for datashare to be run without dependenc
 
 ## Databus
 
-We are using a small Redis databus for :
+We are using a small Redis databus for:
 
 - the progress of indexing 
 - launching NER finding after indexing
