@@ -85,7 +85,7 @@ Retrieve the batch search list for the user issuing the request.
 Example :
 ```
 curl localhost:8080/api/batch/search 
-
+[{"uuid":"f74432db-9ae8-401d-977c-5c44a124f2c8","published":true,"project":{"name":"apigen-datashare","sourcePath":"file:///vault/apigen-datashare"},"name":"test1","description":"desc 1","queries":{"Skype":0,"Trump":0},"state":"SUCCESS","user":{"id":"apigen"},"date":"2019-10-15T15:41:18.634+0000","fileTypes":[],"paths":[],"fuzziness":0,"phraseMatches":true,"nbResults":0,"errorMessage":null},{"uuid":"b7bee2d8-5ede-4c56-8b69-987629742146","published":true,"project":{"name":"apigen-datashare","sourcePath":"file:///vault/apigen-datashare"},"name":"search1","description":"desc 1","queries":{"Skype":0,"Trump":0},"state":"SUCCESS","user":{"id":"apigen"},"date":"2019-10-15T14:01:21.008+0000","fileTypes":[],"paths":[],"fuzziness":0,"phraseMatches":true,"nbResults":0,"errorMessage":null}]
 ```
 ## <a name="get__api_batch_search__batchid"></a> Get /api/batch/search/:batchid
 Retrieve the batch search with the given id
@@ -96,7 +96,7 @@ Retrieve the batch search with the given id
 Example :
 ```
 curl localhost:8080/api/batch/search/b7bee2d8-5ede-4c56-8b69-987629742146 
-
+{"uuid":"b7bee2d8-5ede-4c56-8b69-987629742146","published":true,"project":{"name":"apigen-datashare","sourcePath":"file:///vault/apigen-datashare"},"name":"search1","description":"desc 1","queries":{"Skype":0,"Trump":0},"state":"SUCCESS","user":{"id":"apigen"},"date":"2019-10-15T14:01:21.008+0000","fileTypes":[],"paths":[],"fuzziness":0,"phraseMatches":true,"nbResults":0,"errorMessage":null}
 ```
 ## <a name="options__api_batch_search"></a> Options /api/batch/search
 preflight request
@@ -117,6 +117,11 @@ Returns 204 (No Content) if rows have been removed and 404 if nothing has been d
 Example :
 ```
 curl -i -XDELETE localhost:8080/api/batch/search/f74432db-9ae8-401d-977c-5c44a124f2c8
+HTTP/1.1 204 No Content
+Access-Control-Allow-Origin: *
+Content-Length: 0
+Connection: keep-alive
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Sun, 18-Apr-2088 22:05:33 GMT; max-age=2147483647
 
 ```
 
@@ -131,7 +136,15 @@ If the user issuing the request is not the same as the batch owner in database, 
 Example :
 ```
 curl -i -XPATCH localhost:8080/api/batch/search/f74432db-9ae8-401d-977c-5c44a124f2c8 -H 'Content-Type: application/json' -d '{"data": {"published": true}}'
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Origin: *
+Content-Type: application/json;charset=UTF-8
+ETag: b71633c3c6c82e3d187d0ef9cde9ad65
+Content-Length: 12
+Connection: keep-alive
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Sun, 18-Apr-2088 22:05:33 GMT; max-age=2147483647
 
+{"error":""}
 ```
 
 ## <a name="post__api_batch_search__project"></a> Post /api/batch/search/:project
@@ -194,7 +207,7 @@ If from/size are not given their default values are 0, meaning that all the resu
 Example :
 ```
 curl -XPOST localhost:8080/api/batch/search/result/b7bee2d8-5ede-4c56-8b69-987629742146 -d "{\"from\":0, \"size\": 2}"
-
+[{"query":"Skype","documentId":"bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f","rootId":"bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f","documentName":"doc1.txt","contentType":"text/plain","contentLength":854,"creationDate":null,"documentNumber":0},{"query":"Trump","documentId":"bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f","rootId":"bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f","documentName":"doc1.txt","contentType":"text/plain","contentLength":854,"creationDate":null,"documentNumber":0}]
 ```
 ## <a name="get__api_batch_search_result_csv__batchid"></a> Get /api/batch/search/result/csv/:batchid
 Retrieve the results of a batch search as a CSV file.
@@ -207,7 +220,13 @@ The search request is by default all results of the batch search.
 Example :
 ```
 curl -i localhost:8080/api/batch/search/result/csv/f74432db-9ae8-401d-977c-5c44a124f2c8
+HTTP/1.1 500 Internal Server Error
+Content-Type: application/json;charset=UTF-8
+ETag: fa57987eb1808435206c2a9bd209b6a2
+Content-Length: 66
+Connection: keep-alive
 
+{"error":"java.lang.IndexOutOfBoundsException: Index: 0, Size: 0"}
 ```
 ## <a name="delete__api_batch_search"></a> Delete /api/batch/search
 Delete batch searches and results for the current user.
@@ -230,7 +249,15 @@ gets the private datashare configuration with user's information
 Example :
 ```
 curl -i localhost:8080/api/config
+HTTP/1.1 200 OK
+Access-Control-Allow-Origin: *
+Content-Type: application/json;charset=UTF-8
+ETag: 0207a9e01b2ec5ac08d2dca98b45f9de
+Content-Length: 836
+Connection: keep-alive
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Sun, 18-Apr-2088 22:05:33 GMT; max-age=2147483647
 
+{"parserParallelism":"1","cors":"*","dataDir":"doc/apigen/docs","parallelism":"4","scrollSlices":"1","backHost":"http://localhost:8888","elasticsearchDataPath":"/home/datashare/es","redisPoolSize":"1","protectedUriPrefix":"/api/","mode":"LOCAL","previewHost":"http://localhost:5000","clusterName":"datashare","nlpParallelism":"1","busType":"memory","defaultProject":"apigen-datashare","scrollSize":"1000","ocr":"true","oauthAuthorizeUrl":"http://xemx:3001/oauth/authorize","dataSourceUrl":"jdbc:sqlite:file:/home/dev/src/datashare/doc/apigen/apigen.db","oauthTokenUrl":"http://xemx:3001/oauth/token","defaultUserName":"apigen","frontHost":"http://localhost:","tcpListenPort":"8080","queueName":"extract:queue","oauthApiUrl":"http://xemx:3001/api/v1/me.json","queueType":"memory","filterSet":"extract:filter","sessionTtlSeconds":"43200"}
 ```
 ## <a name="options__api_config"></a> Options /api/config
 Preflight for config.
@@ -257,7 +284,15 @@ DS_DOCKER_* variables > -c file > classpath:datashare.properties > command line.
 Example :
 ```
 curl -i -XPATCH -H 'Content-Type: application/json' localhost:8080/api/config -d '{"data":{"foo":"bar"}}'
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Origin: *
+Content-Type: application/json;charset=UTF-8
+ETag: b71633c3c6c82e3d187d0ef9cde9ad65
+Content-Length: 12
+Connection: keep-alive
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Sun, 18-Apr-2088 22:05:33 GMT; max-age=2147483647
 
+{"error":""}
 ```
 # <a name="/api"></a>/api
 ## <a name="get__api__project_documents_src__id?routing=_routing"></a> Get /api/:project/documents/src/:id?routing=:routing
@@ -278,7 +313,26 @@ Example :
 
 ```
 curl -i http://localhost:8080/api/apigen-datashare/documents/src/bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f
+HTTP/1.1 200 OK
+Content-Disposition: attachment;filename="doc1.txt"
+Access-Control-Allow-Origin: *
+Content-Type: text/plain
+ETag: 8f1cdb75be4a54bfc6bcfe8be5a2c6f4
+Content-Length: 854
+Connection: keep-alive
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Sun, 18-Apr-2088 22:05:33 GMT; max-age=2147483647
 
+This is an embedded doc test on behalf of our client 'Skype Ltd.'.
+
+What is Skype Ltd. ?
+
+Skype Ltd. is for doing things together, whenever you’re apart. 
+
+With Skype Ltd., you can share a story, celebrate a birthday, learn a language, hold a meeting, work with colleagues – just about anything you need to do together every day. You can use Skype Ltd. on whatever works best for you - on your phone or computer or a TV with Skype Ltd. on it. It is free to start using Skype Ltd. - to speak, see and instant message other people on Skype Ltd. for example. You can even try out group video, with the latest version of Skype Ltd.
+
+Skype is heavily used by a lot of people around the world. For example Trump is using frequently skype app to discuss all political issues with his advisors.
+
+Don't hesitate to contact us on contact@skype.com.
 ```
 ## <a name="post__api__project_documents_batchupdate_star"></a> Post /api/:project/documents/batchUpdate/star
 Group star the documents. The id list is passed in the request body as a json list.
@@ -291,7 +345,15 @@ It answers 200 if the change has been done and the number of documents updated i
 Example :
 ```
 curl -i -XPOST -H "Content-Type: application/json" localhost:8080/api/apigen-datashare/documents/batchUpdate/star -d '["bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f"]'
+HTTP/1.1 200 OK
+Access-Control-Allow-Origin: *
+Content-Type: application/json;charset=UTF-8
+ETag: cb9cba297da561bff19badc2a44c6b93
+Content-Length: 12
+Connection: keep-alive
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Sun, 18-Apr-2088 22:05:34 GMT; max-age=2147483647
 
+{"result":1}
 ```
 ## <a name="post__api__project_documents_batchupdate_unstar"></a> Post /api/:project/documents/batchUpdate/unstar
 Group unstar the documents. The id list is passed in the request body as a json list.
@@ -305,7 +367,15 @@ It answers 200 if the change has been done and the number of documents updated i
 Example :
 ```
 curl -i -XPOST -H "Content-Type: application/json" localhost:8080/api/apigen-datashare/documents/batchUpdate/unstar -d '["bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f", "unknownId"]'
+HTTP/1.1 200 OK
+Access-Control-Allow-Origin: *
+Content-Type: application/json;charset=UTF-8
+ETag: 81f241312557ed08c455093a1386d4ac
+Content-Length: 12
+Connection: keep-alive
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Sun, 18-Apr-2088 22:05:34 GMT; max-age=2147483647
 
+{"result":2}
 ```
 ## <a name="get__api__project_documents_starred"></a> Get /api/:project/documents/starred
 Retrieves the list of starred document for a given project.
@@ -316,7 +386,15 @@ Retrieves the list of starred document for a given project.
 Example :
 ```
 curl -i localhost:8080/api/apigen-datashare/documents/starred
+HTTP/1.1 200 OK
+Access-Control-Allow-Origin: *
+Content-Type: application/json;charset=UTF-8
+ETag: d751713988987e9331980363e24189ce
+Content-Length: 2
+Connection: keep-alive
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Sun, 18-Apr-2088 22:05:34 GMT; max-age=2147483647
 
+[]
 ```
 ## <a name="get__api__projects_documents_tagged__coma"></a> Get /api/:projects/documents/tagged/:coma
 Retrieves the list of tagged document with tag "tag" for the given project id.
@@ -330,7 +408,15 @@ This service doesn't need to have the document stored in the database (no join i
 Example :
 ```
 curl -i localhost:8080/api/apigen-datashare/documents/tagged/tag_01,tag_02
+HTTP/1.1 200 OK
+Access-Control-Allow-Origin: *
+Content-Type: application/json;charset=UTF-8
+ETag: d751713988987e9331980363e24189ce
+Content-Length: 2
+Connection: keep-alive
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Sun, 18-Apr-2088 22:05:34 GMT; max-age=2147483647
 
+[]
 ```
 ## <a name="options__api__project_documents_tags__docid"></a> Options /api/:project/documents/tags/:docId
 preflight request
@@ -349,7 +435,7 @@ preflight request
 Example :
 ```
 curl localhost:8080/api/apigen-datashare/documents/tags/bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f -d '[\"tag1\",\"tag2\"]'
-
+{"error":""}
 ```
 ## <a name="get__api__project_documents_tags__docid"></a> Get /api/:project/documents/tags/:docId
 Gets all the tags from a document with the user and timestamp.
@@ -360,7 +446,7 @@ Gets all the tags from a document with the user and timestamp.
 Example :
 ```
 curl  http://localhost:8080/api/apigen-datashare/documents/tags/bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f
-
+[]
 ```
 ## <a name="post__api__projectid_documents_batchupdate_tag"></a> Post /api/:projectId/documents/batchUpdate/tag
 Group tag the documents. The document id list and the tag list are passed in the request body.
@@ -374,6 +460,11 @@ It answers 200 if the change has been done.
 Example :
 ```
 curl -i -XPOST  -H "Content-Type: application/json"  localhost:8080/api/apigen-datashare/documents/batchUpdate/tag -d '{"docIds": ["bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f", "7473df320bee9919abe3dc179d7d2861e1ba83ee7fe42c9acee588d886fe9aef0627df6ae26b72f075120c2c9d1c9b61"], "tags": ["foo", "bar"]}'
+HTTP/1.1 200 OK
+Access-Control-Allow-Origin: *
+Content-Length: 0
+Connection: keep-alive
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Sun, 18-Apr-2088 22:05:34 GMT; max-age=2147483647
 
 ```
 ## <a name="post__api__project_documents_batchupdate_untag"></a> Post /api/:project/documents/batchUpdate/untag
@@ -388,7 +479,15 @@ It answers 200 if the change has been done.
 Example :
 ```
 curl -i -XPOST  -H "Content-Type: application/json"  localhost:8080/api/documents/apigen-datashare/batchUpdate/untag -d '{"docIds": ["bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f", "7473df320bee9919abe3dc179d7d2861e1ba83ee7fe42c9acee588d886fe9aef0627df6ae26b72f075120c2c9d1c9b61"], "tags": ["foo", "bar"]}'
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Origin: *
+Content-Type: application/json;charset=UTF-8
+ETag: b71633c3c6c82e3d187d0ef9cde9ad65
+Content-Length: 12
+Connection: keep-alive
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Sun, 18-Apr-2088 22:05:34 GMT; max-age=2147483647
 
+{"error":""}
 ```
 ## <a name="options__api__project_documents_untag__docid"></a> Options /api/:project/documents/untag/:docId
 preflight request
@@ -407,7 +506,13 @@ Untag one document
 
 ```
 curl -i -XPUT localhost:8080/api/apigen-datashare/documents/untag/bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f
+HTTP/1.1 500 Internal Server Error
+Content-Type: application/json;charset=UTF-8
+ETag: bcfd044bfab2d6e03b638afa2709efcc
+Content-Length: 68
+Connection: keep-alive
 
+{"error":"java.lang.IllegalArgumentException: Unable to parse json"}
 ```
 ## <a name="get__api_documents_starred"></a> Get /api/documents/starred
 Retrieves the list of starred document for all projects.
@@ -418,7 +523,7 @@ This service needs to have the document stored in the database.
 
 ```
 curl localhost:8080/api/documents/starred
-
+[]
 ```
 ## <a name="get__api__project_documents_readby__docid"></a> Get /api/:project/documents/readBy/:docId
 Get all users who marked read a document
@@ -429,7 +534,7 @@ Get all users who marked read a document
 Example :
 ```
 curl  http://localhost:8080/api/apigen-datashare/documents/readBy/bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f
-
+[{"id":"apigen"}]
 ```
 ## <a name="post__api__projectid_documents_batchupdate_markreadby"></a> Post /api/:projectId/documents/batchUpdate/markReadBy
 Group mark the documents "read". The id list is passed in the request body as a json list.
@@ -442,7 +547,13 @@ It answers 200 if the change has been done and the number of documents updated i
 Example :
 ```
 curl -i -XPOST -H "Content-Type: application/json" localhost:8080/api/apigen-datashare/documents/batchUpdate/markReadBy -d '["bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f"]'
+HTTP/1.1 500 Internal Server Error
+Content-Type: application/json;charset=UTF-8
+ETag: 218c9905bd0367090ce03556aa8e31df
+Content-Length: 316
+Connection: keep-alive
 
+{"error":"org.jooq.exception.DataAccessException: SQL [insert into document_user_mark_read (doc_id, user_id, prj_id) values (?, ?, ?)]; [SQLITE_CONSTRAINT]  Abort due to constraint violation (UNIQUE constraint failed: document_user_mark_read.doc_id, document_user_mark_read.user_id, document_user_mark_read.prj_id)"}
 ```
 ## <a name="post__api__project_documents_batchupdate_unmarkreadby"></a> Post /api/:project/documents/batchUpdate/unmarkReadBy
 Group unmark the documents. The id list is passed in the request body as a json list.
@@ -456,7 +567,15 @@ It answers 200 if the change has been done and the number of documents updated i
 Example :
 ```
 curl -i -XPOST -H "Content-Type: application/json" localhost:8080/api/apigen-datashare/documents/batchUpdate/unmarkReadBy -d '["bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f"]'
+HTTP/1.1 200 OK
+Access-Control-Allow-Origin: *
+Content-Type: application/json;charset=UTF-8
+ETag: cb9cba297da561bff19badc2a44c6b93
+Content-Length: 12
+Connection: keep-alive
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Sun, 18-Apr-2088 22:05:34 GMT; max-age=2147483647
 
+{"result":1}
 ```
 ## <a name="get__api__project_documents_readby"></a> Get /api/:project/documents/readBy
 Retrieves the list of users who marked read a document for the given project id.
@@ -467,7 +586,15 @@ Retrieves the list of users who marked read a document for the given project id.
 Example :
 ```
 curl -i localhost:8080/api/apigen-datashare/documents/readBy
+HTTP/1.1 200 OK
+Access-Control-Allow-Origin: *
+Content-Type: application/json;charset=UTF-8
+ETag: d751713988987e9331980363e24189ce
+Content-Length: 2
+Connection: keep-alive
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Sun, 18-Apr-2088 22:05:34 GMT; max-age=2147483647
 
+[]
 ```
 ## <a name="get__api__project_documents_documentsreadby__coma"></a> Get /api/:project/documents/documentsReadBy/:coma
 Retrieves the set of marked read documents for the given project id and a list of users
@@ -482,7 +609,15 @@ This service doesn't need to have the document stored in the database (no join i
 Example :
 ```
 curl -i localhost:8080/api/apigen-datashare/documents/documentsReadBy/apigen
+HTTP/1.1 200 OK
+Access-Control-Allow-Origin: *
+Content-Type: application/json;charset=UTF-8
+ETag: d751713988987e9331980363e24189ce
+Content-Length: 2
+Connection: keep-alive
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Sun, 18-Apr-2088 22:05:34 GMT; max-age=2147483647
 
+[]
 ```
 # <a name="/api/index"></a>/api/index
 ## <a name="put__api_index__index"></a> Put /api/index/:index
@@ -493,6 +628,11 @@ Create the index for the current user if it doesn't exist.
 Example :
 ```
 curl -i -XPUT localhost:8080/api/index/apigen-datashare
+HTTP/1.1 200 OK
+Access-Control-Allow-Origin: *
+Content-Length: 0
+Connection: keep-alive
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Sun, 18-Apr-2088 22:05:34 GMT; max-age=2147483647
 
 ```
 ## <a name="options__api_index__index"></a> Options /api/index/:index
@@ -516,7 +656,7 @@ The type requested is "doc" that is the default type of the datashare mapping.
 Example :
 ```
 curl -XPOST -H 'Content-Type: application/json' http://dsenv:8080/api/index/search/datashare/_search -d '{}'
-
+{"error":"net.codestory.http.errors.UnauthorizedException"}
 ```
 ## <a name="get__api_index_search__index__path_"></a> Get /api/index/search/:index/:path:
 Search GET request to Elasticsearch
@@ -528,7 +668,7 @@ Search GET request to Elasticsearch
 Example :
 ```
 curl -H 'Content-Type: application/json' http://dsenv:8080/api/index/search/datashare/_search?q=type:NamedEntity
-
+{"error":"net.codestory.http.errors.UnauthorizedException"}
 ```
 ## <a name="head__api_index_search__index__path_"></a> Head /api/index/search/:index/:path:
 Head request useful for JS api (for example to test if an index exists)
@@ -553,7 +693,7 @@ Returns the named entity with given id and document id.
 Example :
 ```
  curl "localhost:8080/api/apigen-datashare/namedEntities/4c262715b69f33e9ba69c794cc37ce6a90081fa124ca2ef67ab4f0654c72cb250e08f1f8455fbf8e4331f8955300c83a?routing=bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f"
-
+{"category":"ORGANIZATION","mention":"Skype Ltd.","offset":54,"documentId":"bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f","rootDocument":"bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f","extractor":"CORENLP","extractorLanguage":"ENGLISH","mentionNorm":"skype ltd.","id":"4c262715b69f33e9ba69c794cc37ce6a90081fa124ca2ef67ab4f0654c72cb250e08f1f8455fbf8e4331f8955300c83a","partsOfSpeech":null,"hidden":false}
 ```
 ## <a name="options__api__project_namedentities_hide__mentionnorm"></a> Options /api/:project/namedEntities/hide/:mentionNorm
 preflight request for hide
@@ -569,7 +709,15 @@ hide all named entities with the given normalized mention
 Example :
 ```
 curl -i -XPUT localhost:8080/api/namedEntities/hide/xlsx
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Origin: *
+Content-Type: application/json;charset=UTF-8
+ETag: b71633c3c6c82e3d187d0ef9cde9ad65
+Content-Length: 12
+Connection: keep-alive
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Sun, 18-Apr-2088 22:05:34 GMT; max-age=2147483647
 
+{"error":""}
 ```
 # <a name="/ner"></a>/ner
 ## <a name="post__ner_findnames__pipeline"></a> Post /ner/findNames/:pipeline
@@ -582,7 +730,7 @@ When datashare is launched in NER mode (without index) it exposes a name finding
 Example :
 ```
 curl -XPOST http://dsenv:8080/ner/findNames/CORENLP -d "Please find attached a PDF copy of the advance tax clearance obtained for our client John Doe."
-
+[{"category":"PERSON","mention":"John Doe","offset":85,"documentId":"inline","rootDocument":"inline","extractor":"CORENLP","extractorLanguage":"ENGLISH","mentionNorm":"john doe","id":"0f3d791ebfdb2e5ff8f496f7ea7a209831d468732e7237795df9036cf4f7e30565dac54a515f03e75a93e5beb390ec3c","partsOfSpeech":null,"hidden":false}]
 ```
 # <a name="/api"></a>/api
 ## <a name="get__api__project_notes__path_"></a> Get /api/:project/notes/:path:
@@ -618,7 +766,7 @@ If the user doesn't have access to the project she gets a 403 Forbidden
 Example:
 ```
 curl localhost:8080/api/apigen-datashare/notes/path/to/note/for/doc.txt
-
+[{"project":{"name":"apigen-datashare","sourcePath":"file:///vault/apigen-datashare"},"path":"path/to/note","note":"this is a note","variant":"info"}]
 ```
 ## <a name="get__api__project_notes"></a> Get /api/:project/notes
 Gets the list of notes for a project.
@@ -632,7 +780,7 @@ If the user doesn't have access to the project she gets a 403 Forbidden
 Example:
 ```
 curl localhost:8080/api/apigen-datashare/notes
-
+[{"project":{"name":"apigen-datashare","sourcePath":"file:///vault/apigen-datashare"},"path":"path/to/note","note":"this is a note","variant":"info"}]
 ```
 # <a name="/api/project"></a>/api/project
 ## <a name="get__api_project__id"></a> Get /api/project/:id
@@ -645,7 +793,7 @@ Example :
 
 ```
 curl -H 'Content-Type:application/json' localhost:8080/api/project/apigen-datashare
-
+{"name":"apigen-datashare","sourcePath":"file:///vault/apigen-datashare"}
 ```
 )
 ## <a name="get__api_project_isdownloadallowed__id"></a> Get /api/project/isDownloadAllowed/:id
@@ -659,12 +807,25 @@ If the client IP is not in the range, then the file download will be forbidden.
 Example :
 ```
 curl -i -H 'Content-Type:application/json' localhost:8080/api/project/isDownloadAllowed/apigen-datashare
+HTTP/1.1 200 OK
+Access-Control-Allow-Origin: *
+Content-Length: 0
+Connection: keep-alive
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Sun, 18-Apr-2088 22:05:41 GMT; max-age=2147483647
 
 ```
 Example :
 ```
 curl -i -H 'Content-Type:application/json' localhost:8080/api/project/isDownloadAllowed/disallowed-project
+HTTP/1.1 403 Forbidden
+Access-Control-Allow-Origin: *
+Content-Type: application/json;charset=UTF-8
+ETag: b71633c3c6c82e3d187d0ef9cde9ad65
+Content-Length: 12
+Connection: keep-alive
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Sun, 18-Apr-2088 22:05:41 GMT; max-age=2147483647
 
+{"error":""}
 ```
 ## <a name="options__api_project__id"></a> Options /api/project/:id
 Preflight option request
@@ -685,6 +846,11 @@ then it will return 401 (unauthorized)
 Example :
 ```
 curl -I -XDELETE -H 'Content-Type:application/json' localhost:8080/api/project/unknown-project
+HTTP/1.1 500 Internal Server Error
+Content-Type: application/json;charset=UTF-8
+ETag: c5eb8c95b0f9d9607f0ca0dbb7e50f0b
+Content-Length: 66
+Connection: keep-alive
 
 ```
 # <a name="/"></a>/
@@ -703,7 +869,15 @@ gets the public (i.e. without user's information) datashare configuration parame
 Example :
 ```
 curl -i localhost:8080/config
+HTTP/1.1 200 OK
+Access-Control-Allow-Origin: *
+Content-Type: application/json;charset=UTF-8
+ETag: 5eac5c0c1dbfabbb86d18fe84c1dd8c4
+Content-Length: 848
+Connection: keep-alive
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Sun, 18-Apr-2088 22:05:41 GMT; max-age=2147483647
 
+{"parserParallelism":"1","cors":"*","dataDir":"doc/apigen/docs","parallelism":"4","foo":"bar","scrollSlices":"1","backHost":"http://localhost:8888","elasticsearchDataPath":"/home/datashare/es","redisPoolSize":"1","protectedUriPrefix":"/api/","mode":"LOCAL","previewHost":"http://localhost:5000","clusterName":"datashare","nlpParallelism":"1","busType":"memory","defaultProject":"apigen-datashare","scrollSize":"1000","ocr":"true","oauthAuthorizeUrl":"http://xemx:3001/oauth/authorize","dataSourceUrl":"jdbc:sqlite:file:/home/dev/src/datashare/doc/apigen/apigen.db","oauthTokenUrl":"http://xemx:3001/oauth/token","defaultUserName":"apigen","frontHost":"http://localhost:","tcpListenPort":"8080","queueName":"extract:queue","oauthApiUrl":"http://xemx:3001/api/v1/me.json","queueType":"memory","filterSet":"extract:filter","sessionTtlSeconds":"43200"}
 ```
 ## <a name="get__version"></a> Get /version
 Gets the versions (front/back/docker) of datashare.
@@ -713,7 +887,15 @@ Gets the versions (front/back/docker) of datashare.
 Example :
 ```
 curl -i localhost:8080/version
+HTTP/1.1 200 OK
+Access-Control-Allow-Origin: *
+Content-Type: application/json;charset=UTF-8
+ETag: 100cce2bef65598b0d540e2c56197c66
+Content-Length: 827
+Connection: keep-alive
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Sun, 18-Apr-2088 22:05:41 GMT; max-age=2147483647
 
+{"git.build.user.email":"maximevanza@live.fr","git.build.host":"dev","git.dirty":"false","git.remote.origin.url":"git@github.com:ICIJ/datashare.git","git.closest.tag.name":"","git.commit.id.describe-short":"8c9eadb","git.commit.user.email":"maximevanza@live.fr","git.commit.time":"2020-03-31T15:22:18+0000","git.commit.message.full":"[refactoring] rename API endpoints for ReadBy funcs (back)","git.build.version":"5.9.21","git.commit.message.short":"[refactoring] rename API endpoints for ReadBy funcs (back)","git.commit.id.abbrev":"8c9eadb","git.branch":"master","git.build.user.name":"Maxime Vanza","git.closest.tag.commit.count":"","git.commit.id.describe":"8c9eadb","git.commit.id":"8c9eadbec85b9f8dd9596d45fd5241c91403fe04","git.tags":"","git.build.time":"2020-03-31T15:46:12+0000","git.commit.user.name":"Maxime Vanza"}
 ```
 # <a name="/api/task"></a>/api/task
 ## <a name="get__api_task_all"></a> Get /api/task/all
@@ -724,7 +906,7 @@ gets all the user tasks
 Example :
 ```
 curl localhost:8080/api/task/all
-
+[]
 ```
 ## <a name="get__api_task__name"></a> Get /api/task/:name
 gets one task with its id
@@ -735,7 +917,7 @@ gets one task with its id
 Example :
 ```
 curl localhost:8080/api/task/21148262
-
+{"error":"java.lang.NullPointerException"}
 ```
 ## <a name="post__api_task_batchupdate_index"></a> Post /api/task/batchUpdate/index
 index files from the queue
@@ -746,7 +928,7 @@ index files from the queue
 Example :
 ```
 curl -XPOST localhost:8080/api/task/batchUpdate/index -d '{}'
-
+{"name":"org.icij.datashare.tasks.IndexTask@6118c9b6","state":"RUNNING","progress":"NaN"}
 ```
 ## <a name="post__api_task_batchupdate_index_file"></a> Post /api/task/batchUpdate/index/file
 Indexes files in a directory (with docker, it is the mounted directory that is scanned)
@@ -757,7 +939,7 @@ Indexes files in a directory (with docker, it is the mounted directory that is s
 Example :
 ```
 curl -XPOST localhost:8080/api/task/batchUpdate/index/file -d '{}'
-
+[{"name":"org.icij.datashare.tasks.ScanTask@18e46754","state":"RUNNING","progress":-2.0},{"name":"org.icij.datashare.tasks.IndexTask@3322f578","state":"RUNNING","progress":0.0}]
 ```
 ## <a name="post__api_task_batchupdate_index__filepath_"></a> Post /api/task/batchUpdate/index/:filePath:
 Indexes all files of a directory with the given path.
@@ -777,7 +959,7 @@ Scans recursively a directory with the given path
 Example :
 ```
 curl -XPOST localhost:8080/api/task/batchUpdate/index/home/dev/mydir
-
+{"error":"java.lang.IllegalArgumentException: Unable to parse json"}
 ```
 ## <a name="post__api_task_clean"></a> Post /api/task/clean
 Cleans all DONE tasks.
@@ -787,7 +969,7 @@ Cleans all DONE tasks.
 Example :
 ```
 curl -XPOST -d '{}' http://dsenv:8080/api/task/clean/
-
+{"error":""}
 ```
 ## <a name="post__api_task_batchsearch"></a> Post /api/task/batchSearch
 Run batch searches
@@ -797,7 +979,7 @@ Run batch searches
 Example :
 ```
 curl -XPOST localhost:8080/api/task/batchSearch
-
+{"name":"org.icij.datashare.tasks.BatchSearchRunner@6eff9502","state":"RUNNING","progress":0.0}
 ```
 ## <a name="put__api_task_stop__taskid_"></a> Put /api/task/stop/:taskId:
 Cancels the task with the given name. It answers 200 with the cancellation status `true|false`
@@ -831,7 +1013,7 @@ and extract named entities for all these documents.
 Example :
 ```
 curl -XPOST http://dsenv:8080/api/task/findNames/CORENLP
-
+{"error":"java.lang.IllegalArgumentException: Unable to parse json"}
 ```
 ## <a name="jsoninclude__api_taskjsoninclude"></a> JsonInclude /api/taskJsonInclude
 # <a name="/api/users"></a>/api/users
@@ -843,5 +1025,13 @@ gets the user's session information
 Example :
 ```
 curl -i localhost:8080/api/users/me
+HTTP/1.1 200 OK
+Access-Control-Allow-Origin: *
+Content-Type: application/json;charset=UTF-8
+ETag: 76f6c907ad650e8ee2cf3712d5b98a21
+Content-Length: 58
+Connection: keep-alive
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Sun, 18-Apr-2088 22:05:43 GMT; max-age=2147483647
 
+{"uid":"apigen","datashare_projects":["apigen-datashare"]}
 ```
