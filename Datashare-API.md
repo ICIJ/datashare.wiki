@@ -24,16 +24,16 @@ Generated with https://github.com/ICIJ/fluent-http-apigen
   - [Options /api/:project/documents/tags/:docId](#options__api__project_documents_tags__docid)
   - [Put /api/:project/documents/tags/:docId?routing=:routing](#put__api__project_documents_tags__docid?routing=_routing)
   - [Get /api/:project/documents/tags/:docId](#get__api__project_documents_tags__docid)
-  - [Post /api/:projectId/documents/batchUpdate/tag](#post__api__projectid_documents_batchupdate_tag)
+  - [Post /api/:project/documents/batchUpdate/tag](#post__api__project_documents_batchupdate_tag)
   - [Post /api/:project/documents/batchUpdate/untag](#post__api__project_documents_batchupdate_untag)
   - [Options /api/:project/documents/untag/:docId](#options__api__project_documents_untag__docid)
   - [Put /api/:project/documents/untag/:docId?routing=:routing](#put__api__project_documents_untag__docid?routing=_routing)
   - [Get /api/documents/starred](#get__api_documents_starred)
-  - [Get /api/:project/documents/readBy/:docId](#get__api__project_documents_readby__docid)
-  - [Post /api/:projectId/documents/batchUpdate/markReadBy](#post__api__projectid_documents_batchupdate_markreadby)
-  - [Post /api/:project/documents/batchUpdate/unmarkReadBy](#post__api__project_documents_batchupdate_unmarkreadby)
-  - [Get /api/:project/documents/readBy](#get__api__project_documents_readby)
-  - [Get /api/:project/documents/documentsReadBy/:coma](#get__api__project_documents_documentsreadby__coma)
+  - [Get /api/users/recommendations?project=:project](#get__api_users_recommendations?project=_project)
+  - [Get /api/users/recommendationsby?project=:project](#get__api_users_recommendationsby?project=_project)
+  - [Get /api/:project/documents/recommendations?userids=:coma](#get__api__project_documents_recommendations?userids=_coma)
+  - [Post /api/:project/documents/batchUpdate/recommend](#post__api__project_documents_batchupdate_recommend)
+  - [Post /api/:project/documents/batchUpdate/unrecommend](#post__api__project_documents_batchupdate_unrecommend)
 - [/api/index](#/api/index)
   - [Put /api/index/:index](#put__api_index__index)
   - [Options /api/index/:index](#options__api_index__index)
@@ -121,7 +121,7 @@ HTTP/1.1 204 No Content
 Access-Control-Allow-Origin: *
 Content-Length: 0
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 26-Apr-2088 19:12:36 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:50 GMT; max-age=2147483647
 
 ```
 
@@ -142,7 +142,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: b71633c3c6c82e3d187d0ef9cde9ad65
 Content-Length: 12
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 26-Apr-2088 19:12:36 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:50 GMT; max-age=2147483647
 
 {"error":""}
 ```
@@ -255,7 +255,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: 606684c706bd91859072e90e8876368e
 Content-Length: 862
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 26-Apr-2088 19:12:36 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:50 GMT; max-age=2147483647
 
 {"parserParallelism":"1","cors":"*","dataDir":"doc/apigen/docs","parallelism":"4","scrollSlices":"1","backHost":"http://localhost:8888","elasticsearchDataPath":"/home/datashare/es","redisPoolSize":"1","protectedUriPrefix":"/api/","mode":"LOCAL","previewHost":"http://localhost:5000","clusterName":"datashare","nlpParallelism":"1","busType":"memory","defaultProject":"apigen-datashare","scrollSize":"1000","ocr":"true","oauthAuthorizeUrl":"http://xemx:3001/oauth/authorize","dataSourceUrl":"jdbc:sqlite:file:/home/dev/src/datashare/doc/apigen/apigen.db","oauthTokenUrl":"http://xemx:3001/oauth/token","defaultUserName":"apigen","frontHost":"http://localhost:","tcpListenPort":"8080","queueName":"extract:queue","oauthApiUrl":"http://xemx:3001/api/v1/me.json","queueType":"memory","browserOpenLink":"false","filterSet":"extract:filter","sessionTtlSeconds":"43200"}
 ```
@@ -268,6 +268,7 @@ Preflight for config.
 update the datashare configuration with provided body. It will save the configuration on disk.
 
 Returns 404 if configuration is not found. It means that the configuration file has not been set (or is not readable)
+Returns 403 if we are in SERVER mode
 
 The configuration priority is basically
 DS_DOCKER_* variables > command line. I.e. > -c file > classpath:datashare.properties :
@@ -276,10 +277,10 @@ DS_DOCKER_* variables > command line. I.e. > -c file > classpath:datashare.prope
 - if a file is given (w/ -c path/to/file) to the command line it will be read and used but the command line is still prioritised (it can be empty or not present)
 - if no file is given, we are looking for datashare.properties in the classpath (for example in /dist)
 - if none of the two above cases is fulfilled we are taking the default CLI parameters (and those given by the user)
-- if there are common parameters in CLI and a config file, the config file "wins"
+- if there are common parameters in CLI and a config file, the command line "wins"
 - if a config file is not writable then 404 will be returned (and a WARN will be logged at start)
 
-* **Return** 200 or 404
+* **Return** 200 or 404 or 403
 
 Example :
 ```
@@ -290,7 +291,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: b71633c3c6c82e3d187d0ef9cde9ad65
 Content-Length: 12
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 26-Apr-2088 19:12:36 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:50 GMT; max-age=2147483647
 
 {"error":""}
 ```
@@ -320,7 +321,7 @@ Content-Type: text/plain
 ETag: 8f1cdb75be4a54bfc6bcfe8be5a2c6f4
 Content-Length: 854
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 26-Apr-2088 19:12:36 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:51 GMT; max-age=2147483647
 
 This is an embedded doc test on behalf of our client 'Skype Ltd.'.
 
@@ -351,7 +352,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: f3e08ec610a65d7274b42ef66cfb631f
 Content-Length: 12
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 26-Apr-2088 19:12:36 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:51 GMT; max-age=2147483647
 
 {"result":0}
 ```
@@ -373,7 +374,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: cb9cba297da561bff19badc2a44c6b93
 Content-Length: 12
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 26-Apr-2088 19:12:36 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:51 GMT; max-age=2147483647
 
 {"result":1}
 ```
@@ -392,7 +393,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: d751713988987e9331980363e24189ce
 Content-Length: 2
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 26-Apr-2088 19:12:36 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:51 GMT; max-age=2147483647
 
 []
 ```
@@ -414,7 +415,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: d751713988987e9331980363e24189ce
 Content-Length: 2
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 26-Apr-2088 19:12:36 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:51 GMT; max-age=2147483647
 
 []
 ```
@@ -448,7 +449,7 @@ Example :
 curl  http://localhost:8080/api/apigen-datashare/documents/tags/bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f
 []
 ```
-## <a name="post__api__projectid_documents_batchupdate_tag"></a> Post /api/:projectId/documents/batchUpdate/tag
+## <a name="post__api__project_documents_batchupdate_tag"></a> Post /api/:project/documents/batchUpdate/tag
 Group tag the documents. The document id list and the tag list are passed in the request body.
 
 It answers 200 if the change has been done.
@@ -464,7 +465,7 @@ HTTP/1.1 200 OK
 Access-Control-Allow-Origin: *
 Content-Length: 0
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 26-Apr-2088 19:12:36 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:51 GMT; max-age=2147483647
 
 ```
 ## <a name="post__api__project_documents_batchupdate_untag"></a> Post /api/:project/documents/batchUpdate/untag
@@ -485,7 +486,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: b71633c3c6c82e3d187d0ef9cde9ad65
 Content-Length: 12
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 26-Apr-2088 19:12:36 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:51 GMT; max-age=2147483647
 
 {"error":""}
 ```
@@ -525,59 +526,7 @@ This service needs to have the document stored in the database.
 curl localhost:8080/api/documents/starred
 []
 ```
-## <a name="get__api__project_documents_readby__docid"></a> Get /api/:project/documents/readBy/:docId
-Get all users who marked read a document
-* **Parameter** projectId
-* **Parameter** docId
-* **Return** 200 and the list of tags
-
-Example :
-```
-curl  http://localhost:8080/api/apigen-datashare/documents/readBy/bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f
-[{"id":"apigen"}]
-```
-## <a name="post__api__projectid_documents_batchupdate_markreadby"></a> Post /api/:projectId/documents/batchUpdate/markReadBy
-Group mark the documents "read". The id list is passed in the request body as a json list.
-
-It answers 200 if the change has been done and the number of documents updated in the response body.
-* **Parameter** projectId
-* **Parameter** docIds as json
-* **Return** 200 and the number of documents marked
-
-Example :
-```
-curl -i -XPOST -H "Content-Type: application/json" localhost:8080/api/apigen-datashare/documents/batchUpdate/markReadBy -d '["bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f"]'
-HTTP/1.1 500 Internal Server Error
-Content-Type: application/json;charset=UTF-8
-ETag: 218c9905bd0367090ce03556aa8e31df
-Content-Length: 316
-Connection: keep-alive
-
-{"error":"org.jooq.exception.DataAccessException: SQL [insert into document_user_mark_read (doc_id, user_id, prj_id) values (?, ?, ?)]; [SQLITE_CONSTRAINT]  Abort due to constraint violation (UNIQUE constraint failed: document_user_mark_read.doc_id, document_user_mark_read.user_id, document_user_mark_read.prj_id)"}
-```
-## <a name="post__api__project_documents_batchupdate_unmarkreadby"></a> Post /api/:project/documents/batchUpdate/unmarkReadBy
-Group unmark the documents. The id list is passed in the request body as a json list.
-
-It answers 200 if the change has been done and the number of documents updated in the response body.
-
-* **Parameter** projectId
-* **Parameter** docIds as json
-* **Return** 200 and the number of documents unmarked
-
-Example :
-```
-curl -i -XPOST -H "Content-Type: application/json" localhost:8080/api/apigen-datashare/documents/batchUpdate/unmarkReadBy -d '["bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f"]'
-HTTP/1.1 200 OK
-Access-Control-Allow-Origin: *
-Content-Type: application/json;charset=UTF-8
-ETag: cb9cba297da561bff19badc2a44c6b93
-Content-Length: 12
-Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 26-Apr-2088 19:12:36 GMT; max-age=2147483647
-
-{"result":1}
-```
-## <a name="get__api__project_documents_readby"></a> Get /api/:project/documents/readBy
+## <a name="get__api_users_recommendations?project=_project"></a> Get /api/users/recommendations?project=:project
 Retrieves the list of users who marked read a document for the given project id.
 
 * **Parameter** projectId
@@ -585,18 +534,29 @@ Retrieves the list of users who marked read a document for the given project id.
 
 Example :
 ```
-curl -i localhost:8080/api/apigen-datashare/documents/readBy
+curl -i localhost:8080/api/users/recommendations?project=apigen-datashare
 HTTP/1.1 200 OK
 Access-Control-Allow-Origin: *
 Content-Type: application/json;charset=UTF-8
-ETag: d751713988987e9331980363e24189ce
-Content-Length: 2
+ETag: 250e368d0ab2ef5c50724e5fd268cfb5
+Content-Length: 17
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 26-Apr-2088 19:12:36 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:51 GMT; max-age=2147483647
 
-[]
+[{"id":"apigen"}]
 ```
-## <a name="get__api__project_documents_documentsreadby__coma"></a> Get /api/:project/documents/documentsReadBy/:coma
+## <a name="get__api_users_recommendationsby?project=_project"></a> Get /api/users/recommendationsby?project=:project
+Get all users who marked read a document
+* **Parameter** projectId
+* **Parameter** comaSeparatedDocIds
+* **Return** 200 and the list of tags
+
+Example :
+```
+curl  http://localhost:8080/api/users/recommendations?project=apigen-datashare&docIds=bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f
+[{"id":"apigen"}]
+```
+## <a name="get__api__project_documents_recommendations?userids=_coma"></a> Get /api/:project/documents/recommendations?userids=:coma
 Retrieves the set of marked read documents for the given project id and a list of users
 provided in the url.
 
@@ -608,16 +568,57 @@ This service doesn't need to have the document stored in the database (no join i
 
 Example :
 ```
-curl -i localhost:8080/api/apigen-datashare/documents/documentsReadBy/apigen
+curl -i localhost:8080/api/apigen-datashare/documents/recommendations?userids=apigen
 HTTP/1.1 200 OK
 Access-Control-Allow-Origin: *
 Content-Type: application/json;charset=UTF-8
-ETag: d751713988987e9331980363e24189ce
-Content-Length: 2
+ETag: 522f24330c4e01bd4bfa8f275726b982
+Content-Length: 100
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 26-Apr-2088 19:12:37 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:51 GMT; max-age=2147483647
 
-[]
+["bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f"]
+```
+## <a name="post__api__project_documents_batchupdate_recommend"></a> Post /api/:project/documents/batchUpdate/recommend
+Group mark the documents "read". The id list is passed in the request body as a json list.
+
+It answers 200 if the change has been done and the number of documents updated in the response body.
+* **Parameter** projectId
+* **Parameter** docIds as json
+* **Return** 200 and the number of documents marked
+
+Example :
+```
+curl -i -XPOST -H "Content-Type: application/json" localhost:8080/api/apigen-datashare/documents/batchUpdate/recommend -d '["bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f"]'
+HTTP/1.1 500 Internal Server Error
+Content-Type: application/json;charset=UTF-8
+ETag: 218c9905bd0367090ce03556aa8e31df
+Content-Length: 316
+Connection: keep-alive
+
+{"error":"org.jooq.exception.DataAccessException: SQL [insert into document_user_mark_read (doc_id, user_id, prj_id) values (?, ?, ?)]; [SQLITE_CONSTRAINT]  Abort due to constraint violation (UNIQUE constraint failed: document_user_mark_read.doc_id, document_user_mark_read.user_id, document_user_mark_read.prj_id)"}
+```
+## <a name="post__api__project_documents_batchupdate_unrecommend"></a> Post /api/:project/documents/batchUpdate/unrecommend
+Group unmark the documents. The id list is passed in the request body as a json list.
+
+It answers 200 if the change has been done and the number of documents updated in the response body.
+
+* **Parameter** projectId
+* **Parameter** docIds as json
+* **Return** 200 and the number of documents unmarked
+
+Example :
+```
+curl -i -XPOST -H "Content-Type: application/json" localhost:8080/api/apigen-datashare/documents/batchUpdate/unrecommend -d '["bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f"]'
+HTTP/1.1 200 OK
+Access-Control-Allow-Origin: *
+Content-Type: application/json;charset=UTF-8
+ETag: cb9cba297da561bff19badc2a44c6b93
+Content-Length: 12
+Connection: keep-alive
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:51 GMT; max-age=2147483647
+
+{"result":1}
 ```
 # <a name="/api/index"></a>/api/index
 ## <a name="put__api_index__index"></a> Put /api/index/:index
@@ -632,7 +633,7 @@ HTTP/1.1 200 OK
 Access-Control-Allow-Origin: *
 Content-Length: 0
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 26-Apr-2088 19:12:37 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:51 GMT; max-age=2147483647
 
 ```
 ## <a name="options__api_index__index"></a> Options /api/index/:index
@@ -715,7 +716,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: b71633c3c6c82e3d187d0ef9cde9ad65
 Content-Length: 12
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 26-Apr-2088 19:12:37 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:51 GMT; max-age=2147483647
 
 {"error":""}
 ```
@@ -811,7 +812,7 @@ HTTP/1.1 200 OK
 Access-Control-Allow-Origin: *
 Content-Length: 0
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 26-Apr-2088 19:12:44 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:58 GMT; max-age=2147483647
 
 ```
 Example :
@@ -823,7 +824,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: b71633c3c6c82e3d187d0ef9cde9ad65
 Content-Length: 12
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 26-Apr-2088 19:12:44 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:58 GMT; max-age=2147483647
 
 {"error":""}
 ```
@@ -875,7 +876,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: 7a85ceae7fe8adc9003d001256b2725a
 Content-Length: 874
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 26-Apr-2088 19:12:44 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:58 GMT; max-age=2147483647
 
 {"parserParallelism":"1","cors":"*","dataDir":"doc/apigen/docs","parallelism":"4","foo":"bar","scrollSlices":"1","backHost":"http://localhost:8888","elasticsearchDataPath":"/home/datashare/es","redisPoolSize":"1","protectedUriPrefix":"/api/","mode":"LOCAL","previewHost":"http://localhost:5000","clusterName":"datashare","nlpParallelism":"1","busType":"memory","defaultProject":"apigen-datashare","scrollSize":"1000","ocr":"true","oauthAuthorizeUrl":"http://xemx:3001/oauth/authorize","dataSourceUrl":"jdbc:sqlite:file:/home/dev/src/datashare/doc/apigen/apigen.db","oauthTokenUrl":"http://xemx:3001/oauth/token","defaultUserName":"apigen","frontHost":"http://localhost:","tcpListenPort":"8080","queueName":"extract:queue","oauthApiUrl":"http://xemx:3001/api/v1/me.json","queueType":"memory","browserOpenLink":"false","filterSet":"extract:filter","sessionTtlSeconds":"43200"}
 ```
@@ -890,12 +891,12 @@ curl -i localhost:8080/version
 HTTP/1.1 200 OK
 Access-Control-Allow-Origin: *
 Content-Type: application/json;charset=UTF-8
-ETag: 1d43e079abb3d880d78043f35389696f
-Content-Length: 858
+ETag: 8ea2c55c20c5d53cc5ba876a33016416
+Content-Length: 820
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 26-Apr-2088 19:12:44 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:58 GMT; max-age=2147483647
 
-{"git.build.user.email":"maximevanza@live.fr","git.build.host":"dev","git.dirty":"true","git.remote.origin.url":"git@github.com:ICIJ/datashare.git","git.closest.tag.name":"","git.commit.id.describe-short":"ac6c70b-dirty","git.commit.user.email":"maximevanza@live.fr","git.commit.time":"2020-04-08T14:53:51+0000","git.commit.message.full":"[#310] setting command line priority over conf file\n\nby replacing merge by override","git.build.version":"5.10.7","git.commit.message.short":"[#310] setting command line priority over conf file","git.commit.id.abbrev":"ac6c70b","git.branch":"master","git.build.user.name":"Maxime Vanza","git.closest.tag.commit.count":"","git.commit.id.describe":"ac6c70b-dirty","git.commit.id":"ac6c70b1089ab134f7f184726428a32565075885","git.tags":"","git.build.time":"2020-04-08T15:51:38+0000","git.commit.user.name":"Maxime Vanza"}
+{"git.build.user.email":"maximevanza@live.fr","git.build.host":"dev","git.dirty":"false","git.remote.origin.url":"git@github.com:ICIJ/datashare.git","git.closest.tag.name":"","git.commit.id.describe-short":"6da82a6","git.commit.user.email":"maximevanza@live.fr","git.commit.time":"2020-04-10T15:46:10+0000","git.commit.message.full":"[#432] Back : API endpoints and java functions renamed","git.build.version":"5.10.12","git.commit.message.short":"[#432] Back : API endpoints and java functions renamed","git.commit.id.abbrev":"6da82a6","git.branch":"master","git.build.user.name":"Maxime Vanza","git.closest.tag.commit.count":"","git.commit.id.describe":"6da82a6","git.commit.id":"6da82a6e77cf118f19db52baa9925d222bdeaf48","git.tags":"","git.build.time":"2020-04-10T15:48:20+0000","git.commit.user.name":"Maxime Vanza"}
 ```
 # <a name="/api/task"></a>/api/task
 ## <a name="get__api_task_all"></a> Get /api/task/all
@@ -928,7 +929,7 @@ index files from the queue
 Example :
 ```
 curl -XPOST localhost:8080/api/task/batchUpdate/index -d '{}'
-{"name":"org.icij.datashare.tasks.IndexTask@a0f5181","state":"RUNNING","progress":"NaN"}
+{"name":"org.icij.datashare.tasks.IndexTask@522611da","state":"RUNNING","progress":"NaN"}
 ```
 ## <a name="post__api_task_batchupdate_index_file"></a> Post /api/task/batchUpdate/index/file
 Indexes files in a directory (with docker, it is the mounted directory that is scanned)
@@ -939,7 +940,7 @@ Indexes files in a directory (with docker, it is the mounted directory that is s
 Example :
 ```
 curl -XPOST localhost:8080/api/task/batchUpdate/index/file -d '{}'
-[{"name":"org.icij.datashare.tasks.ScanTask@58b17a98","state":"RUNNING","progress":-2.0},{"name":"org.icij.datashare.tasks.IndexTask@3154c5ad","state":"RUNNING","progress":0.0}]
+[{"name":"org.icij.datashare.tasks.ScanTask@28f98790","state":"RUNNING","progress":-2.0},{"name":"org.icij.datashare.tasks.IndexTask@39c231db","state":"RUNNING","progress":0.0}]
 ```
 ## <a name="post__api_task_batchupdate_index__filepath_"></a> Post /api/task/batchUpdate/index/:filePath:
 Indexes all files of a directory with the given path.
@@ -979,7 +980,7 @@ Run batch searches
 Example :
 ```
 curl -XPOST localhost:8080/api/task/batchSearch
-{"name":"org.icij.datashare.tasks.BatchSearchRunner@5c872916","state":"RUNNING","progress":0.0}
+{"name":"org.icij.datashare.tasks.BatchSearchRunner@2cacb33f","state":"RUNNING","progress":0.0}
 ```
 ## <a name="put__api_task_stop__taskid_"></a> Put /api/task/stop/:taskId:
 Cancels the task with the given name. It answers 200 with the cancellation status `true|false`
@@ -1031,7 +1032,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: 76f6c907ad650e8ee2cf3712d5b98a21
 Content-Length: 58
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Mon, 26-Apr-2088 19:12:46 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:05:00 GMT; max-age=2147483647
 
 {"uid":"apigen","datashare_projects":["apigen-datashare"]}
 ```
