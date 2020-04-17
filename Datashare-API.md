@@ -11,10 +11,6 @@ Generated with https://github.com/ICIJ/fluent-http-apigen
   - [Post /api/batch/search/result/:batchid](#post__api_batch_search_result__batchid)
   - [Get /api/batch/search/result/csv/:batchid](#get__api_batch_search_result_csv__batchid)
   - [Delete /api/batch/search](#delete__api_batch_search)
-- [/api/config](#/api/config)
-  - [Get /api/config](#get__api_config)
-  - [Options /api/config](#options__api_config)
-  - [Patch /api/config](#patch__api_config)
 - [/api](#/api)
   - [Get /api/:project/documents/src/:id?routing=:routing](#get__api__project_documents_src__id?routing=_routing)
   - [Post /api/:project/documents/batchUpdate/star](#post__api__project_documents_batchupdate_star)
@@ -57,8 +53,12 @@ Generated with https://github.com/ICIJ/fluent-http-apigen
   - [Delete /api/project/:id](#delete__api_project__id)
 - [/](#/)
   - [Get /](#get__)
-  - [Get /config](#get__config)
+  - [Get /settings](#get__settings)
   - [Get /version](#get__version)
+- [/api/settings](#/api/settings)
+  - [Get /api/settings](#get__api_settings)
+  - [Options /api/settings](#options__api_settings)
+  - [Patch /api/settings](#patch__api_settings)
 - [/api/task](#/api/task)
   - [Get /api/task/all](#get__api_task_all)
   - [Get /api/task/:name](#get__api_task__name)
@@ -121,7 +121,7 @@ HTTP/1.1 204 No Content
 Access-Control-Allow-Origin: *
 Content-Length: 0
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:50 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 05-May-2088 11:35:29 GMT; max-age=2147483647
 
 ```
 
@@ -142,7 +142,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: b71633c3c6c82e3d187d0ef9cde9ad65
 Content-Length: 12
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:50 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 05-May-2088 11:35:29 GMT; max-age=2147483647
 
 {"error":""}
 ```
@@ -240,61 +240,6 @@ Example :
 curl -XDELETE localhost:8080/api/batch/search
 
 ```
-# <a name="/api/config"></a>/api/config
-## <a name="get__api_config"></a> Get /api/config
-gets the private datashare configuration with user's information
-
-* **Return** 200 and the json config
-
-Example :
-```
-curl -i localhost:8080/api/config
-HTTP/1.1 200 OK
-Access-Control-Allow-Origin: *
-Content-Type: application/json;charset=UTF-8
-ETag: 606684c706bd91859072e90e8876368e
-Content-Length: 862
-Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:50 GMT; max-age=2147483647
-
-{"parserParallelism":"1","cors":"*","dataDir":"doc/apigen/docs","parallelism":"4","scrollSlices":"1","backHost":"http://localhost:8888","elasticsearchDataPath":"/home/datashare/es","redisPoolSize":"1","protectedUriPrefix":"/api/","mode":"LOCAL","previewHost":"http://localhost:5000","clusterName":"datashare","nlpParallelism":"1","busType":"memory","defaultProject":"apigen-datashare","scrollSize":"1000","ocr":"true","oauthAuthorizeUrl":"http://xemx:3001/oauth/authorize","dataSourceUrl":"jdbc:sqlite:file:/home/dev/src/datashare/doc/apigen/apigen.db","oauthTokenUrl":"http://xemx:3001/oauth/token","defaultUserName":"apigen","frontHost":"http://localhost:","tcpListenPort":"8080","queueName":"extract:queue","oauthApiUrl":"http://xemx:3001/api/v1/me.json","queueType":"memory","browserOpenLink":"false","filterSet":"extract:filter","sessionTtlSeconds":"43200"}
-```
-## <a name="options__api_config"></a> Options /api/config
-Preflight for config.
-
-* **Parameter** context
-* **Return** 200 with PATCH
-## <a name="patch__api_config"></a> Patch /api/config
-update the datashare configuration with provided body. It will save the configuration on disk.
-
-Returns 404 if configuration is not found. It means that the configuration file has not been set (or is not readable)
-Returns 403 if we are in SERVER mode
-
-The configuration priority is basically
-DS_DOCKER_* variables > command line. I.e. > -c file > classpath:datashare.properties :
-
-- DS_DOCKER_* variables will be taken and override all keys (if any similar keys exist)
-- if a file is given (w/ -c path/to/file) to the command line it will be read and used but the command line is still prioritised (it can be empty or not present)
-- if no file is given, we are looking for datashare.properties in the classpath (for example in /dist)
-- if none of the two above cases is fulfilled we are taking the default CLI parameters (and those given by the user)
-- if there are common parameters in CLI and a config file, the command line "wins"
-- if a config file is not writable then 404 will be returned (and a WARN will be logged at start)
-
-* **Return** 200 or 404 or 403
-
-Example :
-```
-curl -i -XPATCH -H 'Content-Type: application/json' localhost:8080/api/config -d '{"data":{"foo":"bar"}}'
-HTTP/1.1 404 Not Found
-Access-Control-Allow-Origin: *
-Content-Type: application/json;charset=UTF-8
-ETag: b71633c3c6c82e3d187d0ef9cde9ad65
-Content-Length: 12
-Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:50 GMT; max-age=2147483647
-
-{"error":""}
-```
 # <a name="/api"></a>/api
 ## <a name="get__api__project_documents_src__id?routing=_routing"></a> Get /api/:project/documents/src/:id?routing=:routing
 Returns the file from the index with the index id and the root document (if embedded document).
@@ -314,26 +259,13 @@ Example :
 
 ```
 curl -i http://localhost:8080/api/apigen-datashare/documents/src/bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f
-HTTP/1.1 200 OK
-Content-Disposition: attachment;filename="doc1.txt"
-Access-Control-Allow-Origin: *
-Content-Type: text/plain
-ETag: 8f1cdb75be4a54bfc6bcfe8be5a2c6f4
-Content-Length: 854
+HTTP/1.1 500 Internal Server Error
+Content-Type: application/json;charset=UTF-8
+ETag: d8459144a71449b4223b6a7080cf3007
+Content-Length: 139
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:51 GMT; max-age=2147483647
 
-This is an embedded doc test on behalf of our client 'Skype Ltd.'.
-
-What is Skype Ltd. ?
-
-Skype Ltd. is for doing things together, whenever you’re apart. 
-
-With Skype Ltd., you can share a story, celebrate a birthday, learn a language, hold a meeting, work with colleagues – just about anything you need to do together every day. You can use Skype Ltd. on whatever works best for you - on your phone or computer or a TV with Skype Ltd. on it. It is free to start using Skype Ltd. - to speak, see and instant message other people on Skype Ltd. for example. You can even try out group video, with the latest version of Skype Ltd.
-
-Skype is heavily used by a lot of people around the world. For example Trump is using frequently skype app to discuss all political issues with his advisors.
-
-Don't hesitate to contact us on contact@skype.com.
+{"error":"[apigen-datashare] ElasticsearchStatusException[Elasticsearch exception [type=index_not_found_exception, reason=no such index]]"}
 ```
 ## <a name="post__api__project_documents_batchupdate_star"></a> Post /api/:project/documents/batchUpdate/star
 Group star the documents. The id list is passed in the request body as a json list.
@@ -352,7 +284,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: f3e08ec610a65d7274b42ef66cfb631f
 Content-Length: 12
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:51 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 05-May-2088 11:35:29 GMT; max-age=2147483647
 
 {"result":0}
 ```
@@ -374,7 +306,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: cb9cba297da561bff19badc2a44c6b93
 Content-Length: 12
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:51 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 05-May-2088 11:35:29 GMT; max-age=2147483647
 
 {"result":1}
 ```
@@ -393,7 +325,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: d751713988987e9331980363e24189ce
 Content-Length: 2
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:51 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 05-May-2088 11:35:29 GMT; max-age=2147483647
 
 []
 ```
@@ -415,7 +347,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: d751713988987e9331980363e24189ce
 Content-Length: 2
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:51 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 05-May-2088 11:35:29 GMT; max-age=2147483647
 
 []
 ```
@@ -461,12 +393,13 @@ It answers 200 if the change has been done.
 Example :
 ```
 curl -i -XPOST  -H "Content-Type: application/json"  localhost:8080/api/apigen-datashare/documents/batchUpdate/tag -d '{"docIds": ["bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f", "7473df320bee9919abe3dc179d7d2861e1ba83ee7fe42c9acee588d886fe9aef0627df6ae26b72f075120c2c9d1c9b61"], "tags": ["foo", "bar"]}'
-HTTP/1.1 200 OK
-Access-Control-Allow-Origin: *
-Content-Length: 0
+HTTP/1.1 500 Internal Server Error
+Content-Type: application/json;charset=UTF-8
+ETag: d8459144a71449b4223b6a7080cf3007
+Content-Length: 139
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:51 GMT; max-age=2147483647
 
+{"error":"[apigen-datashare] ElasticsearchStatusException[Elasticsearch exception [type=index_not_found_exception, reason=no such index]]"}
 ```
 ## <a name="post__api__project_documents_batchupdate_untag"></a> Post /api/:project/documents/batchUpdate/untag
 Group untag the documents. The document id list and the tag list are passed in the request body.
@@ -486,7 +419,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: b71633c3c6c82e3d187d0ef9cde9ad65
 Content-Length: 12
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:51 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 05-May-2088 11:35:30 GMT; max-age=2147483647
 
 {"error":""}
 ```
@@ -541,7 +474,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: 250e368d0ab2ef5c50724e5fd268cfb5
 Content-Length: 17
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:51 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 05-May-2088 11:35:30 GMT; max-age=2147483647
 
 [{"id":"apigen"}]
 ```
@@ -575,7 +508,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: 522f24330c4e01bd4bfa8f275726b982
 Content-Length: 100
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:51 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 05-May-2088 11:35:30 GMT; max-age=2147483647
 
 ["bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f"]
 ```
@@ -592,11 +525,11 @@ Example :
 curl -i -XPOST -H "Content-Type: application/json" localhost:8080/api/apigen-datashare/documents/batchUpdate/recommend -d '["bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f"]'
 HTTP/1.1 500 Internal Server Error
 Content-Type: application/json;charset=UTF-8
-ETag: 218c9905bd0367090ce03556aa8e31df
-Content-Length: 316
+ETag: 314d2ea87f0835685e042de692005727
+Content-Length: 336
 Connection: keep-alive
 
-{"error":"org.jooq.exception.DataAccessException: SQL [insert into document_user_mark_read (doc_id, user_id, prj_id) values (?, ?, ?)]; [SQLITE_CONSTRAINT]  Abort due to constraint violation (UNIQUE constraint failed: document_user_mark_read.doc_id, document_user_mark_read.user_id, document_user_mark_read.prj_id)"}
+{"error":"org.jooq.exception.DataAccessException: SQL [insert into document_user_recommendation (doc_id, user_id, prj_id) values (?, ?, ?)]; [SQLITE_CONSTRAINT]  Abort due to constraint violation (UNIQUE constraint failed: document_user_recommendation.doc_id, document_user_recommendation.user_id, document_user_recommendation.prj_id)"}
 ```
 ## <a name="post__api__project_documents_batchupdate_unrecommend"></a> Post /api/:project/documents/batchUpdate/unrecommend
 Group unmark the documents. The id list is passed in the request body as a json list.
@@ -616,7 +549,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: cb9cba297da561bff19badc2a44c6b93
 Content-Length: 12
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:51 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 05-May-2088 11:35:30 GMT; max-age=2147483647
 
 {"result":1}
 ```
@@ -629,11 +562,11 @@ Create the index for the current user if it doesn't exist.
 Example :
 ```
 curl -i -XPUT localhost:8080/api/index/apigen-datashare
-HTTP/1.1 200 OK
+HTTP/1.1 201 Created
 Access-Control-Allow-Origin: *
 Content-Length: 0
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:51 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 05-May-2088 11:35:30 GMT; max-age=2147483647
 
 ```
 ## <a name="options__api_index__index"></a> Options /api/index/:index
@@ -694,7 +627,7 @@ Returns the named entity with given id and document id.
 Example :
 ```
  curl "localhost:8080/api/apigen-datashare/namedEntities/4c262715b69f33e9ba69c794cc37ce6a90081fa124ca2ef67ab4f0654c72cb250e08f1f8455fbf8e4331f8955300c83a?routing=bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f"
-{"category":"ORGANIZATION","mention":"Skype Ltd.","offset":54,"documentId":"bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f","rootDocument":"bd2ef02d39043cc5cd8c5050e81f6e73c608cafde339c9b7ed68b2919482e8dc7da92e33aea9cafec2419c97375f684f","extractor":"CORENLP","extractorLanguage":"ENGLISH","mentionNorm":"skype ltd.","id":"4c262715b69f33e9ba69c794cc37ce6a90081fa124ca2ef67ab4f0654c72cb250e08f1f8455fbf8e4331f8955300c83a","partsOfSpeech":null,"hidden":false}
+{"error":"net.codestory.http.errors.NotFoundException"}
 ```
 ## <a name="options__api__project_namedentities_hide__mentionnorm"></a> Options /api/:project/namedEntities/hide/:mentionNorm
 preflight request for hide
@@ -716,7 +649,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: b71633c3c6c82e3d187d0ef9cde9ad65
 Content-Length: 12
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:51 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 05-May-2088 11:35:30 GMT; max-age=2147483647
 
 {"error":""}
 ```
@@ -812,7 +745,7 @@ HTTP/1.1 200 OK
 Access-Control-Allow-Origin: *
 Content-Length: 0
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:58 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 05-May-2088 11:35:37 GMT; max-age=2147483647
 
 ```
 Example :
@@ -824,7 +757,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: b71633c3c6c82e3d187d0ef9cde9ad65
 Content-Length: 12
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:58 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 05-May-2088 11:35:37 GMT; max-age=2147483647
 
 {"error":""}
 ```
@@ -862,23 +795,23 @@ if pluginsDir is set, it will add in the index the tag <script src="plugins/my_p
 else it will return the index.html content as is
 
 * **Return** the content of index.html file
-## <a name="get__config"></a> Get /config
-gets the public (i.e. without user's information) datashare configuration parameters.
+## <a name="get__settings"></a> Get /settings
+gets the public (i.e. without user's information) datashare settings parameters.
 
 * **Return** 200
 
 Example :
 ```
-curl -i localhost:8080/config
+curl -i localhost:8080/settings
 HTTP/1.1 200 OK
 Access-Control-Allow-Origin: *
 Content-Type: application/json;charset=UTF-8
-ETag: 7a85ceae7fe8adc9003d001256b2725a
-Content-Length: 874
+ETag: 606684c706bd91859072e90e8876368e
+Content-Length: 862
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:58 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 05-May-2088 11:35:37 GMT; max-age=2147483647
 
-{"parserParallelism":"1","cors":"*","dataDir":"doc/apigen/docs","parallelism":"4","foo":"bar","scrollSlices":"1","backHost":"http://localhost:8888","elasticsearchDataPath":"/home/datashare/es","redisPoolSize":"1","protectedUriPrefix":"/api/","mode":"LOCAL","previewHost":"http://localhost:5000","clusterName":"datashare","nlpParallelism":"1","busType":"memory","defaultProject":"apigen-datashare","scrollSize":"1000","ocr":"true","oauthAuthorizeUrl":"http://xemx:3001/oauth/authorize","dataSourceUrl":"jdbc:sqlite:file:/home/dev/src/datashare/doc/apigen/apigen.db","oauthTokenUrl":"http://xemx:3001/oauth/token","defaultUserName":"apigen","frontHost":"http://localhost:","tcpListenPort":"8080","queueName":"extract:queue","oauthApiUrl":"http://xemx:3001/api/v1/me.json","queueType":"memory","browserOpenLink":"false","filterSet":"extract:filter","sessionTtlSeconds":"43200"}
+{"parserParallelism":"1","cors":"*","dataDir":"doc/apigen/docs","parallelism":"4","scrollSlices":"1","backHost":"http://localhost:8888","elasticsearchDataPath":"/home/datashare/es","redisPoolSize":"1","protectedUriPrefix":"/api/","mode":"LOCAL","previewHost":"http://localhost:5000","clusterName":"datashare","nlpParallelism":"1","busType":"memory","defaultProject":"apigen-datashare","scrollSize":"1000","ocr":"true","oauthAuthorizeUrl":"http://xemx:3001/oauth/authorize","dataSourceUrl":"jdbc:sqlite:file:/home/dev/src/datashare/doc/apigen/apigen.db","oauthTokenUrl":"http://xemx:3001/oauth/token","defaultUserName":"apigen","frontHost":"http://localhost:","tcpListenPort":"8080","queueName":"extract:queue","oauthApiUrl":"http://xemx:3001/api/v1/me.json","queueType":"memory","browserOpenLink":"false","filterSet":"extract:filter","sessionTtlSeconds":"43200"}
 ```
 ## <a name="get__version"></a> Get /version
 Gets the versions (front/back/docker) of datashare.
@@ -891,12 +824,67 @@ curl -i localhost:8080/version
 HTTP/1.1 200 OK
 Access-Control-Allow-Origin: *
 Content-Type: application/json;charset=UTF-8
-ETag: 8ea2c55c20c5d53cc5ba876a33016416
-Content-Length: 820
+ETag: 74bd67f598cdd222099f0ec7362f7945
+Content-Length: 838
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:04:58 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 05-May-2088 11:35:37 GMT; max-age=2147483647
 
-{"git.build.user.email":"maximevanza@live.fr","git.build.host":"dev","git.dirty":"false","git.remote.origin.url":"git@github.com:ICIJ/datashare.git","git.closest.tag.name":"","git.commit.id.describe-short":"6da82a6","git.commit.user.email":"maximevanza@live.fr","git.commit.time":"2020-04-10T15:46:10+0000","git.commit.message.full":"[#432] Back : API endpoints and java functions renamed","git.build.version":"5.10.12","git.commit.message.short":"[#432] Back : API endpoints and java functions renamed","git.commit.id.abbrev":"6da82a6","git.branch":"master","git.build.user.name":"Maxime Vanza","git.closest.tag.commit.count":"","git.commit.id.describe":"6da82a6","git.commit.id":"6da82a6e77cf118f19db52baa9925d222bdeaf48","git.tags":"","git.build.time":"2020-04-10T15:48:20+0000","git.commit.user.name":"Maxime Vanza"}
+{"git.build.user.email":"maximevanza@live.fr","git.build.host":"dev","git.dirty":"false","git.remote.origin.url":"git@github.com:ICIJ/datashare.git","git.closest.tag.name":"","git.commit.id.describe-short":"ec9b76e","git.commit.user.email":"maximevanza@live.fr","git.commit.time":"2020-04-16T17:25:04+0000","git.commit.message.full":"[#430] rename \"configuration\" entries to \"settings\" for back","git.build.version":"6.0.1","git.commit.message.short":"[#430] rename \"configuration\" entries to \"settings\" for back","git.commit.id.abbrev":"ec9b76e","git.branch":"master","git.build.user.name":"Maxime Vanza","git.closest.tag.commit.count":"","git.commit.id.describe":"ec9b76e","git.commit.id":"ec9b76eef9a1765c99a539ac0b8fdaefc01f1661","git.tags":"","git.build.time":"2020-04-16T18:45:03+0000","git.commit.user.name":"Maxime Vanza"}
+```
+# <a name="/api/settings"></a>/api/settings
+## <a name="get__api_settings"></a> Get /api/settings
+gets the private datashare settings with user's information
+
+* **Return** 200 and the json settings
+
+Example :
+```
+curl -i localhost:8080/api/settings
+HTTP/1.1 200 OK
+Access-Control-Allow-Origin: *
+Content-Type: application/json;charset=UTF-8
+ETag: 606684c706bd91859072e90e8876368e
+Content-Length: 862
+Connection: keep-alive
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 05-May-2088 11:35:37 GMT; max-age=2147483647
+
+{"parserParallelism":"1","cors":"*","dataDir":"doc/apigen/docs","parallelism":"4","scrollSlices":"1","backHost":"http://localhost:8888","elasticsearchDataPath":"/home/datashare/es","redisPoolSize":"1","protectedUriPrefix":"/api/","mode":"LOCAL","previewHost":"http://localhost:5000","clusterName":"datashare","nlpParallelism":"1","busType":"memory","defaultProject":"apigen-datashare","scrollSize":"1000","ocr":"true","oauthAuthorizeUrl":"http://xemx:3001/oauth/authorize","dataSourceUrl":"jdbc:sqlite:file:/home/dev/src/datashare/doc/apigen/apigen.db","oauthTokenUrl":"http://xemx:3001/oauth/token","defaultUserName":"apigen","frontHost":"http://localhost:","tcpListenPort":"8080","queueName":"extract:queue","oauthApiUrl":"http://xemx:3001/api/v1/me.json","queueType":"memory","browserOpenLink":"false","filterSet":"extract:filter","sessionTtlSeconds":"43200"}
+```
+## <a name="options__api_settings"></a> Options /api/settings
+Preflight for settings.
+
+* **Parameter** context
+* **Return** 200 with PATCH
+## <a name="patch__api_settings"></a> Patch /api/settings
+update the datashare settings with provided body. It will save the settings on disk.
+
+Returns 404 if settings is not found. It means that the settings file has not been set (or is not readable)
+Returns 403 if we are in SERVER mode
+
+The settings priority is basically
+DS_DOCKER_* variables > -c file > classpath:datashare.properties > command line. I.e. :
+
+- DS_DOCKER_* variables will be taken and override all keys (if any similar keys exist)
+- if a file is given (w/ -c path/to/file) to the command line it will be read and used (it can be empty or not present)
+- if no file is given, we are looking for datashare.properties in the classpath (for example in /dist)
+- if none of the two above cases is fulfilled we are taking the default CLI parameters (and those given by the user)
+- parameters are common between CLI and settings file, the settings file "wins"
+- if a settings file is not writable then 404 will be returned (and a WARN will be logged at start)
+
+* **Return** 200 or 404 or 403
+
+Example :
+```
+curl -i -XPATCH -H 'Content-Type: application/json' localhost:8080/api/settings -d '{"data":{"foo":"bar"}}'
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Origin: *
+Content-Type: application/json;charset=UTF-8
+ETag: b71633c3c6c82e3d187d0ef9cde9ad65
+Content-Length: 12
+Connection: keep-alive
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 05-May-2088 11:35:37 GMT; max-age=2147483647
+
+{"error":""}
 ```
 # <a name="/api/task"></a>/api/task
 ## <a name="get__api_task_all"></a> Get /api/task/all
@@ -929,7 +917,7 @@ index files from the queue
 Example :
 ```
 curl -XPOST localhost:8080/api/task/batchUpdate/index -d '{}'
-{"name":"org.icij.datashare.tasks.IndexTask@522611da","state":"RUNNING","progress":"NaN"}
+{"name":"org.icij.datashare.tasks.IndexTask@e0c3fe3","state":"RUNNING","progress":"NaN"}
 ```
 ## <a name="post__api_task_batchupdate_index_file"></a> Post /api/task/batchUpdate/index/file
 Indexes files in a directory (with docker, it is the mounted directory that is scanned)
@@ -940,7 +928,7 @@ Indexes files in a directory (with docker, it is the mounted directory that is s
 Example :
 ```
 curl -XPOST localhost:8080/api/task/batchUpdate/index/file -d '{}'
-[{"name":"org.icij.datashare.tasks.ScanTask@28f98790","state":"RUNNING","progress":-2.0},{"name":"org.icij.datashare.tasks.IndexTask@39c231db","state":"RUNNING","progress":0.0}]
+[{"name":"org.icij.datashare.tasks.ScanTask@7291ef0c","state":"RUNNING","progress":-2.0},{"name":"org.icij.datashare.tasks.IndexTask@17040e0f","state":"RUNNING","progress":0.0}]
 ```
 ## <a name="post__api_task_batchupdate_index__filepath_"></a> Post /api/task/batchUpdate/index/:filePath:
 Indexes all files of a directory with the given path.
@@ -980,7 +968,7 @@ Run batch searches
 Example :
 ```
 curl -XPOST localhost:8080/api/task/batchSearch
-{"name":"org.icij.datashare.tasks.BatchSearchRunner@2cacb33f","state":"RUNNING","progress":0.0}
+{"name":"org.icij.datashare.tasks.BatchSearchRunner@3f96493f","state":"RUNNING","progress":0.0}
 ```
 ## <a name="put__api_task_stop__taskid_"></a> Put /api/task/stop/:taskId:
 Cancels the task with the given name. It answers 200 with the cancellation status `true|false`
@@ -1032,7 +1020,7 @@ Content-Type: application/json;charset=UTF-8
 ETag: 76f6c907ad650e8ee2cf3712d5b98a21
 Content-Length: 58
 Connection: keep-alive
-Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 28-Apr-2088 19:05:00 GMT; max-age=2147483647
+Set-Cookie: _ds_session_id={"login":null,"roles":null,"sessionId":null,"redirectAfterLogin":"/"}; version=1; path=/; expires=Wed, 05-May-2088 11:35:39 GMT; max-age=2147483647
 
 {"uid":"apigen","datashare_projects":["apigen-datashare"]}
 ```
