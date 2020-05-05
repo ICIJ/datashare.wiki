@@ -57,7 +57,7 @@ To allow external developers to add their own components, we added markers in st
 
 | Hooks locations |
 | --- |
-| ![](https://i.imgur.com/jpXt43j.png) <div align="center">Note: You can make all hooks visible by changing the config variables with plugins: `core.config.set('hooksDebug', true)`.</div> |
+| ![](https://i.imgur.com/jpXt43j.png) <div align="center">Note: You can make all hooks visible by changing the config variables with plugins: `datashare.config.set('hooksDebug', true)`.</div> |
 
 To register a new component to a hook, use the following method:
 
