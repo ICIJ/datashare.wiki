@@ -12,7 +12,7 @@ Since [version 5.6.1](https://github.com/ICIJ/datashare/releases/tag/5.6.1), Ins
 
 ## Getting started
 
-When starting, Datashare can received a `pluginsDir` option, pointing to your plugins' directory. For instance, here we start a one-liner Docker container with Datashare pointing to several volumes in your home dir. The one containing the plugins is called `~/Datashare/plugins`:
+When starting, Datashare can received a `pluginsDir` option, pointing to your plugins' directory. In this example, this directory is called `~/Datashare Plugins`:
 
 ```
 mkdir ~/Datashare\ Plugins
