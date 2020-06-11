@@ -7,7 +7,7 @@ components used in this application.
 
 These widgets are used on the insights page.
 
-* [WidgetDiskUsage](Client | Components | WidgetDiskUsage.md) <br />— _Widget to display the disk space occupied by indexed files on the insights page._
+* [WidgetDiskUsage](Client-|-Components-|-WidgetDiskUsage) <br />— _Widget to display the disk space occupied by indexed files on the insights page._
 * [WidgetDocumentsByCreationDate](Client | Components | WidgetDocumentsByCreationDate.md) <br />— _Widget to display the number of file by creation date on the insights page._
 * [WidgetDocumentsByCreationDateByPath](Client | Components | WidgetDocumentsByCreationDateByPath.md) <br />— _Widget to display number of files by creation date by directory on the insights page._
 * [WidgetEmpty](Client | Components | WidgetEmpty.md) <br />— _A placeholder widget for the insights page. This widget is not intended to be usued directly._
