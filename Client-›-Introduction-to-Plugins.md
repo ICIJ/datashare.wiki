@@ -1,5 +1,3 @@
-_This is a WIP documentation about Datashare's Plugins, which are not supported with the current installers._
-
 What if you want to integrate text translations to Datashare’s interface? Or make it display a tweet that you scraped with Twint? Or create a custom form to filter by country? Ask no more: there is plugin for that!
 
 Since [version 5.6.1](https://github.com/ICIJ/datashare/releases/tag/5.6.1), Instead of modifying Datashare directly, you can now isolate your code with a specific set of features and then configure Datashare to use it. Each Datashare user could pick the plugins they need or want, and have a fully customized installation of our search platform.
