@@ -1,1 +1,30 @@
+# Datashare
+
 * [Home](https://github.com/ICIJ/datashare/wiki)
+* [Download](https://datashare.icij.org)
+* [Help](https://github.com/ICIJ/datashare/wiki/Datashare-Support)
+
+## Customize
+
+* [Introduction to plugins](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-Introduction-to-Plugins)
+* [Client API](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-API)
+* [Backend API](https://github.com/ICIJ/datashare/wiki/Datashare-API)
+* [Interface Components](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-Table-of-Content)
+  * [Widgets](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-Table-of-Content#widgets)
+  * [Filters](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-Table-of-Content#filters)
+  * [Pages](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-Table-of-Content#pages)
+  * [Other](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-Table-of-Content#others)
+
+## Translations
+
+This project is currently available in English, French, Spanish and Japenese. You can help us to improve and complete translations on [Crowdin](https://crwd.in/datashare).
+
+## About ICIJ
+
+Datashare is a project by [ICIJ](https://icij.org/), a collective of investigative journalists.
+
+![ICIJ Logo](images/icij.svg)
+
+
+
+
