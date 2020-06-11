@@ -13,7 +13,7 @@
   * [Widgets](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-Table-of-Content#widgets)
   * [Filters](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-Table-of-Content#filters)
   * [Pages](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-Table-of-Content#pages)
-  * [Other](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-Table-of-Content#others)
+  * [Others](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-Table-of-Content#others)
 
 ## Translations
 
