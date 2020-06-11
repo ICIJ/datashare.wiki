@@ -1,4 +1,4 @@
-# WidgetText
+# WidgetListGroup
 
 > Widget to display a list of items or links on the insights page.
 
