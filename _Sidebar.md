@@ -8,7 +8,7 @@
 
 * [Introduction to plugins](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-Introduction-to-Plugins)
 * [Client API](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-API)
-* [Backend API](https://github.com/ICIJ/datashare/wiki/Datashare-API)
+* [Backend API](https://github.com/ICIJ/datashare/wiki/Backend-%E2%80%BA-API)
 * [Interface Components](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-Table-of-Content)
   * [Widgets](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-Table-of-Content#widgets)
   * [Filters](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-Table-of-Content#filters)
