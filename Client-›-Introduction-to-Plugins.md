@@ -15,21 +15,11 @@ Since [version 5.6.1](https://github.com/ICIJ/datashare/releases/tag/5.6.1), Ins
 When starting, Datashare can received a `pluginsDir` option, pointing to your plugins' directory. For instance, here we start a one-liner Docker container with Datashare pointing to several volumes in your home dir. The one containing the plugins is called `~/Datashare/plugins`:
 
 ```
-docker run -p 8080:8080 --name datashare --rm \
-  -v ~/Datashare/data:/home/datashare/data \
-  -v ~/Datashare/plugins:/home/datashare/plugins \
-  -v ~/Datashare/store:/home/datashare/store \
-  -v ~/Datashare/es:/home/datashare/es \
-  icij/datashare:5.6.1 \
-      --mode EMBEDDED \
-      -d /home/datashare/data \
-      --pluginsDir=/home/datashare/plugins \
-      --dataSourceUrl="jdbc:sqlite://home/datashare/store/datashare.sqlite" \
-      --queueType memory \
-      --busType memory 
+mkdir ~/Datashare\ Plugins
+datashare --pluginsDir=~/Datashare\ Plugins
 ```
 
-To inject plugins, Datashare will look for a Node-compatible module in `~/Datashare/plugins`. This way we can rely on NPM/Yarn to handle built packages. As described in [NPM documentation](https://docs.npmjs.com/about-packages-and-modules#about-modules), it can be:
+To inject plugins, Datashare will look for a Node-compatible module in `~/Datashare Plugins`. This way we can rely on NPM/Yarn to handle built packages. As described in [NPM documentation](https://docs.npmjs.com/about-packages-and-modules#about-modules), it can be:
 
 ```
 * A folder with a package.json file containing a "main" field.
@@ -43,8 +33,8 @@ Datashare will read the content of each module in the plugins directory to autom
 In the plugins directory, create a `hello-world` directory with a single `index.js`:
 
 ```
-mkdir ~/Datashare/plugins/hello-world
-echo "console.log('Welcome to %s', datashare.config.get('app.name'))" > ~/Datashare/plugins/hello-world/index.js
+mkdir ~/Datashare\ Plugins/hello-world
+echo "console.log('Welcome to %s', datashare.config.get('app.name'))" > ~/Datashare\ Plugins/hello-world/index.js
 ```
 
 Reload the page, open the console: et voilà :crystal_ball:! Easy, right?
