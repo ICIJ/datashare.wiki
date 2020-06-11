@@ -62,8 +62,8 @@ To allow external developers to add their own components, we added markers in st
 To register a new component to a hook, use the following method:
 
 ```js
-// `core` is a global variable
-core.registerHook({ target: 'app-sidebar.menu:before', definition: 'This is a message written with a plugin' })
+// `datashare` is a global variable
+datashare.registerHook({ target: 'app-sidebar.menu:before', definition: 'This is a message written with a plugin' })
 ```
 
 Or with a more complex example:
