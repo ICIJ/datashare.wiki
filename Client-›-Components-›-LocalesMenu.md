@@ -4,10 +4,10 @@
 
 ## Props
 
-| Prop name | Description   | Type    | Values           | Default |
-| --------- | ------------- | ------- | ---------------- | ------- |
-| size      | Button size   | string  | `sm`, `md`, `lg` |         |
-| noCaret   | Hide de caret | boolean | -                |         |
+| Prop name | Description    | Type    | Values           | Default |
+| --------- | -------------- | ------- | ---------------- | ------- |
+| size      | Button size    | string  | `sm`, `md`, `lg` |         |
+| noCaret   | Hide the caret | boolean | -                |         |
 
 ## Slots
 
