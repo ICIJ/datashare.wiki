@@ -10,7 +10,7 @@ These widgets are used on the insights page.
 * [WidgetDocumentsByCreationDateByPath](Client-›-Components-›-WidgetDocumentsByCreationDateByPath) <br />— _Widget to display number of files by creation date by directory on the insights page._
 * [WidgetEmpty](Client-›-Components-›-WidgetEmpty) <br />— _A placeholder widget for the insights page. This widget is not intended to be usued directly._
 * [WidgetFileBarometer](Client-›-Components-›-WidgetFileBarometer) <br />— _Widget to display the number of indexed files on the insights page._
-* [WidgetListGroup](Client-›-Components-›-WidgetListGroup) <br />— _Widget to display a list of items or links on the insights page._
+* [WidgetText](Client-›-Components-›-WidgetListGroup) <br />— _Widget to display a list of items or links on the insights page._
 * [WidgetText](Client-›-Components-›-WidgetText) <br />— _Widget to display text on the insights page._
 
 ## Filters

@@ -99,7 +99,7 @@ Get a promise that is resolved when the application is ready
 ### ~~datashare.app : [<code>Core</code>](#Core)~~
 ***Deprecated***
 
-The application core instance. Deprecated in favor or the `core` property.
+The application core instance. Deprecated in favor or the `app` property.
 
 **Kind**: instance property of [<code>Core</code>](#Core)  
 <a name="Core+core"></a>
@@ -473,12 +473,12 @@ Mixin class extending the core to add helpers for projects.
 **Kind**: global mixin  
 
 * [ProjectsMixin](#ProjectsMixin)
-    * [.toggleForProject(name, withFn, withoutFn, mutationType, storePath)](#ProjectsMixin+toggleForProject)
+    * [.toggleForProject(name, withFn, withoutFn)](#ProjectsMixin+toggleForProject)
     * [.createDefaultProject()](#ProjectsMixin+createDefaultProject) ⇒ <code>Promise:Object</code>
 
 <a name="ProjectsMixin+toggleForProject"></a>
 
-### datashare.toggleForProject(name, withFn, withoutFn, mutationType, storePath)
+### datashare.toggleForProject(name, withFn, withoutFn)
 Call a function when a project is selected
 
 **Kind**: instance method of [<code>ProjectsMixin</code>](#ProjectsMixin)  
@@ -488,8 +488,6 @@ Call a function when a project is selected
 | name | <code>String</code> | Name of the project |
 | withFn | <code>function</code> | Function to call when the project is selected |
 | withoutFn | <code>function</code> | Function to call when the project is unselected |
-| mutationType | <code>String</code> | Mutation type that will be watched for changes. |
-| storePath | <code>String</code> | Path to the project in the store |
 
 <a name="ProjectsMixin+createDefaultProject"></a>
 
@@ -598,7 +596,7 @@ Replace an existing widget for a specific project
 | --- | --- | --- | --- |
 | project | <code>String</code> |  | Name of the project to add this widget to |
 | name | <code>String</code> |  | Name of the widget to replace |
-| options | <code>Object</code> |  | Widget's options passed to widget constructor. Each widget class can define its own default values. |
+| options | <code>Object</code> |  | Widget's options passed to widget constructor |
 | options.card | <code>Boolean</code> |  | Either or not this widget should be a `card` component from Boostrap |
 | options.cols | <code>Number</code> |  | Number of columns to fill in the grid (from 1 to 12) |
 | [options.type] | <code>String</code> | <code>WidgetEmpty</code> | Type of the widget |
