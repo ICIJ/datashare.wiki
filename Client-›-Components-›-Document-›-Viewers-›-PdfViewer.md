@@ -1,6 +1,6 @@
 # PdfViewer
 
-> Display a PDF preview of a document.
+> Display a preview of a PDF document.
 
 ## Props
 
