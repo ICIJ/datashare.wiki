@@ -99,6 +99,7 @@ All pages components.
 * [ScrollTracker](Client-›-Components-›-ScrollTracker) <br />— _An contextual link to the &quot;right&quot; scroll position._
 * [SearchBar](Client-›-Components-›-SearchBar) <br />— _The general search form._
 * [SearchDocumentNavbar](Client-›-Components-›-SearchDocumentNavbar) <br />— _Document navbar in the context of a search._
+* [SearchFormControl](Client-›-Components-›-SearchFormControl) <br />— _A search input with pill layout._
 * [SearchLayoutSelector](Client-›-Components-›-SearchLayoutSelector) <br />— _Change the search results layout (grid, list or table)._
 * [SearchResults](Client-›-Components-›-SearchResults) <br />— _Display the search results (from the store) in the selected layout._
 * [SearchResultsGrid](Client-›-Components-›-SearchResultsGrid) <br />— _Display search results as grid._
