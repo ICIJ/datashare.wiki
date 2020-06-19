@@ -1,6 +1,6 @@
 # WidgetDocumentsByCreationDateByPath
 
-> Widget to display number of files by creation date by path
+> Widget to display number of files by creation date by directory on the insights page.
 
 ## Props
 
