@@ -1,6 +1,6 @@
 # BatchSearchForm
 
-> A form to create a new batch search.
+> A form to create a batch search.
 
 ## Props
 
