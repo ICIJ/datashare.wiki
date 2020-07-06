@@ -13,3 +13,5 @@
 | Event name           | Type      | Description |
 | -------------------- | --------- | ----------- |
 | document:attachments | undefined |
+
+---

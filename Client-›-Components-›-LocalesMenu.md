@@ -14,3 +14,5 @@
 | Name    | Description | Bindings                                                                          |
 | ------- | ----------- | --------------------------------------------------------------------------------- |
 | default |             | [<br> {<br> "name": "currentLocale"<br> },<br> {<br> "name": "locales"<br> }<br>] |
+
+---

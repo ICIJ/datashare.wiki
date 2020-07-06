@@ -8,3 +8,5 @@
 | ----------------- | ------------------------------ | ------ | ------ | ------- |
 | document          | The selected document          | object | -      |         |
 | translatedContent | The active content translation | string | -      |         |
+
+---

@@ -17,3 +17,5 @@
 | Name    | Description | Bindings |
 | ------- | ----------- | -------- |
 | default |             |          |
+
+---

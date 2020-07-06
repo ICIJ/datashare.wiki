@@ -36,3 +36,5 @@
 | all         |             |                                                                                                                                                                                             |
 | items-group |             | [<br> {<br> "name": "items"<br> },<br> {<br> "name": "options"<br> },<br> {<br> "name": "selected"<br> }<br>]                                                                               |
 | item        |             | [<br> {<br> "name": "item"<br> },<br> {<br> "name": "label"<br> },<br> {<br> "name": "value"<br> },<br> {<br> "name": "selected"<br> }<br>]                                                 |
+
+---

@@ -8,3 +8,5 @@
 | title       |             | string        | -      |         |
 | description |             | string        | -      |         |
 | code        |             | number        | -      |         |
+
+---

@@ -26,3 +26,5 @@
 | add-filter-values          | undefined |
 | selected-values-from-store |           |
 | reset-filter-values        | undefined |
+
+---

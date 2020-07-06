@@ -15,3 +15,5 @@
 | Name    | Description              | Bindings |
 | ------- | ------------------------ | -------- |
 | default | Main content of the link |          |
+
+---

@@ -7,3 +7,5 @@
 | Prop name | Description | Type                  | Values | Default |
 | --------- | ----------- | --------------------- | ------ | ------- |
 | icon      |             | string\|array\|object | -      |         |
+
+---

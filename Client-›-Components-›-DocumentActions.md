@@ -19,3 +19,5 @@
 | downloadBtnLabel  | Show label for the download button                             | boolean | -                                                                                                                                                |                   |
 | popupBtnLabel     | Show label for the popup button                                | boolean | -                                                                                                                                                |                   |
 | noBtnGroup        | Disable the use of button group arround each button            | boolean | -                                                                                                                                                |                   |
+
+---

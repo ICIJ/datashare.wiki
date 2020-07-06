@@ -7,3 +7,5 @@
 | Prop name  | Description                      | Type    | Values | Default |
 | ---------- | -------------------------------- | ------- | ------ | ------- |
 | isShrinked | Shrink the layout of the navbar. | boolean | -      |         |
+
+---

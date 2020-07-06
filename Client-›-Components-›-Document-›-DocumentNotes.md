@@ -7,3 +7,5 @@
 | Prop name | Description          | Type   | Values | Default |
 | --------- | -------------------- | ------ | ------ | ------- |
 | path      | Path to the document | string | -      |         |
+
+---

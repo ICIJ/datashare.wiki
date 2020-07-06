@@ -20,3 +20,5 @@
 | previous         | undefined | User selected the previous occurrence of the term |
 | next             | undefined | User selected the next occurrence of the term     |
 | update:activated | undefined | User lost focus on the search input               |
+
+---

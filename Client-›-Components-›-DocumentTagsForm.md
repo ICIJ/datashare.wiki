@@ -11,3 +11,5 @@
 | displayTags | Display the list of tags                | boolean       | -      |         |
 | displayForm | Display the form                        | boolean       | -      |         |
 | mode        | Form display mode                       | string        | -      | 'light' |
+
+---

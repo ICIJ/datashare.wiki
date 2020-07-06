@@ -13,3 +13,5 @@
 | Name     | Description | Bindings                                                                                 |
 | -------- | ----------- | ---------------------------------------------------------------------------------------- |
 | selector |             | [<br> {<br> "name": "selectedPath"<br> },<br> {<br> "name": "setSelectedPath"<br> }<br>] |
+
+---

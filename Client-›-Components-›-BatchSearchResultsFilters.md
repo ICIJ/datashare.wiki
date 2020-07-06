@@ -8,3 +8,5 @@
 | --------- | ---------------------- | ------ | ------ | ------- |
 | uuid      | The batch search uuid  | string | -      |         |
 | index     | The batch search index | string | -      |         |
+
+---

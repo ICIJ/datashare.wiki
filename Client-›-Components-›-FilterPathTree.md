@@ -8,3 +8,5 @@
 | --------- | ----------------- | ------ | ------ | ------- |
 | treeData  | List of nodes     | array  | -      |         |
 | filter    | Filter definition | object | -      |         |
+
+---

@@ -8,3 +8,5 @@
 | --------------- | ------------------------------- | ------- | ------ | ------- |
 | document        | The selected document           | object  | -      |         |
 | interactiveRoot | Document's root should be links | boolean | -      |         |
+
+---

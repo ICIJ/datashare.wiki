@@ -7,3 +7,5 @@
 | Prop name | Description              | Type   | Values | Default |
 | --------- | ------------------------ | ------ | ------ | ------- |
 | document  | The document to link to. | object | -      |         |
+
+---

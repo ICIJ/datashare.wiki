@@ -14,3 +14,5 @@
 | Event name | Type | Description                 |
 | ---------- | ---- | --------------------------- |
 | submit     |      | The form has been submitted |
+
+---

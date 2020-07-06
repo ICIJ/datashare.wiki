@@ -9,3 +9,5 @@
 | name      | Name of the hook (targetted by plugins).                   | string | -      |          |
 | tag       | Specify the HTML tag to render instead of the default tag. | string | -      | 'span'   |
 | bind      | Properties to pass to each hooks.                          | object | -      | () => {} |
+
+---

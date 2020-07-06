@@ -14,3 +14,5 @@
 | noFirstPageLink | Hide the link to the first page.                               | boolean | -               |         |
 | noLastPageLink  | Hide the link to the last page.                                | boolean | -               |         |
 | position        | Position of the paginator to choose tooltip's placement        | string  | `top`, `bottom` | 'top'   |
+
+---

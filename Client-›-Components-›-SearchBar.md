@@ -11,3 +11,5 @@
 | settings     | Display the shortcuts button.          | boolean | -                |                                               |
 | fieldOptions | Search field configuration dictionary. | array   | -                | settings.searchFields.map(field => field.key) |
 | size         | Search input size                      | string  | `sm`, `md`, `lg` | 'md'                                          |
+
+---

@@ -10,3 +10,5 @@
 | bordered   | Use borders                             | boolean | -               |         |
 | noProgress | Display the search results page offset. | boolean | -               |         |
 | noFilters  | Hide the active search filters.         | boolean | -               |         |
+
+---

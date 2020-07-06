@@ -11,3 +11,5 @@
 | size      | Size of the thumbnail                               | number\|string | `xs`, `sm`, `md`, `lg`, `xl` | 'sm'    |
 | crop      | Crop the image to have fixed squared size           | boolean        | -                            |         |
 | lazy      | Load the thumbnail only when it enters the viewport | boolean        | -                            |         |
+
+---
