@@ -8,7 +8,7 @@
 | ---------------------- | ------------------------------------------------------------- | ------- | ------ | ------- |
 | v-model                | An object containing a property `label` to use as search term | object  | -      |         |
 | searchIndex            | The position of the current occurrence of the term            | number  | -      | 0       |
-| searchOccurrences      | The list of all occurrences                                   | number  | -      | 0       |
+| searchOccurrences      | The total number of occurrences found in the document         | number  | -      | 0       |
 | searchWorkerInProgress | True if a worker is currently searching for the term          | boolean | -      |         |
 
 ## Events
