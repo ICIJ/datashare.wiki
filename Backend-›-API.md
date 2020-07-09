@@ -88,6 +88,11 @@ Creates a new private key and saves its 384 hash into database for current user.
 
 "/api/key" resource is available only in SERVER mode.
 
+Returns JSON like : 
+```
+{"apiKey":"SrcasvUmaAD6NsZ3+VmUkFFWVfRggIRNmWR5aHx7Kfc="}
+```
+
 * **Parameter** context
 * **Return** 201 (created) or error
 @throws Exception
