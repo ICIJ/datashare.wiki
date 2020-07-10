@@ -101,6 +101,7 @@ Returns JSON like :
 
 * **Parameter** context
 * **Return** 201 (created) or error
+
 @throws Exception
 ## <a name="put__api_key_delete"></a> Put /api/key/delete
 Deletes an apikey for current user.
