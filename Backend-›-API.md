@@ -3,7 +3,7 @@ Generated with https://github.com/ICIJ/fluent-http-apigen
 - [/api/key](#/api/key)
   - [Options /api/key/create](#options__api_key_create)
   - [Put /api/key/create](#put__api_key_create)
-  - [Put /api/key/delete](#put__api_key_delete)
+  - [Delete /api/key](#delete__api_key)
 - [/api/batch](#/api/batch)
   - [Get /api/batch/search](#get__api_batch_search)
   - [Get /api/batch/search/:batchid](#get__api_batch_search__batchid)
@@ -103,12 +103,12 @@ Returns JSON like :
 * **Return** 201 (created) or error
 
 @throws Exception
-## <a name="put__api_key_delete"></a> Put /api/key/delete
+## <a name="delete__api_key"></a> Delete /api/key
 Deletes an apikey for current user.
 "/api/key" resource is available only in SERVER mode.
 
 * **Parameter** context
-* **Return** 201 (created) or error
+* **Return** 204 or 404 (if no key found)
 @throws Exception
 # <a name="/api/batch"></a>/api/batch
 ## <a name="get__api_batch_search"></a> Get /api/batch/search
