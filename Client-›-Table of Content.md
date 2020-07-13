@@ -34,7 +34,6 @@ These filters are used on the search filters panel.
 
 All pages components.
 
-* [Api](Client-›-Pages-›-Api) 
 * [App](Client-›-Pages-›-App) 
 * [BatchSearches](Client-›-Pages-›-BatchSearch) 
 * [BatchSearchResults](Client-›-Pages-›-BatchSearchResults) 
