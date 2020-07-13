@@ -6,7 +6,7 @@
 
 | Prop name     | Description                      | Type    | Values | Default   |
 | ------------- | -------------------------------- | ------- | ------ | --------- |
-| path          | List directories from this path. | string  | -      |           |
+| v-model       | List directories from this path. | string  | -      |           |
 | project       | The ES index                     | string  | -      | undefined |
 | selectedPaths |                                  | array   | -      | []        |
 | selectable    |                                  | boolean | -      | false     |
