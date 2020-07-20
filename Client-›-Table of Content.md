@@ -5,110 +5,110 @@ components used in this application.
 
 These widgets are used on the insights page.
 
-* [Client-›-Components-›-WidgetDiskUsage](Client-›-Components-›-WidgetDiskUsage) 
-* [Client-›-Components-›-WidgetDocumentsByCreationDate](Client-›-Components-›-WidgetDocumentsByCreationDate) 
-* [Client-›-Components-›-WidgetDocumentsByCreationDateByPath](Client-›-Components-›-WidgetDocumentsByCreationDateByPath) 
-* [Client-›-Components-›-WidgetEmpty](Client-›-Components-›-WidgetEmpty) 
-* [Client-›-Components-›-WidgetFileBarometer](Client-›-Components-›-WidgetFileBarometer) 
-* [Client-›-Components-›-WidgetListGroup](Client-›-Components-›-WidgetListGroup) 
-* [Client-›-Components-›-WidgetText](Client-›-Components-›-WidgetText) 
+* [WidgetDiskUsage](Client-›-Components-›-WidgetDiskUsage) <br />— _Widget to display the disk space occupied by indexed files on the insights page._
+* [WidgetDocumentsByCreationDate](Client-›-Components-›-WidgetDocumentsByCreationDate) <br />— _Widget to display the number of file by creation date on the insights page._
+* [WidgetDocumentsByCreationDateByPath](Client-›-Components-›-WidgetDocumentsByCreationDateByPath) <br />— _Widget to display number of files by creation date by path_
+* [WidgetEmpty](Client-›-Components-›-WidgetEmpty) <br />— _A placeholder widget for the insights page. This widget is not intended to be usued directly._
+* [WidgetFileBarometer](Client-›-Components-›-WidgetFileBarometer) <br />— _Widget to display the number of indexed files on the insights page._
+* [WidgetListGroup](Client-›-Components-›-WidgetListGroup) <br />— _Widget to display a list of items or links on the insights page._
+* [WidgetText](Client-›-Components-›-WidgetText) <br />— _Widget to display text on the insights page._
 
 ## Filters
 
 These filters are used on the search filters panel.
 
-* [Client-›-Components-›-FilterBoilerplate](Client-›-Components-›-FilterBoilerplate) 
-* [Client-›-Components-›-FilterDate](Client-›-Components-›-FilterDate) 
-* [Client-›-Components-›-FilterDateRange](Client-›-Components-›-FilterDateRange) 
-* [Client-›-Components-›-FilterNamedEntity](Client-›-Components-›-FilterNamedEntity) 
-* [Client-›-Components-›-FilterPath](Client-›-Components-›-FilterPath) 
-* [Client-›-Components-›-FilterPathTree](Client-›-Components-›-FilterPathTree) 
-* [Client-›-Components-›-FilterPathTreeNode](Client-›-Components-›-FilterPathTreeNode) 
-* [Client-›-Components-›-FilterProject](Client-›-Components-›-FilterProject) 
-* [Client-›-Components-›-FilterRecommendedBy](Client-›-Components-›-FilterRecommendedBy) 
-* [Client-›-Components-›-FilterSearch](Client-›-Components-›-FilterSearch) 
-* [Client-›-Components-›-FilterText](Client-›-Components-›-FilterText) 
-* [Client-›-Components-›-FilterYesNo](Client-›-Components-›-FilterYesNo) 
+* [FilterBoilerplate](Client-›-Components-›-FilterBoilerplate) <br />— _A base component to wrap other filter components. Not intended to be used directly._
+* [FilterDate](Client-›-Components-›-FilterDate) <br />— _A Filter component to list unique date values by month._
+* [FilterDateRange](Client-›-Components-›-FilterDateRange) <br />— _A Filter component to pick a date range._
+* [FilterNamedEntity](Client-›-Components-›-FilterNamedEntity) <br />— _A Filter component to list named entity for a specific type._
+* [FilterPath](Client-›-Components-›-FilterPath) <br />— _A Filter component to list unique directory paths._
+* [FilterPathTree](Client-›-Components-›-FilterPathTree) <br />— _A child of the FilterPath component to display a list of node of the path tree._
+* [FilterPathTreeNode](Client-›-Components-›-FilterPathTreeNode) <br />— _A child of the FilterPathTree component to display a node._
+* [FilterProject](Client-›-Components-›-FilterProject) <br />— _A Filter component to list projects._
+* [FilterRecommendedBy](Client-›-Components-›-FilterRecommendedBy) <br />— _A Filter component to list number of document recommended by each user._
+* [FilterSearch](Client-›-Components-›-FilterSearch) <br />— _A panel to search into a specific filter._
+* [FilterText](Client-›-Components-›-FilterText) <br />— _A Filter component to list unique text values._
+* [FilterYesNo](Client-›-Components-›-FilterYesNo) <br />— _A Filter component to boolean values. Currently used for the &quot;starred&quot; filter but should be made generic in future versions._
 
 ## Pages
 
 All pages components.
 
-* [Client-›-Pages-›-Api](Client-›-Pages-›-Api) 
-* [Client-›-Pages-›-App](Client-›-Pages-›-App) 
-* [Client-›-Pages-›-BatchSearch](Client-›-Pages-›-BatchSearch) 
-* [Client-›-Pages-›-BatchSearchResults](Client-›-Pages-›-BatchSearchResults) 
-* [Client-›-Pages-›-DocumentView](Client-›-Pages-›-DocumentView) 
-* [Client-›-Pages-›-Error](Client-›-Pages-›-Error) 
-* [Client-›-Pages-›-Indexing](Client-›-Pages-›-Indexing) 
-* [Client-›-Pages-›-Insights](Client-›-Pages-›-Insights) 
-* [Client-›-Pages-›-Landing](Client-›-Pages-›-Landing) 
-* [Client-›-Pages-›-Login](Client-›-Pages-›-Login) 
-* [Client-›-Pages-›-RouteDoc](Client-›-Pages-›-RouteDoc) 
-* [Client-›-Pages-›-Search](Client-›-Pages-›-Search) 
-* [Client-›-Pages-›-Settings](Client-›-Pages-›-Settings) 
-* [Client-›-Pages-›-UserHistory](Client-›-Pages-›-UserHistory) 
+* [Api](Client-›-Pages-›-Api) 
+* [App](Client-›-Pages-›-App) 
+* [BatchSearches](Client-›-Pages-›-BatchSearch) 
+* [BatchSearchResults](Client-›-Pages-›-BatchSearchResults) 
+* [DocumentView](Client-›-Pages-›-DocumentView) 
+* [Error](Client-›-Pages-›-Error) 
+* [indexing](Client-›-Pages-›-Indexing) 
+* [Insights](Client-›-Pages-›-Insights) 
+* [Landing](Client-›-Pages-›-Landing) 
+* [Login](Client-›-Pages-›-Login) 
+* [RouteDoc](Client-›-Pages-›-RouteDoc) 
+* [Search](Client-›-Pages-›-Search) 
+* [Settings](Client-›-Pages-›-Settings) 
+* [UserHistory](Client-›-Pages-›-UserHistory) 
 
 ## Others
 
-* [Client-›-Components-›-AppliedSearchFilters](Client-›-Components-›-AppliedSearchFilters) 
-* [Client-›-Components-›-AppliedSearchFiltersItem](Client-›-Components-›-AppliedSearchFiltersItem) 
-* [Client-›-Components-›-AppNav](Client-›-Components-›-AppNav) 
-* [Client-›-Components-›-AppSidebar](Client-›-Components-›-AppSidebar) 
-* [Client-›-Components-›-BatchSearchForm](Client-›-Components-›-BatchSearchForm) 
-* [Client-›-Components-›-BatchSearchResultsFilters](Client-›-Components-›-BatchSearchResultsFilters) 
-* [Client-›-Components-›-ContentTypeBadge](Client-›-Components-›-ContentTypeBadge) 
-* [Client-›-Components-›-Document-›-DocumentNotes](Client-›-Components-›-Document-›-DocumentNotes) 
-* [Client-›-Components-›-Document-›-DocumentTabDetails](Client-›-Components-›-Document-›-DocumentTabDetails) 
-* [Client-›-Components-›-Document-›-DocumentTabExtractedText](Client-›-Components-›-Document-›-DocumentTabExtractedText) 
-* [Client-›-Components-›-Document-›-DocumentTabNamedEntities](Client-›-Components-›-Document-›-DocumentTabNamedEntities) 
-* [Client-›-Components-›-Document-›-DocumentTabPreview](Client-›-Components-›-Document-›-DocumentTabPreview) 
-* [Client-›-Components-›-Document-›-DocumentTabTranslations](Client-›-Components-›-Document-›-DocumentTabTranslations) 
-* [Client-›-Components-›-Document-›-Viewers-›-ImageViewer](Client-›-Components-›-Document-›-Viewers-›-ImageViewer) 
-* [Client-›-Components-›-Document-›-Viewers-›-JsonViewer](Client-›-Components-›-Document-›-Viewers-›-JsonViewer) 
-* [Client-›-Components-›-Document-›-Viewers-›-LegacySpreadsheetViewer](Client-›-Components-›-Document-›-Viewers-›-LegacySpreadsheetViewer) 
-* [Client-›-Components-›-Document-›-Viewers-›-PaginatedViewer](Client-›-Components-›-Document-›-Viewers-›-PaginatedViewer) 
-* [Client-›-Components-›-Document-›-Viewers-›-PdfViewer](Client-›-Components-›-Document-›-Viewers-›-PdfViewer) 
-* [Client-›-Components-›-Document-›-Viewers-›-SpreadsheetViewer](Client-›-Components-›-Document-›-Viewers-›-SpreadsheetViewer) 
-* [Client-›-Components-›-Document-›-Viewers-›-TiffViewer](Client-›-Components-›-Document-›-Viewers-›-TiffViewer) 
-* [Client-›-Components-›-DocumentActions](Client-›-Components-›-DocumentActions) 
-* [Client-›-Components-›-DocumentAttachments](Client-›-Components-›-DocumentAttachments) 
-* [Client-›-Components-›-DocumentContent](Client-›-Components-›-DocumentContent) 
-* [Client-›-Components-›-DocumentGlobalSearchTermsTags](Client-›-Components-›-DocumentGlobalSearchTermsTags) 
-* [Client-›-Components-›-DocumentLocalSearchInput](Client-›-Components-›-DocumentLocalSearchInput) 
-* [Client-›-Components-›-DocumentSlicedName](Client-›-Components-›-DocumentSlicedName) 
-* [Client-›-Components-›-DocumentTagsForm](Client-›-Components-›-DocumentTagsForm) 
-* [Client-›-Components-›-DocumentThread](Client-›-Components-›-DocumentThread) 
-* [Client-›-Components-›-DocumentThumbnail](Client-›-Components-›-DocumentThumbnail) 
-* [Client-›-Components-›-DocumentTranslatedContent](Client-›-Components-›-DocumentTranslatedContent) 
-* [Client-›-Components-›-DocumentTypeCard](Client-›-Components-›-DocumentTypeCard) 
-* [Client-›-Components-›-EmailString](Client-›-Components-›-EmailString) 
-* [Client-›-Components-›-ExtractingForm](Client-›-Components-›-ExtractingForm) 
-* [Client-›-Components-›-FiltersPanel](Client-›-Components-›-FiltersPanel) 
-* [Client-›-Components-›-FindNamedEntitiesForm](Client-›-Components-›-FindNamedEntitiesForm) 
-* [Client-›-Components-›-Hook](Client-›-Components-›-Hook) 
-* [Client-›-Components-›-LocalesMenu](Client-›-Components-›-LocalesMenu) 
-* [Client-›-Components-›-MountedDataLocation](Client-›-Components-›-MountedDataLocation) 
-* [Client-›-Components-›-NamedEntityInContext](Client-›-Components-›-NamedEntityInContext) 
-* [Client-›-Components-›-PageIcon](Client-›-Components-›-PageIcon) 
-* [Client-›-Components-›-Pagination](Client-›-Components-›-Pagination) 
-* [Client-›-Components-›-ProjectCards](Client-›-Components-›-ProjectCards) 
-* [Client-›-Components-›-ProjectSelector](Client-›-Components-›-ProjectSelector) 
-* [Client-›-Components-›-ResetFiltersButton](Client-›-Components-›-ResetFiltersButton) 
-* [Client-›-Components-›-RouteDocsLinks](Client-›-Components-›-RouteDocsLinks) 
-* [Client-›-Components-›-RouterLinkPopup](Client-›-Components-›-RouterLinkPopup) 
-* [Client-›-Components-›-ScrollTracker](Client-›-Components-›-ScrollTracker) 
-* [Client-›-Components-›-SearchBar](Client-›-Components-›-SearchBar) 
-* [Client-›-Components-›-SearchDocumentNavbar](Client-›-Components-›-SearchDocumentNavbar) 
-* [Client-›-Components-›-SearchFormControl](Client-›-Components-›-SearchFormControl) 
-* [Client-›-Components-›-SearchLayoutSelector](Client-›-Components-›-SearchLayoutSelector) 
-* [Client-›-Components-›-SearchResults](Client-›-Components-›-SearchResults) 
-* [Client-›-Components-›-SearchResultsGrid](Client-›-Components-›-SearchResultsGrid) 
-* [Client-›-Components-›-SearchResultsHeader](Client-›-Components-›-SearchResultsHeader) 
-* [Client-›-Components-›-SearchResultsList](Client-›-Components-›-SearchResultsList) 
-* [Client-›-Components-›-SearchResultsListLink](Client-›-Components-›-SearchResultsListLink) 
-* [Client-›-Components-›-SearchResultsTable](Client-›-Components-›-SearchResultsTable) 
-* [Client-›-Components-›-ShortkeysModal](Client-›-Components-›-ShortkeysModal) 
-* [Client-›-Components-›-TreeBreadcrumb](Client-›-Components-›-TreeBreadcrumb) 
-* [Client-›-Components-›-TreeView](Client-›-Components-›-TreeView) 
-* [Client-›-Components-›-VersionNumber](Client-›-Components-›-VersionNumber) 
+* [AppliedSearchFilters](Client-›-Components-›-AppliedSearchFilters) <br />— _A list of applied search filters._
+* [AppliedSearchFiltersItem](Client-›-Components-›-AppliedSearchFiltersItem) <br />— _One applied search filter item._
+* [AppNav](Client-›-Components-›-AppNav) <br />— _The global app navigation bar._
+* [AppSidebar](Client-›-Components-›-AppSidebar) <br />— _The global app sidebar._
+* [BatchSearchForm](Client-›-Components-›-BatchSearchForm) <br />— _A form to create a new batch search._
+* [BatchSearchResultsFilters](Client-›-Components-›-BatchSearchResultsFilters) <br />— _Form to filter a bash search results by query_
+* [ContentTypeBadge](Client-›-Components-›-ContentTypeBadge) <br />— _A small badge to display content type nicely._
+* [DocumentNotes](Client-›-Components-›-Document-›-DocumentNotes) <br />— _A list of notes related to a document&#x27;s path and provided by the backend_
+* [DocumentTabDetails](Client-›-Components-›-Document-›-DocumentTabDetails) <br />— _A panel displaying details and metadata about an indexed document._
+* [DocumentTabExtractedText](Client-›-Components-›-Document-›-DocumentTabExtractedText) <br />— _A panel displaying the extract text of a document._
+* [DocumentTabNamedEntities](Client-›-Components-›-Document-›-DocumentTabNamedEntities) <br />— _A panel to navigate through the named entities of a document_
+* [DocumentTabPreview](Client-›-Components-›-Document-›-DocumentTabPreview) <br />— _A panel displaying a preview for a document._
+* [DocumentTabTranslations](Client-›-Components-›-Document-›-DocumentTabTranslations) <br />— _A panel listing a document&#x27;s translations_
+* [ImageViewer](Client-›-Components-›-Document-›-Viewers-›-ImageViewer) <br />— _Display a preview image of the document._
+* [JsonViewer](Client-›-Components-›-Document-›-Viewers-›-JsonViewer) <br />— _Display an interactive preview of JSON for a document._
+* [LegacySpreadsheetViewer](Client-›-Components-›-Document-›-Viewers-›-LegacySpreadsheetViewer) <br />— _Display a legacy preview of spreadsheet for a document, using the XLXS library._
+* [PaginatedViewer](Client-›-Components-›-Document-›-Viewers-›-PaginatedViewer) <br />— _Display a paginated preview of a document using the preview server._
+* [PdfViewer](Client-›-Components-›-Document-›-Viewers-›-PdfViewer) <br />— _Display a preview of a PDF document._
+* [SpreadsheetViewer](Client-›-Components-›-Document-›-Viewers-›-SpreadsheetViewer) <br />— _Display a spreadsheet preview of a document_
+* [TiffViewer](Client-›-Components-›-Document-›-Viewers-›-TiffViewer) <br />— _Display a Tiff preview of a document_
+* [DocumentActions](Client-›-Components-›-DocumentActions) <br />— _A list actions to apply to a document_
+* [DocumentAttachments](Client-›-Components-›-DocumentAttachments) <br />— _A list of attachments for a document (usualy, it&#x27;s child documents)_
+* [DocumentContent](Client-›-Components-›-DocumentContent) <br />— _Display a document&#x27;s extract text after applying a series of transformation with a pipeline._
+* [DocumentGlobalSearchTermsTags](Client-›-Components-›-DocumentGlobalSearchTermsTags) <br />— _A list of search terms tags._
+* [DocumentLocalSearchInput](Client-›-Components-›-DocumentLocalSearchInput) <br />— _A form to search for terms inside the current document._
+* [DocumentSlicedName](Client-›-Components-›-DocumentSlicedName) <br />— _Display a document name in a sliced maner (to include parents)._
+* [DocumentTagsForm](Client-›-Components-›-DocumentTagsForm) <br />— _A small form to add tags to a one or several documents._
+* [DocumentThread](Client-›-Components-›-DocumentThread) <br />— _Display a document&#x27;s thread (for emails)_
+* [DocumentThumbnail](Client-›-Components-›-DocumentThumbnail) <br />— _The document&#x27;s thumbnail (using the preview) server_
+* [DocumentTranslatedContent](Client-›-Components-›-DocumentTranslatedContent) <br />— _Displayed document text content and it&#x27;s translated alternatives._
+* [DocumentTypeCard](Client-›-Components-›-DocumentTypeCard) <br />— _A small card to display information about the content-type of a document._
+* [EmailString](Client-›-Components-›-EmailString) <br />— _Rich email display with shortcuts to the global search._
+* [ExtractingForm](Client-›-Components-›-ExtractingForm) <br />— _A form to start indexing documents in the data directory._
+* [FiltersPanel](Client-›-Components-›-FiltersPanel) <br />— _A panel displaying all registered filters._
+* [FindNamedEntitiesForm](Client-›-Components-›-FindNamedEntitiesForm) <br />— _A form to start indexing named entities in indexed documents._
+* [Hook](Client-›-Components-›-Hook) <br />— _Create a Hook slot. Hooks are registred on-the-fly by plugins to insert arbitrary components._
+* [LocalesMenu](Client-›-Components-›-LocalesMenu) <br />— _A button toggling a menu to select active locale._
+* [MountedDataLocation](Client-›-Components-›-MountedDataLocation) <br />— _Disk path to the data directory mounted by Datashare._
+* [NamedEntityInContext](Client-›-Components-›-NamedEntityInContext) <br />— _Display a named entity in context._
+* [PageIcon](Client-›-Components-›-PageIcon) <br />— _A squared icon to display on every page title_
+* [Pagination](Client-›-Components-›-Pagination) <br />— _Pagination links (previous, next, first and last) for the global search._
+* [ProjectCards](Client-›-Components-›-ProjectCards) <br />— _List all the projects with cards linking to the search._
+* [ProjectSelector](Client-›-Components-›-ProjectSelector) <br />— _A single-project selector input._
+* [ResetFiltersButton](Client-›-Components-›-ResetFiltersButton) <br />— _Button to reset all search filters._
+* [RouteDocsLinks](Client-›-Components-›-RouteDocsLinks) <br />— _Create a list of links to the user-guides._
+* [RouterLinkPopup](Client-›-Components-›-RouterLinkPopup) <br />— _A router-link that opens link in a popup._
+* [ScrollTracker](Client-›-Components-›-ScrollTracker) <br />— _An contextual link to the &quot;right&quot; scroll position._
+* [SearchBar](Client-›-Components-›-SearchBar) <br />— _The general search form._
+* [SearchDocumentNavbar](Client-›-Components-›-SearchDocumentNavbar) <br />— _Document navbar in the context of a search._
+* [SearchFormControl](Client-›-Components-›-SearchFormControl) <br />— _A search input with pill layout._
+* [SearchLayoutSelector](Client-›-Components-›-SearchLayoutSelector) <br />— _Change the search results layout (grid, list or table)._
+* [SearchResults](Client-›-Components-›-SearchResults) <br />— _Display the search results (from the store) in the selected layout._
+* [SearchResultsGrid](Client-›-Components-›-SearchResultsGrid) <br />— _Display search results as grid._
+* [SearchResultsHeader](Client-›-Components-›-SearchResultsHeader) <br />— _Search results header displaying sorting and page length options._
+* [SearchResultsList](Client-›-Components-›-SearchResultsList) <br />— _Display search results as list._
+* [SearchResultsLink](Client-›-Components-›-SearchResultsListLink) <br />— _A result link for the search results list._
+* [SearchResultsTable](Client-›-Components-›-SearchResultsTable) <br />— _Display search results as table._
+* [ShortkeysModal](Client-›-Components-›-ShortkeysModal) <br />— _A button to display global shortcuts in a modal._
+* [TreeBreadcrumb](Client-›-Components-›-TreeBreadcrumb) <br />— _A clickable path breadcrumb._
+* [TreeView](Client-›-Components-›-TreeView) <br />— _A view listing directories from a specific path._
+* [VersionNumber](Client-›-Components-›-VersionNumber) <br />— _Display Datashare&#x27;s version number._
