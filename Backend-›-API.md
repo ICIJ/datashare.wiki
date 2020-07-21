@@ -1,9 +1,11 @@
 Generated with https://github.com/ICIJ/fluent-http-apigen
 # Table of Content
 - [/api/key](#/api/key)
-  - [Options /api/key/create](#options__api_key_create)
-  - [Put /api/key/create](#put__api_key_create)
-  - [Delete /api/key](#delete__api_key)
+  - [Options /api/key/:userId](#options__api_key__userid)
+  - [Put /api/key/:userId](#put__api_key__userid)
+  - [Get /api/key/:userId](#get__api_key__userid)
+  - [Options /api/key/:userId](#options__api_key__userid)
+  - [Delete /api/key/:userId](#delete__api_key__userid)
 - [/api/batch](#/api/batch)
   - [Get /api/batch/search](#get__api_batch_search)
   - [Get /api/batch/search/:batchid](#get__api_batch_search__batchid)
@@ -85,11 +87,11 @@ Generated with https://github.com/ICIJ/fluent-http-apigen
 
 
 # <a name="/api/key"></a>/api/key
-## <a name="options__api_key_create"></a> Options /api/key/create
+## <a name="options__api_key__userid"></a> Options /api/key/:userId
 Preflight for key creation.
 
 * **Return** 200 with PUT
-## <a name="put__api_key_create"></a> Put /api/key/create
+## <a name="put__api_key__userid"></a> Put /api/key/:userId
 Creates a new private key and saves its 384 hash into database for current user.
 
 "/api/key" resource is available only in SERVER mode.
@@ -99,15 +101,29 @@ Returns JSON like :
 {"apiKey":"SrcasvUmaAD6NsZ3+VmUkFFWVfRggIRNmWR5aHx7Kfc="}
 ```
 
-* **Parameter** context
+* **Parameter** userId
 * **Return** 201 (created) or error
 
 @throws Exception
-## <a name="delete__api_key"></a> Delete /api/key
-Deletes an apikey for current user.
+## <a name="get__api_key__userid"></a> Get /api/key/:userId
+Get the private key for an existing user.
+
 "/api/key" resource is available only in SERVER mode.
 
-* **Parameter** context
+* **Parameter** userId
+* **Return** 200 or error
+
+@throws Exception
+## <a name="options__api_key__userid"></a> Options /api/key/:userId
+Preflight for delete key.
+
+* **Return** 200 DELETE
+## <a name="delete__api_key__userid"></a> Delete /api/key/:userId
+Deletes an apikey for current user.
+
+"/api/key" resource is available only in SERVER mode.
+
+* **Parameter** userId
 * **Return** 204 or 404 (if no key found)
 @throws Exception
 # <a name="/api/batch"></a>/api/batch
