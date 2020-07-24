@@ -286,7 +286,7 @@ Register a filter
 | args.options.key | <code>String</code> |  | Key of the filter. Typically ElasticSearch field name. |
 | [args.options.icon] | <code>String</code> | <code></code> | Icon of the filter. |
 | [args.options.isSearchable] | <code>Boolean</code> | <code>false</code> | Set if this filter should be searchable or not. |
-| [args.options.alternativeSearch] | <code>function</code> | <code></code> | Set a function about how to transform query term before searching for it. |
+| [args.options.alternativeSearch] | <code>function</code> | <code>()&#x3D;&gt;{})</code> | Set a function about how to transform query term before searching for it. |
 | [args.options.order] | <code>Number</code> | <code></code> | Order of the filter. Will be added as last filter by default. |
 
 <a name="FiltersMixin+unregisterFilter"></a>
