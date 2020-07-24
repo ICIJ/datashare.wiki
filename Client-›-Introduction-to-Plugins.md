@@ -5,6 +5,7 @@ Since [version 5.6.1](https://github.com/ICIJ/datashare/releases/tag/5.6.1), Ins
 <!-- TOC depthFrom:0 depthTo:2 withLinks:1 updateOnSave:1 orderedList:1 -->
 
 1. [Getting started](#getting-started)
+1. [Installing and Removing registered plugins](#installing-and-removing-registered-plugins)
 2. [Create your first plugin](#create-your-first-plugin)
 3. [Adding elements to the Datashare user interface](#adding-elements-to-the-datashare-user-interface)
 
@@ -18,6 +19,49 @@ When starting, Datashare can received a `pluginsDir` option, pointing to your pl
 mkdir ~/Datashare\ Plugins
 datashare --pluginsDir=~/Datashare\ Plugins
 ```
+## Installing and Removing registered plugins
+
+### Listing
+You can list official datashare plugins like this : 
+
+```
+$ datashare -m CLI --pluginList ".*"
+2020-07-24 10:04:59,767 [main] INFO  Main - Running datashare 
+plugin datashare-plugin-site-alert
+        Site Alert
+        v1.2.0
+        https://github.com/ICIJ/datashare-plugin-site-alert
+        A plugin to display an alert banner on the Datashare demo instance.
+...
+```
+
+The string given to `--pluginList` is a [regular expression](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html) you can filter available plugins list if you already know what you are looking for.
+
+
+### Installing
+
+You can install a plugin with its id and providing where the datashare plugins are stored: 
+
+```
+$ datashare -m CLI --pluginInstall datashare-plugin-site-alert --pluginsDir "~/Datashare Plugins"
+2020-07-24 10:15:46,732 [main] INFO  Main - Running datashare 
+2020-07-24 10:15:50,202 [main] INFO  PluginService - downloading from url https://github.com/ICIJ/datashare-plugin-site-alert/archive/v1.2.0.tar.gz
+2020-07-24 10:15:50,503 [main] INFO  PluginService - installing plugin from file /tmp/tmp7747128158158548092.gz into /home/dev/Datashare Plugins
+```
+
+Then if you launch datashare with the same plugin location, the plugin will be loaded.
+
+### Removing
+
+When you want to stop using a plugin, you can either remove by hand the directory inside the plugins folder or remove it with `datashare --pluginDelete` :
+
+```
+$ datashare -m CLI --pluginDelete datashare-plugin-site-alert --pluginsDir "~/Datashare Plugins"
+2020-07-24 10:20:43,431 [main] INFO  Main - Running datashare 
+2020-07-24 10:20:43,640 [main] INFO  PluginService - removing plugin base directory /home/dev/Datashare Plugins/datashare-plugin-site-alert-1.2.0
+```
+
+## Create your first plugin
 
 To inject plugins, Datashare will look for a Node-compatible module in `~/Datashare Plugins`. This way we can rely on NPM/Yarn to handle built packages. As described in [NPM documentation](https://docs.npmjs.com/about-packages-and-modules#about-modules), it can be:
 
@@ -28,9 +72,8 @@ To inject plugins, Datashare will look for a Node-compatible module in `~/Datash
 
 Datashare will read the content of each module in the plugins directory to automatically inject them in the user interface. The backend will serve the plugin files. The entrypoint of each plugin (usually the main property of [package.json](https://docs.npmjs.com/files/package.json)) is injected with a `<script>` tag, right before the closing `</body>` tag.
 
-## Create your first plugin
 
-In the plugins directory, create a `hello-world` directory with a single `index.js`:
+Create a `hello-world` directory with a single `index.js`:
 
 ```
 mkdir ~/Datashare\ Plugins/hello-world
