@@ -44,7 +44,6 @@ All pages components.
 * [Insights](Client-›-Pages-›-Insights) 
 * [Landing](Client-›-Pages-›-Landing) 
 * [Login](Client-›-Pages-›-Login) 
-* [Plugins](Client-›-Pages-›-Plugins) 
 * [RouteDoc](Client-›-Pages-›-RouteDoc) 
 * [Search](Client-›-Pages-›-Search) 
 * [Settings](Client-›-Pages-›-Settings) 
