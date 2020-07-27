@@ -82,6 +82,38 @@ echo "console.log('Welcome to %s', datashare.config.get('app.name'))" > ~/Datash
 
 Reload the page, open the console: et voilà :crystal_ball:! Easy, right?
 
+## Installing and Removing your custom Plugin
+
+Now you would like to develop your plugin in your repository and not necessarily in `Datashare Plugins` folder.
+
+You can have your code under, say `~/src/my-plugin` and deploy it into datashare with the plugin API. To do so, you'll need make a zip or a tarball, for example in `~/src/my-plugin/dist/my-plugin.tgz`.
+
+For example, the tarball could contain : 
+```
+$ tar tvzf ~/src/my-plugin/dist/my-plugin.tgz 
+drwxr-xr-x dev/dev           0 2020-07-22 11:51 my-plugin/
+-rw-r--r-- dev/dev          31 2020-07-21 14:07 my-plugin/main.js
+-rw-r--r-- dev/dev          19 2020-07-21 14:07 my-plugin/package.json
+```
+
+Then you can install it with: 
+
+```
+$ datashare -m CLI --pluginInstall ~/src/my-plugin/dist/my-plugin.tgz --pluginsDir "~/Datashare Plugins"
+2020-07-27 10:02:32,381 [main] INFO  Main - Running datashare 
+2020-07-27 10:02:32,596 [main] INFO  PluginService - installing plugin from file ~/src/my-plugin/dist/my-plugin.tgz into ~/Datashare Plugins
+```
+
+And remove it:
+
+```
+$ datashare -m CLI --pluginDelete my-plugin --pluginsDir "~/Datashare Plugins"
+2020-07-27 10:02:32,381 [main] INFO  Main - Running datashare 
+2020-07-27 10:02:32,596 [main] INFO  PluginService - installing plugin from file ~/src/my-plugin/dist/my-plugin.tgz into ~/Datashare Plugins
+```
+
+In that case `my-plugin` is the base directory of the plugin (the one that is in the tarball).
+
 ## Adding elements to the Datashare user interface
 
 To allow external developers to add their own components, we added markers in strategic locations of the user interface where a user can define new [Vue Component](https://vuejs.org/v2/guide/components.html). These markers are called "hooks":
