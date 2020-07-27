@@ -5,9 +5,10 @@ Since [version 5.6.1](https://github.com/ICIJ/datashare/releases/tag/5.6.1), Ins
 <!-- TOC depthFrom:0 depthTo:2 withLinks:1 updateOnSave:1 orderedList:1 -->
 
 1. [Getting started](#getting-started)
-1. [Installing and Removing registered plugins](#installing-and-removing-registered-plugins)
-2. [Create your first plugin](#create-your-first-plugin)
-3. [Adding elements to the Datashare user interface](#adding-elements-to-the-datashare-user-interface)
+2. [Installing and Removing registered plugins](#installing-and-removing-registered-plugins)
+3. [Create your first plugin](#create-your-first-plugin)
+4. [Installing and Removing your custom plugin](#installing-and-removing-your-custom-plugin)
+5. [Adding elements to the Datashare user interface](#adding-elements-to-the-datashare-user-interface)
 
 <!-- /TOC -->
 
@@ -86,9 +87,9 @@ Reload the page, open the console: et voilà :crystal_ball:! Easy, right?
 
 Now you would like to develop your plugin in your repository and not necessarily in `Datashare Plugins` folder.
 
-You can have your code under, say `~/src/my-plugin` and deploy it into datashare with the plugin API. To do so, you'll need make a zip or a tarball, for example in `~/src/my-plugin/dist/my-plugin.tgz`.
+You can have your code under, say `~/src/my-plugin` and deploy it into datashare with the plugin API. To do so, you'll need to make a zip or a tarball, for example in `~/src/my-plugin/dist/my-plugin.tgz`.
 
-For example, the tarball could contain : 
+The tarball could contain : 
 ```
 $ tar tvzf ~/src/my-plugin/dist/my-plugin.tgz 
 drwxr-xr-x dev/dev           0 2020-07-22 11:51 my-plugin/
