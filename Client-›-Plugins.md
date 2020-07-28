@@ -1,6 +1,6 @@
 What if you want to integrate text translations to Datashare’s interface? Or make it display a tweet that you scraped with Twint? Or create a custom form to filter by country? Ask no more: there is plugin for that!
 
-Since [version 5.6.1](https://github.com/ICIJ/datashare/releases/tag/5.6.1), Instead of modifying Datashare directly, you can now isolate your code with a specific set of features and then configure Datashare to use it. Each Datashare user could pick the plugins they need or want, and have a fully customized installation of our search platform.
+Since [version 5.6.1](https://github.com/ICIJ/datashare/releases/tag/5.6.1), instead of modifying Datashare directly, you can now isolate your code with a specific set of features and then configure Datashare to use it. Each Datashare user could pick the plugins they need or want, and have a fully customized installation of our search platform.
 
 <!-- TOC depthFrom:0 depthTo:2 withLinks:1 updateOnSave:1 orderedList:1 -->
 
@@ -14,7 +14,7 @@ Since [version 5.6.1](https://github.com/ICIJ/datashare/releases/tag/5.6.1), Ins
 
 ## Getting started
 
-When starting, Datashare can received a `pluginsDir` option, pointing to your plugins' directory. In this example, this directory is called `~/Datashare Plugins`:
+When starting, Datashare can receive a `pluginsDir` option, pointing to your plugins' directory. In this example, this directory is called `~/Datashare Plugins`:
 
 ```
 mkdir ~/Datashare\ Plugins
@@ -23,7 +23,7 @@ datashare --pluginsDir=~/Datashare\ Plugins
 ## Installing and Removing registered plugins
 
 ### Listing
-You can list official datashare plugins like this : 
+You can list official Datashare plugins like this : 
 
 ```
 $ datashare -m CLI --pluginList ".*"
@@ -36,12 +36,12 @@ plugin datashare-plugin-site-alert
 ...
 ```
 
-The string given to `--pluginList` is a [regular expression](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html) you can filter available plugins list if you already know what you are looking for.
+The string given to `--pluginList` is a [regular expression](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html). You can filter the plugin list if you know what you are looking for.
 
 
 ### Installing
 
-You can install a plugin with its id and providing where the datashare plugins are stored: 
+You can install a plugin with its id and providing where the Datashare plugins are stored: 
 
 ```
 $ datashare -m CLI --pluginInstall datashare-plugin-site-alert --pluginsDir "~/Datashare Plugins"
@@ -50,7 +50,7 @@ $ datashare -m CLI --pluginInstall datashare-plugin-site-alert --pluginsDir "~/D
 2020-07-24 10:15:50,503 [main] INFO  PluginService - installing plugin from file /tmp/tmp7747128158158548092.gz into /home/dev/Datashare Plugins
 ```
 
-Then if you launch datashare with the same plugin location, the plugin will be loaded.
+Then if you launch Datashare with the same plugin location, the plugin will be loaded.
 
 ### Removing
 
@@ -87,7 +87,7 @@ Reload the page, open the console: et voilà :crystal_ball:! Easy, right?
 
 Now you would like to develop your plugin in your repository and not necessarily in `Datashare Plugins` folder.
 
-You can have your code under, say `~/src/my-plugin` and deploy it into datashare with the plugin API. To do so, you'll need to make a zip or a tarball, for example in `~/src/my-plugin/dist/my-plugin.tgz`.
+You can have your code under, say `~/src/my-plugin` and deploy it into Datashare with the plugin API. To do so, you'll need to make a zip or a tarball, for example in `~/src/my-plugin/dist/my-plugin.tgz`.
 
 The tarball could contain : 
 ```
