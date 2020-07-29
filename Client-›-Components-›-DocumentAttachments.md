@@ -1,6 +1,6 @@
 # DocumentAttachments
 
-> A list of attachments for a document (usualy, it's child documents)
+> A list of attachments for a document (usually, it's child documents)
 
 ## Props
 
