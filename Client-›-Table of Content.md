@@ -44,7 +44,6 @@ All pages components.
 * [Insights](Client-›-Pages-›-Insights) 
 * [Landing](Client-›-Pages-›-Landing) 
 * [Login](Client-›-Pages-›-Login) 
-* [Plugins](Client-›-Pages-›-Plugins) 
 * [RouteDoc](Client-›-Pages-›-RouteDoc) 
 * [Search](Client-›-Pages-›-Search) 
 * [Settings](Client-›-Pages-›-Settings) 
@@ -94,6 +93,7 @@ All pages components.
 * [PageHeader](Client-›-Components-›-PageHeader) <br />— _The header to display on top of every page_
 * [PageIcon](Client-›-Components-›-PageIcon) <br />— _A squared icon to display on every page title_
 * [Pagination](Client-›-Components-›-Pagination) <br />— _Pagination links (previous, next, first and last) for the global search._
+* [Plugins](Client-›-Components-›-Plugins) 
 * [ProjectCards](Client-›-Components-›-ProjectCards) <br />— _List all the projects with cards linking to the search._
 * [ProjectSelector](Client-›-Components-›-ProjectSelector) <br />— _A single-project selector input._
 * [ResetFiltersButton](Client-›-Components-›-ResetFiltersButton) <br />— _Button to reset all search filters._
