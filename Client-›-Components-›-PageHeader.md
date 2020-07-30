@@ -10,4 +10,11 @@
 | icon        | A FortAwesome definition object         | string | -      | null          |
 | title       | The title of the page                   | string | -      | 'Title'       |
 
+## Slots
+
+| Name     | Description | Bindings |
+| -------- | ----------- | -------- |
+| default  |             |          |
+| preTitle |             |          |
+
 ---
