@@ -73,7 +73,7 @@ All pages components.
 * [SpreadsheetViewer](Client-›-Components-›-Document-›-Viewers-›-SpreadsheetViewer) <br />— _Display a spreadsheet preview of a document_
 * [TiffViewer](Client-›-Components-›-Document-›-Viewers-›-TiffViewer) <br />— _Display a Tiff preview of a document_
 * [DocumentActions](Client-›-Components-›-DocumentActions) <br />— _A list actions to apply to a document_
-* [DocumentAttachments](Client-›-Components-›-DocumentAttachments) <br />— _A list of attachments for a document (usualy, it&#x27;s child documents)_
+* [DocumentAttachments](Client-›-Components-›-DocumentAttachments) <br />— _A list of attachments for a document (usually, it&#x27;s child documents)_
 * [DocumentContent](Client-›-Components-›-DocumentContent) <br />— _Display a document&#x27;s extract text after applying a series of transformation with a pipeline._
 * [DocumentGlobalSearchTermsTags](Client-›-Components-›-DocumentGlobalSearchTermsTags) <br />— _A list of search terms tags._
 * [DocumentLocalSearchInput](Client-›-Components-›-DocumentLocalSearchInput) <br />— _A form to search for terms inside the current document._
@@ -91,6 +91,7 @@ All pages components.
 * [LocalesMenu](Client-›-Components-›-LocalesMenu) <br />— _A button toggling a menu to select active locale._
 * [MountedDataLocation](Client-›-Components-›-MountedDataLocation) <br />— _Disk path to the data directory mounted by Datashare._
 * [NamedEntityInContext](Client-›-Components-›-NamedEntityInContext) <br />— _Display a named entity in context._
+* [PageHeader](Client-›-Components-›-PageHeader) <br />— _The header to display on top of every page_
 * [PageIcon](Client-›-Components-›-PageIcon) <br />— _A squared icon to display on every page title_
 * [Pagination](Client-›-Components-›-Pagination) <br />— _Pagination links (previous, next, first and last) for the global search._
 * [ProjectCards](Client-›-Components-›-ProjectCards) <br />— _List all the projects with cards linking to the search._
@@ -109,6 +110,7 @@ All pages components.
 * [SearchResultsList](Client-›-Components-›-SearchResultsList) <br />— _Display search results as list._
 * [SearchResultsLink](Client-›-Components-›-SearchResultsListLink) <br />— _A result link for the search results list._
 * [SearchResultsTable](Client-›-Components-›-SearchResultsTable) <br />— _Display search results as table._
+* [ServerSettings](Client-›-Components-›-ServerSettings) 
 * [ShortkeysModal](Client-›-Components-›-ShortkeysModal) <br />— _A button to display global shortcuts in a modal._
 * [TreeBreadcrumb](Client-›-Components-›-TreeBreadcrumb) <br />— _A clickable path breadcrumb._
 * [TreeView](Client-›-Components-›-TreeView) <br />— _A view listing directories from a specific path._
