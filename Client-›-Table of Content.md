@@ -34,7 +34,6 @@ These filters are used on the search filters panel.
 
 All pages components.
 
-* [Api](Client-›-Pages-›-Api) 
 * [App](Client-›-Pages-›-App) 
 * [BatchSearches](Client-›-Pages-›-BatchSearch) 
 * [BatchSearchResults](Client-›-Pages-›-BatchSearchResults) 
@@ -51,6 +50,7 @@ All pages components.
 
 ## Others
 
+* [Api](Client-›-Components-›-Api) 
 * [AppliedSearchFilters](Client-›-Components-›-AppliedSearchFilters) <br />— _A list of applied search filters._
 * [AppliedSearchFiltersItem](Client-›-Components-›-AppliedSearchFiltersItem) <br />— _One applied search filter item._
 * [AppNav](Client-›-Components-›-AppNav) <br />— _The global app navigation bar._
