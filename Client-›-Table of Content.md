@@ -8,7 +8,6 @@ These widgets are used on the insights page.
 * [WidgetDiskUsage](Client-›-Components-›-WidgetDiskUsage) <br />— _Widget to display the disk space occupied by indexed files on the insights page._
 * [WidgetDocumentsByCreationDate](Client-›-Components-›-WidgetDocumentsByCreationDate) <br />— _Widget to display the number of file by creation date on the insights page._
 * [WidgetDocumentsByCreationDateByPath](Client-›-Components-›-WidgetDocumentsByCreationDateByPath) <br />— _Widget to display number of files by creation date by path_
-* [WidgetDuplicate](Client-›-Components-›-WidgetDuplicates) <br />— _A widget for the insights page indicating the proportion of duplicates in the data._
 * [WidgetEmpty](Client-›-Components-›-WidgetEmpty) <br />— _A placeholder widget for the insights page. This widget is not intended to be usued directly._
 * [WidgetFileBarometer](Client-›-Components-›-WidgetFileBarometer) <br />— _Widget to display the number of indexed files on the insights page._
 * [WidgetListGroup](Client-›-Components-›-WidgetListGroup) <br />— _Widget to display a list of items or links on the insights page._
@@ -35,6 +34,7 @@ These filters are used on the search filters panel.
 
 All pages components.
 
+* [Api](Client-›-Pages-›-Api) 
 * [App](Client-›-Pages-›-App) 
 * [BatchSearches](Client-›-Pages-›-BatchSearch) 
 * [BatchSearchResults](Client-›-Pages-›-BatchSearchResults) 
@@ -44,6 +44,7 @@ All pages components.
 * [Insights](Client-›-Pages-›-Insights) 
 * [Landing](Client-›-Pages-›-Landing) 
 * [Login](Client-›-Pages-›-Login) 
+* [Plugins](Client-›-Pages-›-Plugins) 
 * [RouteDoc](Client-›-Pages-›-RouteDoc) 
 * [Search](Client-›-Pages-›-Search) 
 * [Settings](Client-›-Pages-›-Settings) 
@@ -51,7 +52,6 @@ All pages components.
 
 ## Others
 
-* [Api](Client-›-Components-›-Api) 
 * [AppliedSearchFilters](Client-›-Components-›-AppliedSearchFilters) <br />— _A list of applied search filters._
 * [AppliedSearchFiltersItem](Client-›-Components-›-AppliedSearchFiltersItem) <br />— _One applied search filter item._
 * [AppNav](Client-›-Components-›-AppNav) <br />— _The global app navigation bar._
@@ -94,7 +94,6 @@ All pages components.
 * [PageHeader](Client-›-Components-›-PageHeader) <br />— _The header to display on top of every page_
 * [PageIcon](Client-›-Components-›-PageIcon) <br />— _A squared icon to display on every page title_
 * [Pagination](Client-›-Components-›-Pagination) <br />— _Pagination links (previous, next, first and last) for the global search._
-* [Plugins](Client-›-Components-›-Plugins) 
 * [ProjectCards](Client-›-Components-›-ProjectCards) <br />— _List all the projects with cards linking to the search._
 * [ProjectSelector](Client-›-Components-›-ProjectSelector) <br />— _A single-project selector input._
 * [ResetFiltersButton](Client-›-Components-›-ResetFiltersButton) <br />— _Button to reset all search filters._

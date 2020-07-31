@@ -242,7 +242,7 @@ Dispatch an event from the document root, passing the core application through e
 <a name="Core+getUser"></a>
 
 ### datashare.getUser() : <code>Promise.&lt;Object&gt;</code>
-Get the current signed user.
+Get the current signed user. If none, redirect to the login page.
 
 **Kind**: instance method of [<code>Core</code>](#Core)  
 **Fullfil**: <code>Object</code> Current user  
