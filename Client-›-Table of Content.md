@@ -84,7 +84,6 @@ All pages components.
 * [DocumentTranslatedContent](Client-›-Components-›-DocumentTranslatedContent) <br />— _Displayed document text content and it&#x27;s translated alternatives._
 * [DocumentTypeCard](Client-›-Components-›-DocumentTypeCard) <br />— _A small card to display information about the content-type of a document._
 * [EmailString](Client-›-Components-›-EmailString) <br />— _Rich email display with shortcuts to the global search._
-* [Extensions](Client-›-Components-›-Extensions) 
 * [ExtractingForm](Client-›-Components-›-ExtractingForm) <br />— _A form to start indexing documents in the data directory._
 * [FiltersPanel](Client-›-Components-›-FiltersPanel) <br />— _A panel displaying all registered filters._
 * [FindNamedEntitiesForm](Client-›-Components-›-FindNamedEntitiesForm) <br />— _A form to start indexing named entities in indexed documents._
