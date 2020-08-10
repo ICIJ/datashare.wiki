@@ -11,8 +11,8 @@
 
 ## Slots
 
-| Name    | Description | Bindings                                                                          |
-| ------- | ----------- | --------------------------------------------------------------------------------- |
-| default |             | [<br> {<br> "name": "currentLocale"<br> },<br> {<br> "name": "locales"<br> }<br>] |
+| Name    | Description | Bindings                                                                                                                          |
+| ------- | ----------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| default |             | [<br> {<br> "name": "currentLocale",<br> "title": "binding"<br> },<br> {<br> "name": "locales",<br> "title": "binding"<br> }<br>] |
 
 ---
