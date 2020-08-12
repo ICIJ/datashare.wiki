@@ -37,7 +37,7 @@ All pages components.
 
 * [App](Client-›-Pages-›-App) 
 * [BatchSearches](Client-›-Pages-›-BatchSearch) 
-* [BatchSearchResults](Client-›-Pages-›-BatchSearchResults) 
+* [BatchSearchResults](Client-›-Pages-›-BatchSearchResults) <br />— _This page will list all the results of a batch search._
 * [DocumentView](Client-›-Pages-›-DocumentView) 
 * [Error](Client-›-Pages-›-Error) 
 * [indexing](Client-›-Pages-›-Indexing) 
