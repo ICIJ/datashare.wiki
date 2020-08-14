@@ -1,6 +1,6 @@
 # DocumentSlicedName
 
-> Display a document name in a sliced maner (to include parents).
+> Display a document name in a sliced manner (to include parents).
 
 ## Props
 

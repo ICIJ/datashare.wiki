@@ -77,7 +77,7 @@ All pages components.
 * [DocumentContent](Client-›-Components-›-DocumentContent) <br />— _Display a document&#x27;s extract text after applying a series of transformation with a pipeline._
 * [DocumentGlobalSearchTermsTags](Client-›-Components-›-DocumentGlobalSearchTermsTags) <br />— _A list of search terms tags._
 * [DocumentLocalSearchInput](Client-›-Components-›-DocumentLocalSearchInput) <br />— _A form to search for terms inside the current document._
-* [DocumentSlicedName](Client-›-Components-›-DocumentSlicedName) <br />— _Display a document name in a sliced maner (to include parents)._
+* [DocumentSlicedName](Client-›-Components-›-DocumentSlicedName) <br />— _Display a document name in a sliced manner (to include parents)._
 * [DocumentTagsForm](Client-›-Components-›-DocumentTagsForm) <br />— _A small form to add tags to a one or several documents._
 * [DocumentThread](Client-›-Components-›-DocumentThread) <br />— _Display a document&#x27;s thread (for emails)_
 * [DocumentThumbnail](Client-›-Components-›-DocumentThumbnail) <br />— _The document&#x27;s thumbnail (using the preview) server_
