@@ -1,8 +1,7 @@
 # FilterBoilerplate
 
 > A base component to wrap other filter components. Not intended to be used directly.
-> This was created to implement an "extendable" component with template slots because Vue.js doesn't allow to extend
-> a component while redefining only "slots" in its templates.
+> This was created to implement an "extendable" component with template slots because Vue.js doesn't allow to extend a component while redefining only "slots" in its templates.
 
 ## Props
 

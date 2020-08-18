@@ -4,15 +4,14 @@
 
 ## Props
 
-| Prop name       | Description                                                                     | Type           | Values | Default |
-| --------------- | ------------------------------------------------------------------------------- | -------------- | ------ | ------- |
-| v-model         | Input value                                                                     | string\|number | -      |         |
-| placeholder     | Optional placeholder text                                                       | string         | -      |         |
-| submitLabel     | Text to use in the submit button                                                | string         | -      |         |
-| fillSubmit      | Fill the submit button with primary color                                       | boolean        | -      |         |
-| showSubmitLabel | Show the text in the submit button (only visible for screen-readers by default) | boolean        | -      |         |
-| noIcon          | Hide the magnifying glass icon                                                  | boolean        | -      |         |
-| autofocus       | Set the autofocus on the search bar on load                                     | boolean        | -      | true    |
+| Prop name       | Description                                                                      | Type           | Values | Default |
+| --------------- | -------------------------------------------------------------------------------- | -------------- | ------ | ------- |
+| v-model         | Input value                                                                      | string\|number | -      |         |
+| placeholder     | Optional placeholder text.                                                       | string         | -      |         |
+| submitLabel     | Text to use in the submit button                                                 | string         | -      |         |
+| fillSubmit      | Fill the submit button with primary color.                                       | boolean        | -      |         |
+| showSubmitLabel | Show the text in the submit button (only visible for screen-readers by default). | boolean        | -      |         |
+| noIcon          | Hide the magnifying glass icon                                                   | boolean        | -      |         |
 
 ## Events
 

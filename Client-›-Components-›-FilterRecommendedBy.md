@@ -1,6 +1,6 @@
 # FilterRecommendedBy
 
-> A Filter component to list number of documents recommended by each user.
+> A Filter component to list number of document recommended by each user.
 
 ## Props
 
