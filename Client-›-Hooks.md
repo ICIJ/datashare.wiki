@@ -23,7 +23,7 @@ define new Vue Component.
 | [src/components/DocumentContent.vue](Client-›-Components-›-DocumentContent) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/DocumentContent.vue#L227) | `document.content.ner:after` |
 | [src/components/DocumentContent.vue](Client-›-Components-›-DocumentContent) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/DocumentContent.vue#L229) | `document.content.body:before` |
 | [src/components/DocumentContent.vue](Client-›-Components-›-DocumentContent) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/DocumentContent.vue#L231) | `document.content.body:after` |
-| [src/components/DocumentContent.vue](Client-›-Components-›-DocumentContent) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/DocumentContent.vue#L233) | `document.content:before` |
+| [src/components/DocumentContent.vue](Client-›-Components-›-DocumentContent) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/DocumentContent.vue#L233) | `document.content:after` |
 | [src/components/FiltersPanel.vue](Client-›-Components-›-FiltersPanel) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/FiltersPanel.vue#L4) | `filters-panel:before` |
 | [src/components/FiltersPanel.vue](Client-›-Components-›-FiltersPanel) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/FiltersPanel.vue#L6) | `filters-panel.toolbar:before` |
 | [src/components/FiltersPanel.vue](Client-›-Components-›-FiltersPanel) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/FiltersPanel.vue#L26) | `filters-panel.toolbar:after` |
