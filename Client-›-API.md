@@ -395,7 +395,7 @@ Register a hook for a specific project
 | --- | --- | --- |
 | project | <code>String</code> | Project to add this hook to |
 | options | <code>Object</code> | Hook's options |
-| options.name | <code>String</code> | Name of the hoo |
+| options.name | <code>String</code> | Name of the hook |
 | options.target | <code>String</code> | Target of the hook |
 | options.order | <code>Number</code> | Priority of the hook |
 | options.definition | <code>Object</code> | Options to pass to the hook constructor |
