@@ -85,11 +85,11 @@ Finally, your pipeline will be listed in the available pipelines in the UI, when
 
 ### HTTP extension
 
-For making a http extensions it will be the same as NLP, you'll have to make a java project that will build a jar.
+For making a http extension it will be the same as NLP, you'll have to make a java project that will build a jar.
 
 The only dependency that you will need is [fluent-http](https://github.com/CodeStory/fluent-http) because datashare will look for fluent http annotations `@Get, @Post, @Put...`
 
-Then we can create a small class like : 
+For example, we can create a small class like : 
 
 ```
 package org.myorg;
@@ -143,6 +143,3 @@ $ datashare -m CLI --extensionDelete my-extension.jar --extensionsDir "/home/use
 2020-08-29 10:45:37,363 [main] INFO  Main - Running datashare 
 2020-08-29 10:45:37,579 [main] INFO  Extension - removing extension my-extension jar /home/user/extensions/my-extension.jar
 ```
-
-In that case `my-extension` is the base name of the extension.
-
