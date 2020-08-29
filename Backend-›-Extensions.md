@@ -13,7 +13,6 @@ Since [version 7.5.0](https://github.com/ICIJ/datashare/releases/tag/7.5.0), ins
 2. [Installing and Removing registered extensions](#installing-and-removing-registered-extensions)
 3. [Create your first extension](#create-your-first-extension)
 4. [Installing and Removing your custom extension](#installing-and-removing-your-custom-extension)
-5. [Adding elements to the Datashare user interface](#adding-elements-to-the-datashare-user-interface)
 
 <!-- /TOC -->
 
