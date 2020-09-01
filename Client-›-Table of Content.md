@@ -78,7 +78,7 @@ All pages components.
 * [DocumentGlobalSearchTermsTags](Client-›-Components-›-DocumentGlobalSearchTermsTags) <br />— _A list of search terms tags._
 * [DocumentLocalSearchInput](Client-›-Components-›-DocumentLocalSearchInput) <br />— _A form to search for terms inside the current document._
 * [DocumentSlicedName](Client-›-Components-›-DocumentSlicedName) <br />— _Display a document name in a sliced manner (to include parents)._
-* [DocumentTagsForm](Client-›-Components-›-DocumentTagsForm) <br />— _A small form to add tags to a one or several documents._
+* [DocumentTagsForm](Client-›-Components-›-DocumentTagsForm) <br />— _A small form to add tags to one or several documents._
 * [DocumentThread](Client-›-Components-›-DocumentThread) <br />— _Display a document&#x27;s thread (for emails)_
 * [DocumentThumbnail](Client-›-Components-›-DocumentThumbnail) <br />— _The document&#x27;s thumbnail (using the preview) server_
 * [DocumentTranslatedContent](Client-›-Components-›-DocumentTranslatedContent) <br />— _Displayed document text content and it&#x27;s translated alternatives._
