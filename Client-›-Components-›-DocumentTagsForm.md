@@ -1,6 +1,6 @@
 # DocumentTagsForm
 
-> A small form to add tags to one or several documents.
+> A small form to add tags to a one or several documents.
 
 ## Props
 
