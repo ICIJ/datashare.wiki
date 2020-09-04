@@ -21,7 +21,7 @@ These filters are used on the search filters panel.
 * [FilterBoilerplate](Client-›-Components-›-FilterBoilerplate) <br />— _A base component to wrap other filter components. Not intended to be used directly._
 * [FilterDate](Client-›-Components-›-FilterDate) <br />— _A Filter component to list unique date values by month._
 * [FilterDateRange](Client-›-Components-›-FilterDateRange) <br />— _A Filter component to pick a date range._
-* [FilterNamedEntity](Client-›-Components-›-FilterNamedEntity) <br />— _A Filter component to list named entity for a specific type._
+* [FilterNamedEntity](Client-›-Components-›-FilterNamedEntity) <br />— _A Filter component to list named entities for a specific type._
 * [FilterPath](Client-›-Components-›-FilterPath) <br />— _A Filter component to list unique directory paths._
 * [FilterPathTree](Client-›-Components-›-FilterPathTree) <br />— _A child of the FilterPath component to display a list of node of the path tree._
 * [FilterPathTreeNode](Client-›-Components-›-FilterPathTreeNode) <br />— _A child of the FilterPathTree component to display a node._
@@ -57,7 +57,7 @@ All pages components.
 * [AppNav](Client-›-Components-›-AppNav) <br />— _The global app navigation bar._
 * [AppSidebar](Client-›-Components-›-AppSidebar) <br />— _The global app sidebar._
 * [BatchSearchForm](Client-›-Components-›-BatchSearchForm) <br />— _A form to create a new batch search._
-* [BatchSearchResultsFilters](Client-›-Components-›-BatchSearchResultsFilters) <br />— _Form to filter a bash search results by query_
+* [BatchSearchResultsFilters](Client-›-Components-›-BatchSearchResultsFilters) <br />— _Form to filter a batch search results by query_
 * [ContentTypeBadge](Client-›-Components-›-ContentTypeBadge) <br />— _A small badge to display content type nicely._
 * [DocumentNotes](Client-›-Components-›-Document-›-DocumentNotes) <br />— _A list of notes related to a document&#x27;s path and provided by the backend_
 * [DocumentTabDetails](Client-›-Components-›-Document-›-DocumentTabDetails) <br />— _A panel displaying details and metadata about an indexed document._
