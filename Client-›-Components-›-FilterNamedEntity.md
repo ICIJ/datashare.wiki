@@ -1,6 +1,6 @@
 # FilterNamedEntity
 
-> A Filter component to list named entity for a specific type.
+> A Filter component to list named entities for a specific type.
 
 ## Props
 
