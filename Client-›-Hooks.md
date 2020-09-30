@@ -30,6 +30,8 @@ define new Vue Component.
 | [src/components/FiltersPanel.vue](Client-›-Components-›-FiltersPanel) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/FiltersPanel.vue#L28) | `filters-panel.filters:before` |
 | [src/components/FiltersPanel.vue](Client-›-Components-›-FiltersPanel) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/FiltersPanel.vue#L31) | `filters-panel.filters:after` |
 | [src/components/FiltersPanel.vue](Client-›-Components-›-FiltersPanel) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/FiltersPanel.vue#L32) | `filters-panel:after` |
+| [src/pages/App.vue](Client-›-Pages-›-App) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/App.vue#L3) | `app:before` |
+| [src/pages/App.vue](Client-›-Pages-›-App) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/App.vue#L27) | `app:after` |
 | [src/pages/DocumentView.vue](Client-›-Pages-›-DocumentView) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/DocumentView.vue#L11) | `document.header:before` |
 | [src/pages/DocumentView.vue](Client-›-Pages-›-DocumentView) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/DocumentView.vue#L13) | `document.header.name:before` |
 | [src/pages/DocumentView.vue](Client-›-Pages-›-DocumentView) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/DocumentView.vue#L15) | `document.header.name:after` |
