@@ -53,7 +53,7 @@ All pages components.
 
 * [Api](Client-›-Components-›-Api) 
 * [AppliedSearchFilters](Client-›-Components-›-AppliedSearchFilters) <br />— _A list of applied search filters._
-* [AppliedSearchFiltersItem](Client-›-Components-›-AppliedSearchFiltersItem) <br />— _One applied search filter item._
+* [AppliedSearchFiltersItem](Client-›-Components-›-AppliedSearchFiltersItem) <br />— _The filter applied to the search._
 * [AppNav](Client-›-Components-›-AppNav) <br />— _The global app navigation bar._
 * [AppSidebar](Client-›-Components-›-AppSidebar) <br />— _The global app sidebar._
 * [BatchSearchForm](Client-›-Components-›-BatchSearchForm) <br />— _A form to create a new batch search._
