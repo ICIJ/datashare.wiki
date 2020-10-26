@@ -1,6 +1,6 @@
 # AppliedSearchFiltersItem
 
-> The filter applied to the search.
+> One applied search filter item.
 
 ## Props
 
