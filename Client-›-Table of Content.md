@@ -13,6 +13,7 @@ These widgets are used on the insights page.
 * [WidgetFileBarometer](Client-›-Components-›-WidgetFileBarometer) <br />— _Widget to display the number of indexed files on the insights page._
 * [WidgetListGroup](Client-›-Components-›-WidgetListGroup) <br />— _Widget to display a list of items or links on the insights page._
 * [WidgetText](Client-›-Components-›-WidgetText) <br />— _Widget to display text on the insights page._
+* [WidgetTreeMap](Client-›-Components-›-WidgetTreeMap) <br />— _Widget to display a tree map on the insights page._
 
 ## Filters
 
