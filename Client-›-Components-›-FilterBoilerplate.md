@@ -19,12 +19,13 @@
 
 ## Events
 
-| Event name                 | Type      | Description                                                |
-| -------------------------- | --------- | ---------------------------------------------------------- |
+| Event name                 | Type      | Description                                                  |
+| -------------------------- | --------- | ------------------------------------------------------------ |
 | add-filter-values          | undefined |
 | selected-values-from-store |           |
 | reset-filter-values        | undefined |
-| async-search               | undefined | Triggered when user starts to search in the filter values. |
+| async-search               | undefined | Triggered when user starts to search in the filter values.   |
+| aggregate                  | undefined | Triggered when a filter received instruction to be load data |
 
 ## Slots
 

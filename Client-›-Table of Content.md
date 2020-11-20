@@ -24,8 +24,6 @@ These filters are used on the search filters panel.
 * [FilterDateRange](Client-›-Components-›-FilterDateRange) <br />— _A Filter component to pick a date range._
 * [FilterNamedEntity](Client-›-Components-›-FilterNamedEntity) <br />— _A Filter component to list named entities for a specific type._
 * [FilterPath](Client-›-Components-›-FilterPath) <br />— _A Filter component to list unique directory paths._
-* [FilterPathTree](Client-›-Components-›-FilterPathTree) <br />— _A child of the FilterPath component to display a list of node of the path tree._
-* [FilterPathTreeNode](Client-›-Components-›-FilterPathTreeNode) <br />— _A child of the FilterPathTree component to display a node._
 * [FilterProject](Client-›-Components-›-FilterProject) <br />— _A Filter component to list projects._
 * [FilterRecommendedBy](Client-›-Components-›-FilterRecommendedBy) <br />— _A Filter component to list number of documents recommended by each user._
 * [FilterSearch](Client-›-Components-›-FilterSearch) <br />— _A panel to search into a specific filter._
