@@ -13,6 +13,7 @@
 | showSubmitLabel | Show the text in the submit button (only visible for screen-readers by default) | boolean        | -      |         |
 | noIcon          | Hide the magnifying glass icon                                                  | boolean        | -      |         |
 | autofocus       | Set the autofocus on the search bar on load                                     | boolean        | -      | true    |
+| rounded         | Round the border of the input                                                   | boolean        | -      | true    |
 
 ## Events
 
