@@ -17,9 +17,9 @@
 
 ## Events
 
-| Event name | Type | Description |
-| ---------- | ---- | ----------- |
-| submit     |      |
-| input      |      |
+| Event name | Properties | Description |
+| ---------- | ---------- | ----------- |
+| submit     |            |
+| input      |            |
 
 ---

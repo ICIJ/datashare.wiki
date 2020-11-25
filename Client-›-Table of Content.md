@@ -27,6 +27,7 @@ These filters are used on the search filters panel.
 * [FilterProject](Client-›-Components-›-FilterProject) <br />— _A Filter component to list projects._
 * [FilterRecommendedBy](Client-›-Components-›-FilterRecommendedBy) <br />— _A Filter component to list number of documents recommended by each user._
 * [FilterSearch](Client-›-Components-›-FilterSearch) <br />— _A panel to search into a specific filter._
+* [FilterSortByDropdown](Client-›-Components-›-FilterSortByDropdown) 
 * [FilterText](Client-›-Components-›-FilterText) <br />— _A Filter component to list unique text values._
 * [FilterYesNo](Client-›-Components-›-FilterYesNo) <br />— _A Filter component to boolean values. Currently used for the &quot;starred&quot; filter but should be made generic in future versions._
 

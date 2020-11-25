@@ -18,14 +18,15 @@
 | preBodyBuild   | Function to apply to the elasticsearch body before it's build | func    | -      | identity          |
 | infiniteScroll | Either or not results should be loaded on scroll              | boolean | -      | true              |
 | sortBy         | Key to sort the directories                                   | string  | -      | 'contentLength'   |
+| sortByOrder    | Order to sort by (asc or desc)                                | string  | -      | 'desc'            |
 
 ## Events
 
-| Event name           | Type      | Description                                                                                    |
-| -------------------- | --------- | ---------------------------------------------------------------------------------------------- |
-| input                |           |
-| update:directories   | undefined | Called when more directories are loaded                                                        |
-| checked              | undefined | The selectedPaths are updated (depracated event).                                              |
-| update:selectedPaths | undefined | The selectedPaths are updated. New way to propagate change compatible with the .sync modifier. |
+| Event name           | Properties | Description                                                                                    |
+| -------------------- | ---------- | ---------------------------------------------------------------------------------------------- |
+| input                |            |
+| update:directories   |            | Called when more directories are loaded                                                        |
+| checked              |            | The selectedPaths are updated (depracated event).                                              |
+| update:selectedPaths |            | The selectedPaths are updated. New way to propagate change compatible with the .sync modifier. |
 
 ---

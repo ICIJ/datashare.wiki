@@ -10,8 +10,8 @@
 
 ## Events
 
-| Event name           | Type      | Description |
-| -------------------- | --------- | ----------- |
-| document:attachments | undefined |
+| Event name           | Properties | Description |
+| -------------------- | ---------- | ----------- |
+| document:attachments |            |
 
 ---

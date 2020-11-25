@@ -13,8 +13,8 @@
 
 ## Events
 
-| Event name | Type | Description |
-| ---------- | ---- | ----------- |
-| input      |      |
+| Event name | Properties | Description |
+| ---------- | ---------- | ----------- |
+| input      |            |
 
 ---

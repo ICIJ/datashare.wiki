@@ -10,8 +10,8 @@
 
 ## Slots
 
-| Name     | Description | Bindings                                                                                                                                 |
-| -------- | ----------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| selector |             | [<br> {<br> "name": "selectedPath",<br> "title": "binding"<br> },<br> {<br> "name": "setSelectedPath",<br> "title": "binding"<br> }<br>] |
+| Name     | Description | Bindings |
+| -------- | ----------- | -------- |
+| selector |             | <br>     |
 
 ---

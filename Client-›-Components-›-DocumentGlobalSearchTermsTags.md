@@ -10,8 +10,8 @@
 
 ## Events
 
-| Event name | Type | Description |
-| ---------- | ---- | ----------- |
-| select     |      |
+| Event name | Properties | Description |
+| ---------- | ---------- | ----------- |
+| select     |            |
 
 ---

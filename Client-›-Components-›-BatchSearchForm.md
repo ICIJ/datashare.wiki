@@ -11,8 +11,8 @@
 
 ## Events
 
-| Event name | Type | Description                 |
-| ---------- | ---- | --------------------------- |
-| submit     |      | The form has been submitted |
+| Event name | Properties | Description                 |
+| ---------- | ---------- | --------------------------- |
+| submit     |            | The form has been submitted |
 
 ---

@@ -13,12 +13,12 @@
 
 ## Events
 
-| Event name       | Type      | Description                                       |
-| ---------------- | --------- | ------------------------------------------------- |
-| input            | undefined |
-| start            | undefined | User started to search a term                     |
-| previous         | undefined | User selected the previous occurrence of the term |
-| next             | undefined | User selected the next occurrence of the term     |
-| update:activated | undefined | User lost focus on the search input               |
+| Event name       | Properties | Description                                       |
+| ---------------- | ---------- | ------------------------------------------------- |
+| input            |            |
+| start            |            | User started to search a term                     |
+| previous         |            | User selected the previous occurrence of the term |
+| next             |            | User selected the next occurrence of the term     |
+| update:activated |            | User lost focus on the search input               |
 
 ---
