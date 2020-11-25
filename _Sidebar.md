@@ -19,7 +19,7 @@
 
 ## Translations
 
-This project is currently available in English, French, Spanish and Japenese. You can help us to improve and complete translations on [Crowdin](https://crwd.in/datashare).
+This project is currently available in English, French, Spanish and Japanese. You can help us to improve and complete translations on [Crowdin](https://crwd.in/datashare).
 
 ## About ICIJ
 
