@@ -20,14 +20,15 @@ These widgets are used on the insights page.
 These filters are used on the search filters panel.
 
 * [FilterBoilerplate](Client-›-Components-›-Filter-›-FilterBoilerplate) <br />— _A base component to wrap other filter components. Not intended to be used directly._
+* [FilterSearch](Client-›-Components-›-Filter-›-FilterSearch) <br />— _A panel to search into a specific filter._
+* [FilterSortByDropdown](Client-›-Components-›-Filter-›-FilterSortByDropdown) 
+* [FilterAbstract](Client-›-Components-›-Filter-›-Types-›-FilterAbstract) <br />— _A Filter component to list unique text values._
 * [FilterDate](Client-›-Components-›-Filter-›-Types-›-FilterDate) <br />— _A Filter component to list unique date values by month._
 * [FilterDateRange](Client-›-Components-›-Filter-›-Types-›-FilterDateRange) <br />— _A Filter component to pick a date range._
 * [FilterNamedEntity](Client-›-Components-›-Filter-›-Types-›-FilterNamedEntity) <br />— _A Filter component to list named entities for a specific type._
 * [FilterPath](Client-›-Components-›-Filter-›-Types-›-FilterPath) <br />— _A Filter component to list unique directory paths._
 * [FilterProject](Client-›-Components-›-Filter-›-Types-›-FilterProject) <br />— _A Filter component to list projects._
 * [FilterRecommendedBy](Client-›-Components-›-Filter-›-Types-›-FilterRecommendedBy) <br />— _A Filter component to list number of documents recommended by each user._
-* [FilterSearch](Client-›-Components-›-Filter-›-Types-›-FilterSearch) <br />— _A panel to search into a specific filter._
-* [FilterSortByDropdown](Client-›-Components-›-Filter-›-Types-›-FilterSortByDropdown) 
 * [FilterText](Client-›-Components-›-Filter-›-Types-›-FilterText) <br />— _A Filter component to list unique text values._
 * [FilterYesNo](Client-›-Components-›-Filter-›-Types-›-FilterYesNo) <br />— _A Filter component to boolean values. Currently used for the &quot;starred&quot; filter but should be made generic in future versions._
 
