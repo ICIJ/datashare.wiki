@@ -89,7 +89,7 @@ All pages components.
 * [ExtractingForm](Client-›-Components-›-ExtractingForm) <br />— _A form to start indexing documents in the data directory._
 * [FiltersPanel](Client-›-Components-›-FiltersPanel) <br />— _A panel displaying all registered filters._
 * [FindNamedEntitiesForm](Client-›-Components-›-FindNamedEntitiesForm) <br />— _A form to start indexing named entities in indexed documents._
-* [Hook](Client-›-Components-›-Hook) <br />— _Create a Hook slot. Hooks are registred on-the-fly by plugins to insert arbitrary components._
+* [Hook](Client-›-Components-›-Hook) <br />— _Create a Hook slot. Hooks are registered on-the-fly by plugins to insert arbitrary components._
 * [LocalesMenu](Client-›-Components-›-LocalesMenu) <br />— _A button toggling a menu to select active locale._
 * [MountedDataLocation](Client-›-Components-›-MountedDataLocation) <br />— _Disk path to the data directory mounted by Datashare._
 * [NamedEntityInContext](Client-›-Components-›-NamedEntityInContext) <br />— _Display a named entity in context._

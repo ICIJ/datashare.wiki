@@ -26,7 +26,7 @@
 | -------------------- | ---------- | ---------------------------------------------------------------------------------------------- |
 | input                |            |
 | update:directories   |            | Called when more directories are loaded                                                        |
-| checked              |            | The selectedPaths are updated (depracated event).                                              |
+| checked              |            | The selectedPaths are updated (deprecated event).                                              |
 | update:selectedPaths |            | The selectedPaths are updated. New way to propagate change compatible with the .sync modifier. |
 
 ---
