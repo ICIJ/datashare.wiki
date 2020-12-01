@@ -19,9 +19,6 @@ These widgets are used on the insights page.
 
 These filters are used on the search filters panel.
 
-* [FilterBoilerplate](Client-›-Components-›-Filter-›-FilterBoilerplate) <br />— _A base component to wrap other filter components. Not intended to be used directly._
-* [FilterSearch](Client-›-Components-›-Filter-›-FilterSearch) <br />— _A panel to search into a specific filter._
-* [FilterSortByDropdown](Client-›-Components-›-Filter-›-FilterSortByDropdown) 
 * [FilterAbstract](Client-›-Components-›-Filter-›-Types-›-FilterAbstract) <br />— _A Filter component to list unique text values._
 * [FilterDate](Client-›-Components-›-Filter-›-Types-›-FilterDate) <br />— _A Filter component to list unique date values by month._
 * [FilterDateRange](Client-›-Components-›-Filter-›-Types-›-FilterDateRange) <br />— _A Filter component to pick a date range._
