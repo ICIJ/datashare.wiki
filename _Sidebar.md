@@ -11,6 +11,7 @@
 * [Backend API](https://github.com/ICIJ/datashare/wiki/Backend-%E2%80%BA-API)
 * [Client API](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-API)
 * [Client Hooks](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-Hooks)
+* [Client Widgets](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-Widgets)
 * [Client Components](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-Table-of-Content)
   * [Widgets](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-Table-of-Content#widgets)
   * [Filters](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-Table-of-Content#filters)
