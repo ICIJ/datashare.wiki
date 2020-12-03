@@ -212,7 +212,9 @@ For now, the database in datashare is used to store:
 
 It is implemented for [PostgreSQL](https://www.postgresql.org/) and [Sqlite](https://sqlite.org) with [Jooq](https://www.jooq.org/) (a quite low-level SQL like Java API). Normally it should work "as is" for other databases (MySQL...) supported by Jooq. But the Repositories integration tests are only run [on CI](https://circleci.com/gh/ICIJ/datashare) for PostgreSQL/Sqlite.
 
-You can try changing the DB URL parameter: `dataSourceUrl`
+You can try changing the DB URL parameter: `dataSourceUrl`, you can find useful documentation about the options you can use in the [POstgres JDBC driver documentation](https://jdbc.postgresql.org/documentation/head/index.html). Some meaninigfull examples:
+* Connect to the server named `postgresserver`, to the database named `datashare` using `myuser` as username and `mypassword` as password you may pass this connection string to the `dataSourceUrl` option: `jdbc:postgresql://postgresserver/datashare?user=myuser&password=mypassword`
+* Connect to the same example but to a postgresql server using SSL, a selfsigned certificate with its CA certificate stored in `/etc/ssl/certs/ca-cert.crt` and listening in the port 25061:  `jdbc:postgresql://postgresserver:25061/datashare?sslmode=require&user=myuser&password=mypassword&sslrootcert=/etc/ssl/certs/ca-cert.crt`
 
 ## Session Store
 
