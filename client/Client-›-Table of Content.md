@@ -5,15 +5,15 @@ components used in this application.
 
 These widgets are used on the insights page.
 
-* [WidgetDiskUsage](Client-›-Components-›-WidgetDiskUsage) <br />— _Widget to display the disk space occupied by indexed files on the insights page._
-* [WidgetDocumentsByCreationDate](Client-›-Components-›-WidgetDocumentsByCreationDate) <br />— _Widget to display the number of file by creation date on the insights page._
-* [WidgetDocumentsByCreationDateByPath](Client-›-Components-›-WidgetDocumentsByCreationDateByPath) <br />— _Widget to display number of files by creation date by path_
-* [WidgetDuplicate](Client-›-Components-›-WidgetDuplicates) <br />— _A widget for the insights page indicating the proportion of duplicates in the data._
-* [WidgetEmpty](Client-›-Components-›-WidgetEmpty) <br />— _A placeholder widget for the insights page. This widget is not intended to be used directly._
-* [WidgetFileBarometer](Client-›-Components-›-WidgetFileBarometer) <br />— _Widget to display the number of indexed files on the insights page._
-* [WidgetListGroup](Client-›-Components-›-WidgetListGroup) <br />— _Widget to display a list of items or links on the insights page._
-* [WidgetText](Client-›-Components-›-WidgetText) <br />— _Widget to display text on the insights page._
-* [WidgetTreeMap](Client-›-Components-›-WidgetTreeMap) <br />— _Widget to display a tree map on the insights page._
+* [WidgetDiskUsage](Client-›-Components-›-Widget-›-WidgetDiskUsage) <br />— _Widget to display the disk space occupied by indexed files on the insights page._
+* [WidgetDocumentsByCreationDate](Client-›-Components-›-Widget-›-WidgetDocumentsByCreationDate) <br />— _Widget to display the number of file by creation date on the insights page._
+* [WidgetDocumentsByCreationDateByPath](Client-›-Components-›-Widget-›-WidgetDocumentsByCreationDateByPath) <br />— _Widget to display number of files by creation date by path_
+* [WidgetDuplicate](Client-›-Components-›-Widget-›-WidgetDuplicates) <br />— _A widget for the insights page indicating the proportion of duplicates in the data._
+* [WidgetEmpty](Client-›-Components-›-Widget-›-WidgetEmpty) <br />— _A placeholder widget for the insights page. This widget is not intended to be used directly._
+* [WidgetFileBarometer](Client-›-Components-›-Widget-›-WidgetFileBarometer) <br />— _Widget to display the number of indexed files on the insights page._
+* [WidgetListGroup](Client-›-Components-›-Widget-›-WidgetListGroup) <br />— _Widget to display a list of items or links on the insights page._
+* [WidgetText](Client-›-Components-›-Widget-›-WidgetText) <br />— _Widget to display text on the insights page._
+* [WidgetTreeMap](Client-›-Components-›-Widget-›-WidgetTreeMap) <br />— _Widget to display a tree map on the insights page._
 
 ## Filters
 
