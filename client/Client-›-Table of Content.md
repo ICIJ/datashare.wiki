@@ -57,13 +57,13 @@ All pages components.
 * [BatchSearchForm](Client-›-Components-›-BatchSearchForm) <br />— _A form to create a new batch search._
 * [BatchSearchResultsFilters](Client-›-Components-›-BatchSearchResultsFilters) <br />— _Form to filter a batch search results by query_
 * [BatchSearchStatus](Client-›-Components-›-BatchSearchStatus) 
+* [contentTextLengthWarning](Client-›-Components-›-ContentTextLengthWarning) <br />— _A simple block displaying a warning about the length of the text content._
 * [ContentTypeBadge](Client-›-Components-›-ContentTypeBadge) <br />— _A small badge to display content type nicely._
 * [DocumentNotes](Client-›-Components-›-Document-›-DocumentNotes) <br />— _A list of notes related to a document&#x27;s path and provided by the backend_
 * [DocumentTabDetails](Client-›-Components-›-Document-›-DocumentTabDetails) <br />— _A panel displaying details and metadata about an indexed document._
 * [DocumentTabExtractedText](Client-›-Components-›-Document-›-DocumentTabExtractedText) <br />— _A panel displaying the extracted text of a document._
 * [DocumentTabNamedEntities](Client-›-Components-›-Document-›-DocumentTabNamedEntities) <br />— _A panel to navigate through the named entities of a document_
 * [DocumentTabPreview](Client-›-Components-›-Document-›-DocumentTabPreview) <br />— _A panel displaying a preview for a document._
-* [DocumentTabTranslations](Client-›-Components-›-Document-›-DocumentTabTranslations) <br />— _A panel listing a document&#x27;s translations_
 * [ImageViewer](Client-›-Components-›-Document-›-Viewers-›-ImageViewer) <br />— _Display a preview image of the document._
 * [JsonViewer](Client-›-Components-›-Document-›-Viewers-›-JsonViewer) <br />— _Display an interactive preview of JSON for a document._
 * [LegacySpreadsheetViewer](Client-›-Components-›-Document-›-Viewers-›-LegacySpreadsheetViewer) <br />— _Display a legacy preview of spreadsheet for a document, using the XLXS library._

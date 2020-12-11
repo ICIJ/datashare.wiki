@@ -4,9 +4,9 @@
 
 ## Props
 
-| Prop name         | Description                    | Type   | Values | Default |
-| ----------------- | ------------------------------ | ------ | ------ | ------- |
-| document          | The selected document          | object | -      |         |
-| translatedContent | The active content translation | string | -      |         |
+| Prop name          | Description                              | Type   | Values | Default |
+| ------------------ | ---------------------------------------- | ------ | ------ | ------- |
+| document           | The selected document                    | object | -      |         |
+| contentTranslation | The language to translate the content to | string | -      | null    |
 
 ---
