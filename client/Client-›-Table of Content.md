@@ -49,15 +49,15 @@ All pages components.
 
 ## Others
 
-* [Api](Client-›-Components-›-Api) 
+* [Api](Client-›-Components-›-Api) <br />— _A page to manage user&#x27;s API keys._
 * [AppliedSearchFilters](Client-›-Components-›-AppliedSearchFilters) <br />— _A list of applied search filters._
 * [AppliedSearchFiltersItem](Client-›-Components-›-AppliedSearchFiltersItem) <br />— _The filter applied to the search._
 * [AppNav](Client-›-Components-›-AppNav) <br />— _The global app navigation bar._
 * [AppSidebar](Client-›-Components-›-AppSidebar) <br />— _The global app sidebar._
 * [BatchSearchForm](Client-›-Components-›-BatchSearchForm) <br />— _A form to create a new batch search._
 * [BatchSearchResultsFilters](Client-›-Components-›-BatchSearchResultsFilters) <br />— _Form to filter a batch search results by query_
-* [BatchSearchStatus](Client-›-Components-›-BatchSearchStatus) 
-* [contentTextLengthWarning](Client-›-Components-›-ContentTextLengthWarning) <br />— _A simple block displaying a warning about the length of the text content._
+* [BatchSearchStatus](Client-›-Components-›-BatchSearchStatus) <br />— _A badge to display batch search status._
+* [ContentTextLengthWarning](Client-›-Components-›-ContentTextLengthWarning) <br />— _A simple block displaying a warning about the length of the text content._
 * [ContentTypeBadge](Client-›-Components-›-ContentTypeBadge) <br />— _A small badge to display content type nicely._
 * [DocumentNotes](Client-›-Components-›-Document-›-DocumentNotes) <br />— _A list of notes related to a document&#x27;s path and provided by the backend_
 * [DocumentTabDetails](Client-›-Components-›-Document-›-DocumentTabDetails) <br />— _A panel displaying details and metadata about an indexed document._
@@ -83,7 +83,7 @@ All pages components.
 * [DocumentTranslatedContent](Client-›-Components-›-DocumentTranslatedContent) <br />— _Displayed document text content and it&#x27;s translated alternatives._
 * [DocumentTypeCard](Client-›-Components-›-DocumentTypeCard) <br />— _A small card to display information about the content-type of a document._
 * [EmailString](Client-›-Components-›-EmailString) <br />— _Rich email display with shortcuts to the global search._
-* [Extensions](Client-›-Components-›-Extensions) 
+* [Extensions](Client-›-Components-›-Extensions) <br />— _A list of available extensions._
 * [ExtractingForm](Client-›-Components-›-ExtractingForm) <br />— _A form to start indexing documents in the data directory._
 * [FiltersPanel](Client-›-Components-›-FiltersPanel) <br />— _A panel displaying all registered filters._
 * [FindNamedEntitiesForm](Client-›-Components-›-FindNamedEntitiesForm) <br />— _A form to start indexing named entities in indexed documents._
@@ -94,7 +94,7 @@ All pages components.
 * [PageHeader](Client-›-Components-›-PageHeader) <br />— _The header to display on top of every page_
 * [PageIcon](Client-›-Components-›-PageIcon) <br />— _A squared icon to display on every page title_
 * [Pagination](Client-›-Components-›-Pagination) <br />— _Pagination links (previous, next, first and last) for the global search._
-* [Plugins](Client-›-Components-›-Plugins) 
+* [Plugins](Client-›-Components-›-Plugins) <br />— _A list of available plugins._
 * [ProjectCards](Client-›-Components-›-ProjectCards) <br />— _List all the projects with cards linking to the search._
 * [ProjectSelector](Client-›-Components-›-ProjectSelector) <br />— _A single-project selector input._
 * [ResetFiltersButton](Client-›-Components-›-ResetFiltersButton) <br />— _Button to reset all search filters._
@@ -111,7 +111,7 @@ All pages components.
 * [SearchResultsList](Client-›-Components-›-SearchResultsList) <br />— _Display search results as list._
 * [SearchResultsLink](Client-›-Components-›-SearchResultsListLink) <br />— _A result link for the search results list._
 * [SearchResultsTable](Client-›-Components-›-SearchResultsTable) <br />— _Display search results as table._
-* [ServerSettings](Client-›-Components-›-ServerSettings) 
+* [ServerSettings](Client-›-Components-›-ServerSettings) <br />— _A list of settings for the backend (only available in local mode)._
 * [ShortkeysModal](Client-›-Components-›-ShortkeysModal) <br />— _A button to display global shortcuts in a modal._
 * [TreeBreadcrumb](Client-›-Components-›-TreeBreadcrumb) <br />— _A clickable path breadcrumb._
 * [TreeView](Client-›-Components-›-TreeView) <br />— _A view listing directories from a specific path._

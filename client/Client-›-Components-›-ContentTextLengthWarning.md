@@ -1,4 +1,4 @@
-# contentTextLengthWarning
+# ContentTextLengthWarning
 
 > A simple block displaying a warning about the length of the text content.
 
