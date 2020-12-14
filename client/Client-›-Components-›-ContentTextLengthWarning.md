@@ -4,8 +4,8 @@
 
 ## Events
 
-| Event name | Properties | Description                                  |
-| ---------- | ---------- | -------------------------------------------- |
-| ignore     |            | Called the user choose to ignore the warning |
+| Event name | Properties | Description                                       |
+| ---------- | ---------- | ------------------------------------------------- |
+| ignore     |            | Called when the user choose to ignore the warning |
 
 ---
