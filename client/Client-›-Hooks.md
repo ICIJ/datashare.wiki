@@ -39,9 +39,9 @@ define new Vue Component.
 | [src/pages/DocumentView.vue](Client-›-Pages-›-DocumentView) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/DocumentView.vue#L25) | `document.header.tags:after` |
 | [src/pages/DocumentView.vue](Client-›-Pages-›-DocumentView) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/DocumentView.vue#L26) | `document.header.nav:before` |
 | [src/pages/DocumentView.vue](Client-›-Pages-›-DocumentView) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/DocumentView.vue#L29) | `document.header.nav.items:before` |
-| [src/pages/DocumentView.vue](Client-›-Pages-›-DocumentView) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/DocumentView.vue#L42) | `document.header.nav.items:after` |
-| [src/pages/DocumentView.vue](Client-›-Pages-›-DocumentView) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/DocumentView.vue#L45) | `document.header.nav:after` |
-| [src/pages/DocumentView.vue](Client-›-Pages-›-DocumentView) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/DocumentView.vue#L46) | `document.header:after` |
+| [src/pages/DocumentView.vue](Client-›-Pages-›-DocumentView) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/DocumentView.vue#L43) | `document.header.nav.items:after` |
+| [src/pages/DocumentView.vue](Client-›-Pages-›-DocumentView) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/DocumentView.vue#L46) | `document.header.nav:after` |
+| [src/pages/DocumentView.vue](Client-›-Pages-›-DocumentView) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/DocumentView.vue#L47) | `document.header:after` |
 | [src/pages/Landing.vue](Client-›-Pages-›-Landing) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/Landing.vue#L3) | `landing.form:before` |
 | [src/pages/Landing.vue](Client-›-Pages-›-Landing) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/Landing.vue#L5) | `landing.form.heading:before` |
 | [src/pages/Landing.vue](Client-›-Pages-›-Landing) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/Landing.vue#L9) | `landing.form.heading:after` |
