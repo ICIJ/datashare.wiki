@@ -13,9 +13,9 @@ define new Vue Component.
 | [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L95) | `app-sidebar.help:before` |
 | [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L114) | `app-sidebar.help:after` |
 | [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L115) | `app-sidebar.guides:before` |
-| [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L131) | `app-sidebar.guides:after` |
-| [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L132) | `app-sidebar.locales:before` |
-| [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L151) | `app-sidebar.locales:after` |
+| [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L159) | `app-sidebar.guides:after` |
+| [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L160) | `app-sidebar.locales:before` |
+| [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L179) | `app-sidebar.locales:after` |
 | [src/components/DocumentContent.vue](Client-›-Components-›-DocumentContent) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/DocumentContent.vue#L226) | `document.content:before` |
 | [src/components/DocumentContent.vue](Client-›-Components-›-DocumentContent) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/DocumentContent.vue#L230) | `document.content.toolbox:before` |
 | [src/components/DocumentContent.vue](Client-›-Components-›-DocumentContent) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/DocumentContent.vue#L243) | `document.content.toolbox:after` |
