@@ -4,12 +4,12 @@
 
 ## Props
 
-| Prop name              | Description                                                   | Type    | Values | Default |
-| ---------------------- | ------------------------------------------------------------- | ------- | ------ | ------- |
-| v-model                | An object containing a property `label` to use as search term | object  | -      |         |
-| searchIndex            | The position of the current occurrence of the term            | number  | -      | 0       |
-| searchOccurrences      | The total number of occurrences found in the document         | number  | -      | 0       |
-| searchWorkerInProgress | True if a worker is currently searching for the term          | boolean | -      |         |
+| Prop name              | Description                                                                     | Type    | Values | Default |
+| ---------------------- | ------------------------------------------------------------------------------- | ------- | ------ | ------- |
+| v-model                | An object containing a property `label` to use as search term<br/>`@model` true | object  | -      |         |
+| searchIndex            | The position of the current occurrence of the term<br/>`@default` 0             | number  | -      | 0       |
+| searchOccurrences      | The total number of occurrences found in the document<br/>`@default` 0          | number  | -      | 0       |
+| searchWorkerInProgress | True if a worker is currently searching for the term                            | boolean | -      |         |
 
 ## Events
 
