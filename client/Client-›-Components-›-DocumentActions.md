@@ -18,6 +18,6 @@
 | starBtnLabel      | Show label for the starring button                             | boolean | -                                                                                                                                                |                   |
 | downloadBtnLabel  | Show label for the download button                             | boolean | -                                                                                                                                                |                   |
 | popupBtnLabel     | Show label for the popup button                                | boolean | -                                                                                                                                                |                   |
-| noBtnGroup        | Disable the use of button group arround each button            | boolean | -                                                                                                                                                |                   |
+| noBtnGroup        | Disable the use of button group around each button             | boolean | -                                                                                                                                                |                   |
 
 ---
