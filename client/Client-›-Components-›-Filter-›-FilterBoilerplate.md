@@ -13,6 +13,7 @@
 | hideSearch             |                                                                         | boolean | -      | false   |
 | hideShowMore           |                                                                         | boolean | -      | false   |
 | hideExclude            |                                                                         | boolean | -      | false   |
+| hideContextualize      |                                                                         | boolean | -      | false   |
 | hideFooter             |                                                                         | boolean | -      | false   |
 | hideSort               |                                                                         | boolean | -      | false   |
 | showResultsBeforeReady |                                                                         | boolean | -      | false   |
