@@ -36,6 +36,8 @@ All pages components.
 * [App](Client-›-Pages-›-App) 
 * [BatchSearches](Client-›-Pages-›-BatchSearch) 
 * [BatchSearchResults](Client-›-Pages-›-BatchSearchResults) <br />— _This page will list all the results of a batch search._
+* [DocumentModal](Client-›-Pages-›-DocumentModal) 
+* [DocumentStandalone](Client-›-Pages-›-DocumentStandalone) 
 * [DocumentView](Client-›-Pages-›-DocumentView) 
 * [Error](Client-›-Pages-›-Error) 
 * [indexing](Client-›-Pages-›-Indexing) 
@@ -59,6 +61,7 @@ All pages components.
 * [BatchSearchStatus](Client-›-Components-›-BatchSearchStatus) <br />— _A badge to display batch search status._
 * [ContentTextLengthWarning](Client-›-Components-›-ContentTextLengthWarning) <br />— _A simple block displaying a warning about the length of the text content._
 * [ContentTypeBadge](Client-›-Components-›-ContentTypeBadge) <br />— _A small badge to display content type nicely._
+* [SearchDocumentNavbar](Client-›-Components-›-Document-›-DocumentNavbar) <br />— _Document navbar in the context of a search._
 * [DocumentNotes](Client-›-Components-›-Document-›-DocumentNotes) <br />— _A list of notes related to a document&#x27;s path and provided by the backend_
 * [DocumentTabDetails](Client-›-Components-›-Document-›-DocumentTabDetails) <br />— _A panel displaying details and metadata about an indexed document._
 * [DocumentTabExtractedText](Client-›-Components-›-Document-›-DocumentTabExtractedText) <br />— _A panel displaying the extracted text of a document._
