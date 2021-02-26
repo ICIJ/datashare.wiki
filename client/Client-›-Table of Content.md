@@ -100,6 +100,7 @@ All pages components.
 * [Plugins](Client-›-Components-›-Plugins) <br />— _A list of available plugins._
 * [ProjectCards](Client-›-Components-›-ProjectCards) <br />— _List all the projects with cards linking to the search._
 * [ProjectSelector](Client-›-Components-›-ProjectSelector) <br />— _A single-project selector input._
+* [QuickItemNav](Client-›-Components-›-QuickItemNav) <br />— _A simple component to display a next/previous pair of buttons to navigate_
 * [ResetFiltersButton](Client-›-Components-›-ResetFiltersButton) <br />— _Button to reset all search filters._
 * [RouteDocsLinks](Client-›-Components-›-RouteDocsLinks) <br />— _Create a list of links to the user-guides._
 * [RouterLinkPopup](Client-›-Components-›-RouterLinkPopup) <br />— _A router-link that opens link in a popup._
