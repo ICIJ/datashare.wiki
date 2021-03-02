@@ -74,7 +74,6 @@ Class representing the core application with public methods for plugins.
         * [.defer()](#Core+defer)
         * [.dispatch(name, ...args)](#Core+dispatch) ⇒ [<code>Core</code>](#Core)
         * [.getUser()](#Core+getUser) : <code>Promise.&lt;Object&gt;</code>
-        * [.setPageTitle(title, [suffix])](#Core+setPageTitle)
     * _static_
         * [.init(...options)](#Core.init) ⇒ [<code>Core</code>](#Core)
 
@@ -247,18 +246,6 @@ Get the current signed user.
 
 **Kind**: instance method of [<code>Core</code>](#Core)  
 **Fullfil**: <code>Object</code> Current user  
-<a name="Core+setPageTitle"></a>
-
-### datashare.setPageTitle(title, [suffix])
-Append the given title to the page title
-
-**Kind**: instance method of [<code>Core</code>](#Core)  
-
-| Param | Type | Default | Description |
-| --- | --- | --- | --- |
-| title | <code>String</code> | <code></code> | Title to append to the page |
-| [suffix] | <code>String</code> | <code>Datashare</code> | Suffix to the title |
-
 <a name="Core.init"></a>
 
 ### Core.init(...options) ⇒ [<code>Core</code>](#Core)

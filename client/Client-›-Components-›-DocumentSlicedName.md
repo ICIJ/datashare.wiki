@@ -4,10 +4,9 @@
 
 ## Props
 
-| Prop name          | Description                                                     | Type            | Values | Default |
-| ------------------ | --------------------------------------------------------------- | --------------- | ------ | ------- |
-| document           | The selected document                                           | object          | -      |         |
-| interactiveRoot    | Document's root should be links                                 | boolean         | -      |         |
-| activeTextTruncate | Use the active text truncate component to truncate the content. | string\|boolean | -      | null    |
+| Prop name       | Description                     | Type    | Values | Default |
+| --------------- | ------------------------------- | ------- | ------ | ------- |
+| document        | The selected document           | object  | -      |         |
+| interactiveRoot | Document's root should be links | boolean | -      |         |
 
 ---
