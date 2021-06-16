@@ -32,8 +32,8 @@ define new Vue Component.
 | [src/components/FiltersPanel.vue](Client-›-Components-›-FiltersPanel) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/FiltersPanel.vue#L24) | `filters-panel:after` |
 | [src/pages/App.vue](Client-›-Pages-›-App) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/App.vue#L3) | `app:before` |
 | [src/pages/App.vue](Client-›-Pages-›-App) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/App.vue#L27) | `app:after` |
-| [src/pages/DocumentView.vue](Client-›-Pages-›-DocumentView) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/DocumentView.vue#L11) | `document.header:before` |
-| [src/pages/DocumentView.vue](Client-›-Pages-›-DocumentView) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/DocumentView.vue#L13) | `document.header.name:before` |
+| [src/pages/DocumentView.vue](Client-›-Pages-›-DocumentView) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/DocumentView.vue#L14) | `document.header:before` |
+| [src/pages/DocumentView.vue](Client-›-Pages-›-DocumentView) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/DocumentView.vue#L16) | `document.header.name:before` |
 | [src/pages/DocumentView.vue](Client-›-Pages-›-DocumentView) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/DocumentView.vue#L18) | `document.header.name:after` |
 | [src/pages/DocumentView.vue](Client-›-Pages-›-DocumentView) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/DocumentView.vue#L20) | `document.header.tags:before` |
 | [src/pages/DocumentView.vue](Client-›-Pages-›-DocumentView) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/DocumentView.vue#L28) | `document.header.tags:after` |
