@@ -16,6 +16,9 @@
 <dt><a href="#WidgetEmpty">WidgetEmpty</a></dt>
 <dd><p>Class representing the Empty widget. This widget is not intended to be used directly.</p>
 </dd>
+<dt><a href="#WidgetEntities">WidgetEntities</a></dt>
+<dd><p>Widget to display text on the insights page</p>
+</dd>
 <dt><a href="#WidgetFileBarometer">WidgetFileBarometer</a></dt>
 <dd><p>Widget to display the number of indexed files on the insights page</p>
 </dd>
@@ -73,6 +76,12 @@ Create a new WidgetEmpty
 | cols | <code>number</code> | <code>12</code> | Number of columns on which the widget should be displayed according to the [Bootstrap's grid system](https://bootstrap-vue.org/docs/components/layout#layout-and-grid-system) |
 | order | <code>number</code> | <code>0</code> | Order to display among the others widgets |
 
+<a name="WidgetEntities"></a>
+
+## WidgetEntities
+Widget to display text on the insights page
+
+**Kind**: global class  
 <a name="WidgetFileBarometer"></a>
 
 ## WidgetFileBarometer
