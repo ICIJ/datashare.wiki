@@ -10,6 +10,7 @@ These widgets are used on the insights page.
 * [WidgetDocumentsByCreationDateByPath](Client-›-Components-›-Widget-›-WidgetDocumentsByCreationDateByPath) <br />— _Widget to display number of files by creation date by path_
 * [WidgetDuplicate](Client-›-Components-›-Widget-›-WidgetDuplicates) <br />— _A widget for the insights page indicating the proportion of duplicates in the data._
 * [WidgetEmpty](Client-›-Components-›-Widget-›-WidgetEmpty) <br />— _A placeholder widget for the insights page. This widget is not intended to be used directly._
+* [WidgetEntities](Client-›-Components-›-Widget-›-WidgetEntities) <br />— _Widget to display a summary of entities_
 * [WidgetFileBarometer](Client-›-Components-›-Widget-›-WidgetFileBarometer) <br />— _Widget to display the number of indexed files on the insights page._
 * [WidgetListGroup](Client-›-Components-›-Widget-›-WidgetListGroup) <br />— _Widget to display a list of items or links on the insights page._
 * [WidgetText](Client-›-Components-›-Widget-›-WidgetText) <br />— _Widget to display text on the insights page._
@@ -91,6 +92,7 @@ All pages components.
 * [FiltersPanel](Client-›-Components-›-FiltersPanel) <br />— _A panel displaying all registered filters._
 * [FindNamedEntitiesForm](Client-›-Components-›-FindNamedEntitiesForm) <br />— _A form to start indexing named entities in indexed documents._
 * [Hook](Client-›-Components-›-Hook) <br />— _Create a Hook slot. Hooks are registered on-the-fly by plugins to insert arbitrary components._
+* [JsonFormatter](Client-›-Components-›-JsonFormatter) <br />— _Display an interactive preview of a JSON object_
 * [LocalesMenu](Client-›-Components-›-LocalesMenu) <br />— _A button toggling a menu to select active locale._
 * [MountedDataLocation](Client-›-Components-›-MountedDataLocation) <br />— _Disk path to the data directory mounted by Datashare._
 * [NamedEntityInContext](Client-›-Components-›-NamedEntityInContext) <br />— _Display a named entity in context._

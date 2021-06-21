@@ -30,4 +30,11 @@
 | checked              |            | The selectedPaths are updated (deprecated event).                                              |
 | update:selectedPaths |            | The selectedPaths are updated. New way to propagate change compatible with the .sync modifier. |
 
+## Slots
+
+| Name   | Description                                 | Bindings |
+| ------ | ------------------------------------------- | -------- |
+| above  | Area to insert content above the tree view  |          |
+| bellow | Area to insert content bellow the tree view |          |
+
 ---
