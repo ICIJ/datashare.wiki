@@ -48,6 +48,7 @@ All pages components.
 * [RouteDoc](Client-›-Pages-›-RouteDoc) 
 * [Search](Client-›-Pages-›-Search) 
 * [Settings](Client-›-Pages-›-Settings) 
+* [Tasks](Client-›-Pages-›-Tasks) 
 * [UserHistory](Client-›-Pages-›-UserHistory) 
 
 ## Others
@@ -57,6 +58,8 @@ All pages components.
 * [AppliedSearchFiltersItem](Client-›-Components-›-AppliedSearchFiltersItem) <br />— _The filter applied to the search._
 * [AppNav](Client-›-Components-›-AppNav) <br />— _The global app navigation bar._
 * [AppSidebar](Client-›-Components-›-AppSidebar) <br />— _The global app sidebar._
+* [BatchSearchActions](Client-›-Components-›-BatchSearchActions) <br />— _A set of buttons to manage a batch search_
+* [BatchSearchAction](Client-›-Components-›-BatchSearchCopyForm) <br />— _A form to copy batch search_
 * [BatchSearchForm](Client-›-Components-›-BatchSearchForm) <br />— _A form to create a new batch search._
 * [BatchSearchResultsFilters](Client-›-Components-›-BatchSearchResultsFilters) <br />— _Form to filter a batch search results by query_
 * [BatchSearchStatus](Client-›-Components-›-BatchSearchStatus) <br />— _A badge to display batch search status._

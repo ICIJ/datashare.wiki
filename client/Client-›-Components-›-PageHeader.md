@@ -9,6 +9,13 @@
 | description | The description of the page as subtitle | string | -      | 'Description' |
 | icon        | A FortAwesome definition object         | string | -      | null          |
 | title       | The title of the page                   | string | -      | 'Title'       |
+| tab         | Index of the active tab                 | number | -      | 0             |
+
+## Events
+
+| Event name | Properties | Description                             |
+| ---------- | ---------- | --------------------------------------- |
+| update:tab |            | Called when more directories are loaded |
 
 ## Slots
 
@@ -16,5 +23,6 @@
 | -------- | ----------- | -------- |
 | default  |             |          |
 | preTitle |             |          |
+| tabs     |             |          |
 
 ---

@@ -4,8 +4,10 @@
 
 ## Props
 
-| Prop name   | Description                | Type   | Values | Default |
-| ----------- | -------------------------- | ------ | ------ | ------- |
-| batchSearch | The batch search meta data | object | -      |         |
+| Prop name   | Description                | Type    | Values | Default |
+| ----------- | -------------------------- | ------- | ------ | ------- |
+| batchSearch | The batch search meta data | object  | -      |         |
+| noLabel     | Hide the label             | boolean | -      |         |
+| noError     | Hide the error badge       | boolean | -      |         |
 
 ---
