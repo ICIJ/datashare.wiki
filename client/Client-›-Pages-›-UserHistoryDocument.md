@@ -1,4 +1,4 @@
-# UserHistorySaveSearchForm
+# UserHistoryDocument
 
 ## Props
 
