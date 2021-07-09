@@ -50,7 +50,7 @@ All pages components.
 * [Settings](Client-›-Pages-›-Settings) 
 * [Tasks](Client-›-Pages-›-Tasks) 
 * [UserHistory](Client-›-Pages-›-UserHistory) 
-* [UserHistorySaveSearchForm](Client-›-Pages-›-UserHistoryDocument) 
+* [UserHistoryDocument](Client-›-Pages-›-UserHistoryDocument) 
 * [UserHistorySearch](Client-›-Pages-›-UserHistorySearch) 
 
 ## Others
