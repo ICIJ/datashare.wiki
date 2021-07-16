@@ -4,8 +4,9 @@
 
 ## Props
 
-| Prop name | Description        | Type   | Values | Default |
-| --------- | ------------------ | ------ | ------ | ------- |
-| filter    | The applied filter | object | -      |         |
+| Prop name  | Description        | Type    | Values | Default |
+| ---------- | ------------------ | ------- | ------ | ------- |
+| filter     | The applied filter | object  | -      |         |
+| isReadOnly |                    | boolean | -      |         |
 
 ---
