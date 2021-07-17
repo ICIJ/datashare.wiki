@@ -127,5 +127,6 @@ All pages components.
 * [ShortkeysModal](Client-›-Components-›-ShortkeysModal) <br />— _A button to display global shortcuts in a modal._
 * [TreeBreadcrumb](Client-›-Components-›-TreeBreadcrumb) <br />— _A clickable path breadcrumb._
 * [TreeView](Client-›-Components-›-TreeView) <br />— _A view listing directories from a specific path._
+* [UserDisplay](Client-›-Components-›-UserDisplay) 
 * [UserHistorySaveSearchForm](Client-›-Components-›-UserHistorySaveSearchForm) <br />— _A form to save the search in user history_
 * [VersionNumber](Client-›-Components-›-VersionNumber) <br />— _Display Datashare&#x27;s version number._
