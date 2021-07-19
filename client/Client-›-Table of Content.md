@@ -91,7 +91,6 @@ All pages components.
 * [DocumentThumbnail](Client-›-Components-›-DocumentThumbnail) <br />— _The document&#x27;s thumbnail (using the preview) server_
 * [DocumentTranslatedContent](Client-›-Components-›-DocumentTranslatedContent) <br />— _Displayed document text content and it&#x27;s translated alternatives._
 * [DocumentTypeCard](Client-›-Components-›-DocumentTypeCard) <br />— _A small card to display information about the content-type of a document._
-* [EllipseStatus](Client-›-Components-›-EllipseStatus) <br />— _Draw a badge depending on the status with an ellipse progress diagram._
 * [EmailString](Client-›-Components-›-EmailString) <br />— _Rich email display with shortcuts to the global search._
 * [Extensions](Client-›-Components-›-Extensions) <br />— _A list of available extensions._
 * [ExtractingForm](Client-›-Components-›-ExtractingForm) <br />— _A form to start indexing documents in the data directory._
@@ -127,6 +126,5 @@ All pages components.
 * [ShortkeysModal](Client-›-Components-›-ShortkeysModal) <br />— _A button to display global shortcuts in a modal._
 * [TreeBreadcrumb](Client-›-Components-›-TreeBreadcrumb) <br />— _A clickable path breadcrumb._
 * [TreeView](Client-›-Components-›-TreeView) <br />— _A view listing directories from a specific path._
-* [UserDisplay](Client-›-Components-›-UserDisplay) 
 * [UserHistorySaveSearchForm](Client-›-Components-›-UserHistorySaveSearchForm) <br />— _A form to save the search in user history_
 * [VersionNumber](Client-›-Components-›-VersionNumber) <br />— _Display Datashare&#x27;s version number._
