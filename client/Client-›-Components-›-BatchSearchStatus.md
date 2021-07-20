@@ -8,5 +8,6 @@
 | ----------- | -------------------------- | ------- | ------ | ------- |
 | batchSearch | The batch search meta data | object  | -      |         |
 | noLabel     | Hide the label             | boolean | -      |         |
+| noError     | Hide the error badge       | boolean | -      |         |
 
 ---
