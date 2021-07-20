@@ -35,13 +35,13 @@ These filters are used on the search filters panel.
 All pages components.
 
 * [App](Client-›-Pages-›-App) 
-* [BatchSearches](Client-›-Pages-›-BatchSearch) 
+* [BatchSearches](Client-›-Pages-›-BatchSearch) <br />— _This mixin provides an unified way to poll data from an arbitrary source_
 * [BatchSearchResults](Client-›-Pages-›-BatchSearchResults) <br />— _This page will list all the results of a batch search._
 * [DocumentModal](Client-›-Pages-›-DocumentModal) 
 * [DocumentStandalone](Client-›-Pages-›-DocumentStandalone) 
 * [DocumentView](Client-›-Pages-›-DocumentView) 
 * [Error](Client-›-Pages-›-Error) 
-* [indexing](Client-›-Pages-›-Indexing) 
+* [indexing](Client-›-Pages-›-Indexing) <br />— _This mixin provides an unified way to poll data from an arbitrary source_
 * [Insights](Client-›-Pages-›-Insights) 
 * [Landing](Client-›-Pages-›-Landing) 
 * [Login](Client-›-Pages-›-Login) 
