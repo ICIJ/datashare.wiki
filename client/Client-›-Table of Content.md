@@ -35,7 +35,7 @@ These filters are used on the search filters panel.
 All pages components.
 
 * [App](Client-›-Pages-›-App) 
-* [BatchDownload](Client-›-Pages-›-BatchDownload) 
+* [BatchDownload](Client-›-Pages-›-BatchDownload) <br />— _This mixin provides an unified way to poll data from an arbitrary source_
 * [BatchSearches](Client-›-Pages-›-BatchSearch) <br />— _This mixin provides an unified way to poll data from an arbitrary source_
 * [BatchSearchResults](Client-›-Pages-›-BatchSearchResults) <br />— _This page will list all the results of a batch search._
 * [DocumentModal](Client-›-Pages-›-DocumentModal) 
@@ -126,7 +126,7 @@ All pages components.
 * [SearchResultsTable](Client-›-Components-›-SearchResultsTable) <br />— _Display search results as table._
 * [ServerSettings](Client-›-Components-›-ServerSettings) <br />— _A list of settings for the backend (only available in local mode)._
 * [ShortkeysModal](Client-›-Components-›-ShortkeysModal) <br />— _A button to display global shortcuts in a modal._
-* [TasksList](Client-›-Components-›-TasksList) <br />— _This mixin provides an unified way to poll data from an arbitrary source_
+* [TasksList](Client-›-Components-›-TasksList) 
 * [TreeBreadcrumb](Client-›-Components-›-TreeBreadcrumb) <br />— _A clickable path breadcrumb._
 * [TreeView](Client-›-Components-›-TreeView) <br />— _A view listing directories from a specific path._
 * [UserDisplay](Client-›-Components-›-UserDisplay) <br />— _A component to display usernames._

@@ -1,13 +1,11 @@
 # TasksList
 
-> This mixin provides an unified way to poll data from an arbitrary source
-> on a regular interval.
-
 ## Props
 
-| Prop name | Description                            | Type  | Values | Default |
-| --------- | -------------------------------------- | ----- | ------ | ------- |
-| tasks     | Object of tasks passed from the parent | array | -      |         |
+| Prop name | Description                            | Type    | Values | Default |
+| --------- | -------------------------------------- | ------- | ------ | ------- |
+| tasks     | Object of tasks passed from the parent | array   | -      |         |
+| stoppable | Display a button to stop the task      | boolean | -      |         |
 
 ## Slots
 
