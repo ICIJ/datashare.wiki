@@ -117,7 +117,7 @@ First you have to fill the queue that will be used for indexing on several threa
 
 ```
 docker run -ti -v host/data/path:datashare/container/path ICIJ/datashare:version --mode CLI
-    -s SCAN
+    --stages SCAN
     -d datashare/container/path
     --redisAddress {{ ds_reddis_url }}
     --queueName {{ ds_queue_name }}
@@ -137,7 +137,7 @@ Once the data is in the Redis queue `queueName` then we can launch the indexing 
 
 ```
 docker run -ti ICIJ/datashare:version --mode CLI
-    -s INDEX
+    --stages INDEX
     --ocr true
     --parserParallelism {{ processor_count_cmd.stdout }}
     --defaultProject {{ es_index_name }}
@@ -164,7 +164,7 @@ To find named entities, we will resume the documents that have not been processe
 
 ```
 docker run -ti ICIJ/datashare:version --mode CLI
-    -s NER
+    --stages NER
     --nlpp {{ ds_nlpp_pipelines }}
     --resume
     --nlpParallelism {{ processor_count_cmd.stdout }}
