@@ -51,7 +51,7 @@ Class representing the core application with public methods for plugins.
 **Mixes**: [<code>FiltersMixin</code>](#FiltersMixin), [<code>HooksMixin</code>](#HooksMixin), [<code>PipelinesMixin</code>](#PipelinesMixin), [<code>ProjectsMixin</code>](#ProjectsMixin), [<code>WidgetsMixin</code>](#WidgetsMixin)  
 
 * [Core](#Core)
-    * [new Core(LocalVue, auth)](#new_Core_new)
+    * [new Core(LocalVue)](#new_Core_new)
     * _instance_
         * [.ready](#Core+ready) : <code>Promise.&lt;Object&gt;</code>
         * ~~[.app](#Core+app) : [<code>Core</code>](#Core)~~
@@ -80,14 +80,13 @@ Class representing the core application with public methods for plugins.
 
 <a name="new_Core_new"></a>
 
-### new Core(LocalVue, auth)
+### new Core(LocalVue)
 Create an application
 
 
 | Param | Type | Description |
 | --- | --- | --- |
 | LocalVue | <code>Object</code> | The Vue class to instantiate the application with. |
-| auth |  | The authentication service |
 
 <a name="Core+ready"></a>
 
