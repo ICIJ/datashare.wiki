@@ -12,6 +12,6 @@
 
 | Name     | Description | Bindings |
 | -------- | ----------- | -------- |
-| selector |             | <br>     |
+| selector |             | <br/>    |
 
 ---

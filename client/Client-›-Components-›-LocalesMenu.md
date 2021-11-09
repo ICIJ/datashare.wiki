@@ -13,6 +13,6 @@
 
 | Name    | Description | Bindings |
 | ------- | ----------- | -------- |
-| default |             | <br>     |
+| default |             | <br/>    |
 
 ---

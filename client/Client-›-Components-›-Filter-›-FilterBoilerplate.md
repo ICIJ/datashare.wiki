@@ -34,14 +34,14 @@
 
 ## Slots
 
-| Name        | Description | Bindings                 |
-| ----------- | ----------- | ------------------------ |
-| header      |             |                          |
-| title       |             |                          |
-| search      |             |                          |
-| items       |             | <br><br><br><br><br><br> |
-| all         |             |                          |
-| items-group |             | <br><br>                 |
-| item        |             | <br><br><br>             |
+| Name        | Description | Bindings                       |
+| ----------- | ----------- | ------------------------------ |
+| header      |             |                                |
+| title       |             |                                |
+| search      |             |                                |
+| items       |             | <br/><br/><br/><br/><br/><br/> |
+| all         |             |                                |
+| items-group |             | <br/><br/>                     |
+| item        |             | <br/><br/><br/>                |
 
 ---
