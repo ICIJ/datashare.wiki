@@ -1,3 +1,5 @@
+generated with [adr-tool](https://github.com/npryce/adr-tools) : `adr generate toc` (and remove the md extensions)
+
 # Architecture Decision Records
 
 * [1. Record architecture decisions](ADR-›-0001-record-architecture-decisions)
