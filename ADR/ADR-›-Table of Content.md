@@ -1,6 +1,6 @@
 # Architecture Decision Records
 
-* [1. Record architecture decisions](ADR-›-0001-record-architecture-decisions.md)
+* [1. Record architecture decisions](0001-record-architecture-decisions.md)
 * [2. Use Elasticsearch as index](0002-use-elasticsearch-as-index.md)
 * [3. Use java as backend language](0003-use-java-as-backend-language.md)
 * [4. Use VueJS/Bootstrap as frontend](0004-use-vuejs-bootstrap-as-frontend.md)
