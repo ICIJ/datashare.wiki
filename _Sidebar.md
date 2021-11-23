@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/ICIJ/datashare/wiki)
 * [Download](https://datashare.icij.org)
-* [ADR's](https://github.com/ICIJ/datashare/wiki/README
+* [ADR](https://github.com/ICIJ/datashare/wiki/README)
 * [Help](https://github.com/ICIJ/datashare/wiki/Datashare-Support)
 
 ## Customize
