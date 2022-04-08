@@ -12,9 +12,9 @@ The logging facilities (logback, log4j, slf4j) are all using the same mecanisms 
 3. or they can set the logging configuration by API in the java code
 
 ## Configuration
-Datashare is using the default : it is loading log files with the Java classpath. In the entry module `datashare-app` there are [two logback files](https://github.com/ICIJ/datashare/tree/master/datashare-app/src/main/resources) two logback config files that are bundled with the datashare jar : 
+Datashare is using the default : it is loading log files from the Java classpath. In the entry module `datashare-app` there are [two logback files](https://github.com/ICIJ/datashare/tree/master/datashare-app/src/main/resources) that are bundled with the datashare jar : 
 
-* logback.xml : it logs with info level on the standard output and rolling files `datashare.${date}.log (default)
+* logback.xml : it logs with info level on the standard output and rolling files `datashare.${date}.log` (default)
 * logback-prod.xml: it logs with a [GelfLogbackAppender](https://logging.paluch.biz/apidocs/biz/paluch/logging/gelf/logback/GelfLogbackAppender.html) in UDP/[Gelf](https://docs.graylog.org/docs/gelf) on the 5140 port with syslog local7 facility on a host contained by a `${datashare.loghost}` variable (JVM property)
 
 For example, using the prod logback value would give the following parameters to provide to the JVM : 
