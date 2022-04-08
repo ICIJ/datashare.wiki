@@ -18,6 +18,7 @@
   * [Filters](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-Table-of-Content#filters)
   * [Pages](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-Table-of-Content#pages)
   * [Others](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-Table-of-Content#others)
+* [Logging](https://github.com/ICIJ/datashare/wiki/Backend-%E2%80%BA-Logging)
 
 ## Translations
 
