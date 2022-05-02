@@ -27,8 +27,8 @@ These filters are used on the search filters panel.
 * [FilterPath](Client-›-Components-›-Filter-›-Types-›-FilterPath) <br />— _A Filter component to list unique directory paths._
 * [FilterProject](Client-›-Components-›-Filter-›-Types-›-FilterProject) <br />— _A Filter component to list projects._
 * [FilterRecommendedBy](Client-›-Components-›-Filter-›-Types-›-FilterRecommendedBy) <br />— _A Filter component to list number of documents recommended by each user._
-* [FilterStarred](Client-›-Components-›-Filter-›-Types-›-FilterStarred) <br />— _A Filter component to boolean values. Currently used for the &quot;starred&quot; filter but should be made generic in future versions._
 * [FilterText](Client-›-Components-›-Filter-›-Types-›-FilterText) <br />— _A Filter component to list unique text values._
+* [FilterYesNo](Client-›-Components-›-Filter-›-Types-›-FilterYesNo) <br />— _A Filter component to boolean values. Currently used for the &quot;starred&quot; filter but should be made generic in future versions._
 
 ## Pages
 
