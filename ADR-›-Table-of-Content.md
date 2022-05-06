@@ -20,3 +20,4 @@ generated with [adr-tool](https://github.com/npryce/adr-tools) : `adr generate t
 * [16. Introduce Persistence system for datashare](0016-introduce-persistence-system-for-datashare)
 * [17. Use relationship table between User History and Project](0017-use-relationship-table-between-user-history-and-project)
 * [18. Use relationship table between Batch Search and Project](0018-use-relationship-table-between-batch-search-and-project)
+* [19. Add Project column in Batch Search Result table](0019-add-project-column-in-batch-search-result-table)
