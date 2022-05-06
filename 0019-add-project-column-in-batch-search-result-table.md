@@ -1,4 +1,4 @@
-# 18. Use relationship table between Batch Search and Project
+# 19. Add Project column in Batch Search Result table
 
 Date: 2022-05-03
 
