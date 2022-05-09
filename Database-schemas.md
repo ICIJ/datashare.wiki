@@ -81,7 +81,7 @@ prj_id | character varying(96) | |
 * "batch_search_result_query" btree (query)
 * "batch_search_result_uuid" btree (search_uuid)
   
-# document NOT USED
+# (NOT USED) document 
 Column | Type | Nullable | Default 
 --- | --- | --- | --- 
 id | character varying(96) | not null | 
@@ -154,7 +154,7 @@ prj_id | character varying(96) | |
 * "document_user_star_project_id" btree (prj_id)
 * "document_user_star_user_id" btree (user_id)
 
-# named_entity  NOT USED 
+# (NOT USED) named_entity 
 Column | Type | Nullable | Default 
 --- | --- | --- | --- 
 id | character varying(96) | not null | 
@@ -187,7 +187,7 @@ variant | character varying(16) | |
 ### Indexes:
 * "note_project" btree (project_id)
 
-# project  NOT USED
+# (NOT USED) project
 Column | Type | Nullable | Default 
 --- | --- | --- | --- 
 id | character varying(255) | not null | 
