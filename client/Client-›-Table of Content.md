@@ -78,7 +78,6 @@ All pages components.
 * [JsonViewer](Client-›-Components-›-Document-›-Viewers-›-JsonViewer) <br />— _Display an interactive preview of JSON for a document._
 * [LegacySpreadsheetViewer](Client-›-Components-›-Document-›-Viewers-›-LegacySpreadsheetViewer) <br />— _Display a legacy preview of spreadsheet for a document, using the XLXS library._
 * [PaginatedViewer](Client-›-Components-›-Document-›-Viewers-›-PaginatedViewer) <br />— _Display a paginated preview of a document using the preview server._
-* [PdfViewer](Client-›-Components-›-Document-›-Viewers-›-PdfViewer) <br />— _Display a preview of a PDF document._
 * [SpreadsheetViewer](Client-›-Components-›-Document-›-Viewers-›-SpreadsheetViewer) <br />— _Display a spreadsheet preview of a document_
 * [TiffViewer](Client-›-Components-›-Document-›-Viewers-›-TiffViewer) <br />— _Display a Tiff preview of a document_
 * [DocumentActions](Client-›-Components-›-DocumentActions) <br />— _A list actions to apply to a document_
