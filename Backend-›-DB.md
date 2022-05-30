@@ -63,6 +63,7 @@ content_type|character varying(255)||
 content_length|bigint||
 prj_id|character varying(96)||
 ### Constraints and Indexes
+*     "batch_search_result_prj_id" btree (prj_id)
 *     "batch_search_result_query" btree (query)
 *     "batch_search_result_uuid" btree (search_uuid)
 # document
