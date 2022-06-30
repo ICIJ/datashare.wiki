@@ -10,6 +10,7 @@
 * [Plugins](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-Plugins)
 * [Extensions](https://github.com/ICIJ/datashare/wiki/Backend-%E2%80%BA-Extensions)
 * [Backend API](https://github.com/ICIJ/datashare/wiki/Backend-%E2%80%BA-API)
+* [Backend Database](https://github.com/ICIJ/datashare/wiki/Backend-%E2%80%BA-DB)
 * [Client API](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-API)
 * [Client Hooks](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-Hooks)
 * [Client Widgets](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-Widgets)
