@@ -8,14 +8,14 @@ define new Vue Component.
 | --- | --- |
 | [src/components/AppNav.vue](Client-›-Components-›-AppNav) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppNav.vue#L3) | `search.nav:before` |
 | [src/components/AppNav.vue](Client-›-Components-›-AppNav) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppNav.vue#L12) | `search.nav:after` |
-| [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L16) | `app-sidebar.menu:before` |
-| [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L82) | `app-sidebar.menu:after` |
-| [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L83) | `app-sidebar.help:before` |
-| [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L109) | `app-sidebar.help:after` |
-| [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L110) | `app-sidebar.guides:before` |
-| [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L158) | `app-sidebar.guides:after` |
-| [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L159) | `app-sidebar.locales:before` |
-| [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L181) | `app-sidebar.locales:after` |
+| [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L15) | `app-sidebar.menu:before` |
+| [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L81) | `app-sidebar.menu:after` |
+| [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L82) | `app-sidebar.help:before` |
+| [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L108) | `app-sidebar.help:after` |
+| [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L109) | `app-sidebar.guides:before` |
+| [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L157) | `app-sidebar.guides:after` |
+| [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L158) | `app-sidebar.locales:before` |
+| [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L180) | `app-sidebar.locales:after` |
 | [src/components/DocumentContent.vue](Client-›-Components-›-DocumentContent) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/DocumentContent.vue#L241) | `document.content:before` |
 | [src/components/DocumentContent.vue](Client-›-Components-›-DocumentContent) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/DocumentContent.vue#L245) | `document.content.toolbox:before` |
 | [src/components/DocumentContent.vue](Client-›-Components-›-DocumentContent) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/DocumentContent.vue#L258) | `document.content.toolbox:after` |
