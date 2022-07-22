@@ -224,6 +224,7 @@ docker run --rm icij/datashare:version
     --elasticsearchAddress '{{ datashare_elasticsearch_url }}'
     --batchQueueType org.icij.datashare.extract.RedisBlockingQueue
 ```
+You can use it in a crontab job for example.
 
 # Batch download
 
