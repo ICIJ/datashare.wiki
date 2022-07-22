@@ -156,6 +156,37 @@ Additional parameters in the index stage are the following
 - `defaultProject` is the project name, it will be used as index name for elasticsearch
 - `reportName`is the name of the map used by datashare/extract to store the results of text extraction. It is the way for this stage to be idempotent: if all files have been indexed with success then if you launch this stage a second time with reportName parameter, it won't index any file
 
+### Indexing new documents
+
+Sometimes you will face the case where you have an existing index and you want to index additional documents without processing every document again. It can be done in two steps : 
+* Scan the index and gather the paths to store it inside a report queue
+* Scan and index the documents in the directory, thanks to the previous report queue, it will skip the paths inside of it
+
+### Example
+
+```
+docker run -ti ICIJ/datashare:version --mode CLI
+    --stages SCANIDX
+    --defaultProject {{ es_index_name }}
+    --redisAddress {{ ds_reddis_url }}
+    --reportName {{ ds_report_name }}
+    --elasticsearchAddress {{ datashare_elasticsearch_url }}
+    --messageBusAddress {{ ds_bus_url }}
+```
+```
+docker run -ti ICIJ/datashare:version -v host/data/path:datashare/container/path ICIJ/datashare:version --mode CLI
+    --stages "SCAN,INDEX"
+    -d datashare/container/path
+    --ocr true
+    --parserParallelism {{ processor_count_cmd.stdout }}
+    --defaultProject {{ es_index_name }}
+    --redisAddress {{ ds_reddis_url }}
+    --queueName {{ ds_queue_name }}
+    --reportName {{ ds_report_name }}
+    --elasticsearchAddress {{ datashare_elasticsearch_url }}
+    --messageBusAddress {{ ds_bus_url }}
+```
+
 ## Finding named entities
 
 To find named entities, we will resume the documents that have not been processed for a given pipeline. 
