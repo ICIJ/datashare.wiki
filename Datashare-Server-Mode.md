@@ -219,12 +219,24 @@ To run user batch searches, you can run this command:
 
 ```
 docker run --rm icij/datashare:version
-    -m BATCH 
+    -m BATCH_SEARCH 
     --dataSourceUrl '{{ datashare_datasource_url }}' 
     --elasticsearchAddress '{{ datashare_elasticsearch_url }}'
+    --batchQueueType org.icij.datashare.extract.RedisBlockingQueue
 ```
 
-You can use it in a crontab job for example.
+# Batch download
+
+To run user batch download, you can run this command: 
+
+```
+docker run --rm icij/datashare:version
+    -m BATCH_DOWNLOAD
+    -v host/downloads:/home/datashare/app/tmp
+    --dataSourceUrl '{{ datashare_datasource_url }}' 
+    --elasticsearchAddress '{{ datashare_elasticsearch_url }}'
+    --batchQueueType org.icij.datashare.extract.RedisBlockingQueue
+```
 
 # More settings
 
