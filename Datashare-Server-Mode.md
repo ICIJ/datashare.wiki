@@ -213,6 +213,7 @@ The NER parameters are:
 - `defaultProject` is the project name, it will be used as index name for elasticsearch
 - `resume` will also bring idem-potency by searching first the documents not processed by the pipeline
 
+
 # Batch searches
 
 To run user batch searches, you can run this command: 
@@ -224,7 +225,15 @@ docker run --rm icij/datashare:version
     --elasticsearchAddress '{{ datashare_elasticsearch_url }}'
     --batchQueueType org.icij.datashare.extract.RedisBlockingQueue
 ```
+
+The batch search parameters are:
+
+- `batchQueueType` the queue class for batch search queue
+- `batchSearchMaxTimeSeconds` max time for batch search in seconds
+- `batchThrottleMilliseconds` the throttle for batch search in milliseconds
+
 You can use it in a crontab job for example.
+
 
 # Batch download
 
@@ -238,7 +247,20 @@ docker run --rm icij/datashare:version
     --elasticsearchAddress '{{ datashare_elasticsearch_url }}'
     --batchQueueType org.icij.datashare.extract.RedisBlockingQueue
 ```
+The batch download parameters are:
 
+- `batchQueueType` the queue class for batch download queue
+- `batchDownloadMaxNbFiles` the maximum file number that can be archived in a zip, the number by default is 10,000
+- `batchDownloadMaxSize` the maximum total files size that can be zipped. Human readable suffix K/M/G for KB/MB/GB, the default size is 100M
+- `batchDownloadTimeToLive` the time to live in hour for batch download zip files, the time is 24h by default
+- `smtpUrl` smtp url to allow datashare to send emails (ex: smtp://localhost:25)
+
+You can use it in a crontab job for example.
+
+### Batch download with zip encryption
+
+A zip encryption for the zip archives can be enabled, Datashare sends passwords to users though smtp. To do so, datashare backend instance needs to have the `batchDownloadEncrypt` parameter set to `true` and for the batch download instance, an `smtpUrl` has to be defined.                                                                                                                  
+                                                                                                                                                                                                                                                                                            
 # More settings
 
 Datashare is opensource and easily extensible. You can implement your own component for your architecture.
