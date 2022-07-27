@@ -66,7 +66,6 @@ All pages components.
 * [BatchSearchForm](Client-›-Components-›-BatchSearchForm) <br />— _A form to create a new batch search._
 * [BatchSearchResultsFilters](Client-›-Components-›-BatchSearchResultsFilters) <br />— _Form to filter a batch search results by query_
 * [BatchSearchStatus](Client-›-Components-›-BatchSearchStatus) <br />— _A badge to display batch search status._
-* [ContentTextLengthWarning](Client-›-Components-›-ContentTextLengthWarning) <br />— _A simple block displaying a warning about the length of the text content._
 * [ContentTypeBadge](Client-›-Components-›-ContentTypeBadge) <br />— _A small badge to display content type nicely._
 * [SearchDocumentNavbar](Client-›-Components-›-Document-›-DocumentNavbar) <br />— _Document navbar in the context of a search._
 * [DocumentNotes](Client-›-Components-›-Document-›-DocumentNotes) <br />— _A list of notes related to a document&#x27;s path and provided by the backend_
@@ -83,6 +82,9 @@ All pages components.
 * [DocumentActions](Client-›-Components-›-DocumentActions) <br />— _A list actions to apply to a document_
 * [DocumentAttachments](Client-›-Components-›-DocumentAttachments) <br />— _A list of attachments for a document (usually, it&#x27;s child documents)_
 * [DocumentContent](Client-›-Components-›-DocumentContent) <br />— _Display a document&#x27;s extract text after applying a series of transformation with a pipeline._
+* [DocumentContentSlice](Client-›-Components-›-DocumentContentSlice) 
+* [DocumentContentSlicePlaceholder](Client-›-Components-›-DocumentContentSlicePlaceholder) 
+* [DocumentContentSlices](Client-›-Components-›-DocumentContentSlices) 
 * [DocumentGlobalSearchTermsTags](Client-›-Components-›-DocumentGlobalSearchTermsTags) <br />— _A list of search terms tags._
 * [DocumentLocalSearchInput](Client-›-Components-›-DocumentLocalSearchInput) <br />— _A form to search for terms inside the current document._
 * [DocumentSlicedName](Client-›-Components-›-DocumentSlicedName) <br />— _Display a document name in a sliced manner (to include parents)._
