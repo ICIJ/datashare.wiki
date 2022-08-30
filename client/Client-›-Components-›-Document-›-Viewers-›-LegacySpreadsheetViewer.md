@@ -6,6 +6,6 @@
 
 | Prop name | Description           | Type   | Values | Default |
 | --------- | --------------------- | ------ | ------ | ------- |
-| document  | The selected document | object | -      |         |
+| document  | The selected document | object | -      | {}      |
 
 ---
