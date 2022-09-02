@@ -42,6 +42,14 @@ datashare.replaceWidget('default-text', {
 </dd>
 </dl>
 
+## Members
+
+<dl>
+<dt><a href="#projects">projects</a> ⇒ <code>Array:String</code></dt>
+<dd><p>List all projects this user has access to.</p>
+</dd>
+</dl>
+
 <a name="Core"></a>
 
 ## Core
@@ -617,3 +625,9 @@ Replace an existing widget for a specific project
 | options.cols | <code>Number</code> |  | Number of columns to fill in the grid (from 1 to 12) |
 | [options.type] | <code>String</code> | <code>WidgetEmpty</code> | Type of the widget |
 
+<a name="projects"></a>
+
+## projects ⇒ <code>Array:String</code>
+List all projects this user has access to.
+
+**Kind**: global variable  
