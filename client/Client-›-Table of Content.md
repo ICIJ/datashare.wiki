@@ -63,10 +63,17 @@ All pages components.
 * [AppSidebar](Client-›-Components-›-AppSidebar) <br />— _The global app sidebar._
 * [BatchDownloadActions](Client-›-Components-›-BatchDownloadActions) 
 * [BatchSearchActions](Client-›-Components-›-BatchSearchActions) <br />— _A set of buttons to manage a batch search_
+* [BatchSearchClearFilters](Client-›-Components-›-BatchSearchClearFilters) 
 * [BatchSearchAction](Client-›-Components-›-BatchSearchCopyForm) <br />— _A form to copy batch search_
+* [BatchSearchFilter](Client-›-Components-›-BatchSearchFilter) 
+* [BatchSearchFilterBadge](Client-›-Components-›-BatchSearchFilterBadge) 
+* [BatchSearchFilterDate](Client-›-Components-›-BatchSearchFilterDate) 
+* [BatchSearchFilterDropdown](Client-›-Components-›-BatchSearchFilterDropdown) 
+* [BatchSearchFilterQuery](Client-›-Components-›-BatchSearchFilterQuery) 
 * [BatchSearchForm](Client-›-Components-›-BatchSearchForm) <br />— _A form to create a new batch search._
 * [BatchSearchResultsFilters](Client-›-Components-›-BatchSearchResultsFilters) <br />— _Form to filter a batch search results by query_
 * [BatchSearchStatus](Client-›-Components-›-BatchSearchStatus) <br />— _A badge to display batch search status._
+* [BatchSearchTable](Client-›-Components-›-BatchSearchTable) <br />— _This mixin provides an unified way to poll data from an arbitrary source_
 * [ContentTypeBadge](Client-›-Components-›-ContentTypeBadge) <br />— _A small badge to display content type nicely._
 * [SearchDocumentNavbar](Client-›-Components-›-Document-›-DocumentNavbar) <br />— _Document navbar in the context of a search._
 * [DocumentNotes](Client-›-Components-›-Document-›-DocumentNotes) <br />— _A list of notes related to a document&#x27;s path and provided by the backend_
@@ -117,6 +124,8 @@ All pages components.
 * [RouterLinkPopup](Client-›-Components-›-RouterLinkPopup) <br />— _A router-link that opens link in a popup._
 * [ScrollTracker](Client-›-Components-›-ScrollTracker) <br />— _An contextual link to the &quot;right&quot; scroll position._
 * [SearchBar](Client-›-Components-›-SearchBar) <br />— _The general search form._
+* [SearchBarInput](Client-›-Components-›-SearchBarInput) <br />— _The general search input group with field options._
+* [SearchBarInputDropdown](Client-›-Components-›-SearchBarInputDropdown) <br />— _The general search input dropdown._
 * [SearchDocumentNavbar](Client-›-Components-›-SearchDocumentNavbar) <br />— _Document navbar in the context of a search._
 * [SearchFormControl](Client-›-Components-›-SearchFormControl) <br />— _A search input with pill layout._
 * [SearchLayoutSelector](Client-›-Components-›-SearchLayoutSelector) <br />— _Change the search results layout (grid, list or table)._
