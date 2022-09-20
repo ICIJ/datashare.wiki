@@ -10,5 +10,6 @@
 | interactiveRoot            | Document's root should be links                                 | boolean         | -      |         |
 | activeTextTruncate         | Use the active text truncate component to truncate the content. | string\|boolean | -      | null    |
 | textTruncateRtlAttachments | Direction for text truncate.                                    | boolean         | -      |         |
+| showSubject                | Add the document subject (if present)                           | boolean         | -      |         |
 
 ---
