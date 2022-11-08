@@ -4,10 +4,11 @@
 
 ## Props
 
-| Prop name | Description                         | Type    | Values | Default |
-| --------- | ----------------------------------- | ------- | ------ | ------- |
-| v-model   | Input value<br/>`@model` true       | string  | -      |         |
-| dark      | Enable dark mode for this component | boolean | -      |         |
+| Prop name  | Description                                           | Type    | Values | Default |
+| ---------- | ----------------------------------------------------- | ------- | ------ | ------- |
+| v-model    | Input value<br/>`@model` true                         | string  | -      |         |
+| ocrWarning | Enable warning when the OCR language is not available | boolean | -      |         |
+| dark       | Enable dark mode for this component                   | boolean | -      |         |
 
 ## Events
 
