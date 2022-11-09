@@ -4,9 +4,9 @@
 
 ## Props
 
-| Prop name | Description                 | Type          | Values | Default |
-| --------- | --------------------------- | ------------- | ------ | ------- |
-| queryKeys | The batch search query keys | array         | -      | []      |
-| indices   | The batch search indices    | string\|array | -      |         |
+| Prop name | Description            | Type   | Values | Default |
+| --------- | ---------------------- | ------ | ------ | ------- |
+| uuid      | The batch search uuid  | string | -      |         |
+| index     | The batch search index | string | -      |         |
 
 ---
