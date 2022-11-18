@@ -42,6 +42,14 @@ datashare.replaceWidget('default-text', {
 </dd>
 </dl>
 
+## Members
+
+<dl>
+<dt><a href="#projects">projects</a> ⇒ <code>Array:String</code></dt>
+<dd><p>List all projects this user has access to.</p>
+</dd>
+</dl>
+
 <a name="Core"></a>
 
 ## Core
@@ -51,7 +59,7 @@ Class representing the core application with public methods for plugins.
 **Mixes**: [<code>FiltersMixin</code>](#FiltersMixin), [<code>HooksMixin</code>](#HooksMixin), [<code>PipelinesMixin</code>](#PipelinesMixin), [<code>ProjectsMixin</code>](#ProjectsMixin), [<code>WidgetsMixin</code>](#WidgetsMixin)  
 
 * [Core](#Core)
-    * [new Core(LocalVue, auth)](#new_Core_new)
+    * [new Core(LocalVue, api, mode)](#new_Core_new)
     * _instance_
         * [.ready](#Core+ready) : <code>Promise.&lt;Object&gt;</code>
         * ~~[.app](#Core+app) : [<code>Core</code>](#Core)~~
@@ -80,14 +88,15 @@ Class representing the core application with public methods for plugins.
 
 <a name="new_Core_new"></a>
 
-### new Core(LocalVue, auth)
+### new Core(LocalVue, api, mode)
 Create an application
 
 
 | Param | Type | Description |
 | --- | --- | --- |
 | LocalVue | <code>Object</code> | The Vue class to instantiate the application with. |
-| auth |  | The authentication service |
+| api |  | Datashare api interface |
+| mode |  | mode of authentication ('local' or 'server' |
 
 <a name="Core+ready"></a>
 
@@ -617,3 +626,9 @@ Replace an existing widget for a specific project
 | options.cols | <code>Number</code> |  | Number of columns to fill in the grid (from 1 to 12) |
 | [options.type] | <code>String</code> | <code>WidgetEmpty</code> | Type of the widget |
 
+<a name="projects"></a>
+
+## projects ⇒ <code>Array:String</code>
+List all projects this user has access to.
+
+**Kind**: global variable  
