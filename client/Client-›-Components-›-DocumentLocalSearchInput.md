@@ -4,13 +4,13 @@
 
 ## Props
 
-| Prop name         | Description                                                                               | Type    | Values | Default                                            |
-| ----------------- | ----------------------------------------------------------------------------------------- | ------- | ------ | -------------------------------------------------- |
-| shortkeyScope     | Name of the scope for the shortkey settings.<br/>`@default` Name of the current component | string  | -      | function() {<br/> return this.\$options.name<br/>} |
-| v-model           | An object containing a property `label` to use as search term<br/>`@model` true           | object  | -      |                                                    |
-| searchIndex       | The position of the current occurrence of the term<br/>`@default` 0                       | number  | -      | 0                                                  |
-| searchOccurrences | The total number of occurrences found in the document<br/>`@default` 0                    | number  | -      | 0                                                  |
-| loading           | Switch to loading state                                                                   | boolean | -      |                                                    |
+| Prop name              | Description                                                                               | Type    | Values | Default                                            |
+| ---------------------- | ----------------------------------------------------------------------------------------- | ------- | ------ | -------------------------------------------------- |
+| shortkeyScope          | Name of the scope for the shortkey settings.<br/>`@default` Name of the current component | string  | -      | function() {<br/> return this.\$options.name<br/>} |
+| v-model                | An object containing a property `label` to use as search term<br/>`@model` true           | object  | -      |                                                    |
+| searchIndex            | The position of the current occurrence of the term<br/>`@default` 0                       | number  | -      | 0                                                  |
+| searchOccurrences      | The total number of occurrences found in the document<br/>`@default` 0                    | number  | -      | 0                                                  |
+| searchWorkerInProgress | True if a worker is currently searching for the term                                      | boolean | -      |                                                    |
 
 ## Events
 
