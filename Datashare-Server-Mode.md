@@ -67,7 +67,7 @@ Then insert the user like this in Redis:
 
 ```
 $ redis-cli -h my.redis-server.org
-redis-server.org:6379> set foo '{"uid":"foo", "password":"fcde2b2edba56bf408601fb721fe9b5c338d10ee429ea04fae5511b68fbf8fb9", "datashare_projects":["local-datashare"]}'
+redis-server.org:6379> set foo set foo '{"uid":"foo", "password":"fcde2b2edba56bf408601fb721fe9b5c338d10ee429ea04fae5511b68fbf8fb9", "groups_by_applications":{"datashare":["local-datashare"]}}'
 ```
 
 Then you should see this popup: 
