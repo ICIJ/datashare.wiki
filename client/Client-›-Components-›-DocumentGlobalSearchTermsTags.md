@@ -4,9 +4,10 @@
 
 ## Props
 
-| Prop name | Description           | Type   | Values | Default |
-| --------- | --------------------- | ------ | ------ | ------- |
-| document  | The selected document | object | -      |         |
+| Prop name      | Description                              | Type   | Values | Default |
+| -------------- | ---------------------------------------- | ------ | ------ | ------- |
+| document       | The selected document                    | object | -      |         |
+| targetLanguage | The language to translate the content to | string | -      | null    |
 
 ## Events
 

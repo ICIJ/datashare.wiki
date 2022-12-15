@@ -24,13 +24,13 @@
 
 ## Events
 
-| Event name          | Properties                               | Description                                                  |
-| ------------------- | ---------------------------------------- | ------------------------------------------------------------ |
-| update:modelQuery   |                                          |
-| async-search        | **<anonymous1>** `undefined` - undefined | Triggered when user starts to search in the filter values.   |
-| aggregate           |                                          | Triggered when a filter received instruction to be load data |
-| reset-filter-values | **<anonymous1>** `undefined` - undefined |
-| add-filter-values   | **<anonymous1>** `undefined` - undefined |
+| Event name          | Properties                                     | Description                                                  |
+| ------------------- | ---------------------------------------------- | ------------------------------------------------------------ |
+| update:modelQuery   |                                                |
+| async-search        | **&lt;anonymous1&gt;** `undefined` - undefined | Triggered when user starts to search in the filter values.   |
+| aggregate           |                                                | Triggered when a filter received instruction to be load data |
+| reset-filter-values | **&lt;anonymous1&gt;** `undefined` - undefined |
+| add-filter-values   | **&lt;anonymous1&gt;** `undefined` - undefined |
 
 ## Slots
 

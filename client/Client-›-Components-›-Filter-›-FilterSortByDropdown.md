@@ -2,11 +2,11 @@
 
 ## Props
 
-| Prop name     | Description | Type   | Values | Default                             |
-| ------------- | ----------- | ------ | ------ | ----------------------------------- |
-| v-model       |             | string | -      | '\_count'                           |
-| sortByOrder   |             | string | -      | 'desc'                              |
-| sortByOptions |             | array  | -      | () => settings.filter.sortByOptions |
+| Prop name     | Description | Type   | Values | Default                                |
+| ------------- | ----------- | ------ | ------ | -------------------------------------- |
+| v-model       |             | string | -      | '\_count'                              |
+| sortByOrder   |             | string | -      | 'desc'                                 |
+| sortByOptions |             | array  | -      | () =&gt; settings.filter.sortByOptions |
 
 ## Events
 

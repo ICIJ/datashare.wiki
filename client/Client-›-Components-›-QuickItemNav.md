@@ -5,13 +5,13 @@
 
 ## Props
 
-| Prop name       | Description                                                                               | Type    | Values | Default        |
-| --------------- | ----------------------------------------------------------------------------------------- | ------- | ------ | -------------- |
-| shortkeyScope   | Name of the scope for the shortkey settings.<br/>`@default` Name of the current component | string  | -      | 'QuickItemNav' |
-| v-model         | The index of the current item.                                                            | number  | -      | 0              |
-| totalItems      | The total number of items in the list.                                                    | number  | -      | 0              |
-| hasNextItem     | Enable the "next" button explicitely (regardless of the current `index`).                 | boolean | -      | null           |
-| hasPreviousItem | Enable the "preview" button explicitely (regardless of the current `index`).              | boolean | -      | null           |
+| Prop name       | Description                                                                                     | Type    | Values | Default        |
+| --------------- | ----------------------------------------------------------------------------------------------- | ------- | ------ | -------------- |
+| shortkeyScope   | Name of the scope for the shortkey settings.&lt;br/&gt;`@default` Name of the current component | string  | -      | 'QuickItemNav' |
+| v-model         | The index of the current item.                                                                  | number  | -      | 0              |
+| totalItems      | The total number of items in the list.                                                          | number  | -      | 0              |
+| hasNextItem     | Enable the "next" button explicitely (regardless of the current `index`).                       | boolean | -      | null           |
+| hasPreviousItem | Enable the "preview" button explicitely (regardless of the current `index`).                    | boolean | -      | null           |
 
 ## Events
 
