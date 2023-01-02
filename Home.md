@@ -1,4 +1,4 @@
-![Datashare: Better analyze information, in all its forms](images/datashare.png)
+![Datashare: Better analyze information, in all its forms](//i.imgur.com/9SPU1x2.png)
 
 <p align="center">
 <a href="https://datashare-demo.icij.org">Demo</a> |
