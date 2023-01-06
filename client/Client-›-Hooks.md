@@ -15,7 +15,7 @@ define new Vue Component.
 | [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L109) | `app-sidebar.guides:before` |
 | [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L157) | `app-sidebar.guides:after` |
 | [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L158) | `app-sidebar.locales:before` |
-| [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L180) | `app-sidebar.locales:after` |
+| [src/components/AppSidebar.vue](Client-›-Components-›-AppSidebar) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/AppSidebar.vue#L198) | `app-sidebar.locales:after` |
 | [src/components/DocumentContent.vue](Client-›-Components-›-DocumentContent) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/DocumentContent.vue#L321) | `document.content:before` |
 | [src/components/DocumentContent.vue](Client-›-Components-›-DocumentContent) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/DocumentContent.vue#L323) | `document.content.toolbox:before` |
 | [src/components/DocumentContent.vue](Client-›-Components-›-DocumentContent) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/components/DocumentContent.vue#L336) | `document.content.toolbox:after` |
