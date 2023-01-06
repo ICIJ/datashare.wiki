@@ -4,13 +4,12 @@
 
 ## Props
 
-| Prop name        | Description                            | Type    | Values           | Default                                          |
-| ---------------- | -------------------------------------- | ------- | ---------------- | ------------------------------------------------ |
-| animated         | Animate the focus on the search input. | boolean | -                |                                                  |
-| placeholder      | Placeholder in the search bar.         | string  | -                | function () { this.\$t('search.placeholder') }   |
-| settings         | Display the shortcuts button.          | boolean | -                |                                                  |
-| fieldOptions     | Search field configuration dictionary. | array   | -                | settings.searchFields.map(field =&gt; field.key) |
-| fieldOptionsPath | Field option translation path          | array   | -                | ['search', 'field']                              |
-| size             | Search input size                      | string  | `sm`, `md`, `lg` | 'md'                                             |
+| Prop name    | Description                            | Type    | Values           | Default                                          |
+| ------------ | -------------------------------------- | ------- | ---------------- | ------------------------------------------------ |
+| tips         | Show search suggestions.               | boolean | -                |                                                  |
+| animated     | Animate the focus on the search input. | boolean | -                |                                                  |
+| settings     | Display the shortcuts button.          | boolean | -                |                                                  |
+| fieldOptions | Search field configuration dictionary. | array   | -                | settings.searchFields.map(field =&gt; field.key) |
+| size         | Search input size                      | string  | `sm`, `md`, `lg` | 'md'                                             |
 
 ---
