@@ -6,6 +6,6 @@
 
 | Prop name   | Description                | Type   | Values | Default |
 | ----------- | -------------------------- | ------ | ------ | ------- |
-| batchSearch | The batch search meta data | object | -      |         |
+| batchSearch | The batch search meta data | object | -      | {}      |
 
 ---
