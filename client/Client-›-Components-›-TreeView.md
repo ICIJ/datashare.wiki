@@ -4,22 +4,22 @@
 
 ## Props
 
-| Prop name                | Description                                                                                  | Type    | Values | Default             |
-| ------------------------ | -------------------------------------------------------------------------------------------- | ------- | ------ | ------------------- |
-| v-model                  | List directories from this path.&lt;br/&gt;`@model` true                                     | string  | -      |                     |
-| projects                 | The ES indices                                                                               | array   | -      | ['local-datashare'] |
-| selectedPaths            | A list of selected paths                                                                     | array   | -      | []                  |
-| selectable               | Either or not paths can be selected                                                          | boolean | -      | false               |
-| count                    | Show the number of documents by directory.                                                   | boolean | -      | false               |
-| size                     | Show the size of documents by directory.                                                     | boolean | -      | false               |
-| noHeader                 | Deactivate the header (including breadcrumb and total)                                       | boolean | -      | false               |
-| noBars                   | Deactivate the bar chart bellow each folder                                                  | boolean | -      | false               |
-| compact                  | Display the tree view in compact mode                                                        | boolean | -      | false               |
-| preBodyBuild             | Function to apply to the elasticsearch body before it's build                                | func    | -      | identity            |
-| infiniteScroll           | Either or not results should be loaded on scroll                                             | boolean | -      | true                |
-| sortBy                   | Key to sort the directories                                                                  | string  | -      | 'contentLength'     |
-| sortByOrder              | Order to sort by (asc or desc)                                                               | string  | -      | 'desc'              |
-| includeChildrenDocuments | If the true, the document count and size of each directory will include<br/>child documents. | boolean | -      |                     |
+| Prop name                | Description                                                                                  | Type    | Values | Default           |
+| ------------------------ | -------------------------------------------------------------------------------------------- | ------- | ------ | ----------------- |
+| v-model                  | List directories from this path.&lt;br/&gt;`@model` true                                     | string  | -      |                   |
+| project                  | The ES index                                                                                 | string  | -      | 'local-datashare' |
+| selectedPaths            | A list of selected paths                                                                     | array   | -      | []                |
+| selectable               | Either or not paths can be selected                                                          | boolean | -      | false             |
+| count                    | Show the number of documents by directory.                                                   | boolean | -      | false             |
+| size                     | Show the size of documents by directory.                                                     | boolean | -      | false             |
+| noHeader                 | Deactivate the header (including breadcrumb and total)                                       | boolean | -      | false             |
+| noBars                   | Deactivate the bar chart bellow each folder                                                  | boolean | -      | false             |
+| compact                  | Display the tree view in compact mode                                                        | boolean | -      | false             |
+| preBodyBuild             | Function to apply to the elasticsearch body before it's build                                | func    | -      | identity          |
+| infiniteScroll           | Either or not results should be loaded on scroll                                             | boolean | -      | true              |
+| sortBy                   | Key to sort the directories                                                                  | string  | -      | 'contentLength'   |
+| sortByOrder              | Order to sort by (asc or desc)                                                               | string  | -      | 'desc'            |
+| includeChildrenDocuments | If the true, the document count and size of each directory will include<br/>child documents. | boolean | -      |                   |
 
 ## Events
 

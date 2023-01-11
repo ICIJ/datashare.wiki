@@ -4,9 +4,9 @@
 
 ## Props
 
-| Prop name | Description                      | Type          | Values | Default |
-| --------- | -------------------------------- | ------------- | ------ | ------- |
-| indices   | The indices of the current item. | string\|array | -      |         |
+| Prop name | Description                    | Type   | Values | Default |
+| --------- | ------------------------------ | ------ | ------ | ------- |
+| index     | The index of the current item. | string | -      |         |
 
 ## Events
 
