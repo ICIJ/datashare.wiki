@@ -50,5 +50,5 @@ define new Vue Component.
 | [src/pages/Landing.vue](Client-›-Pages-›-Landing) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/Landing.vue#L22) | `landing.form:after` |
 | [src/pages/Search.vue](Client-›-Pages-›-Search) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/Search.vue#L3) | `search:before` |
 | [src/pages/Search.vue](Client-›-Pages-›-Search) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/Search.vue#L21) | `search.body:before` |
-| [src/pages/Search.vue](Client-›-Pages-›-Search) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/Search.vue#L54) | `search.body:after` |
-| [src/pages/Search.vue](Client-›-Pages-›-Search) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/Search.vue#L56) | `search:after` |
+| [src/pages/Search.vue](Client-›-Pages-›-Search) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/Search.vue#L48) | `search.body:after` |
+| [src/pages/Search.vue](Client-›-Pages-›-Search) — [source](https://github.com/ICIJ/datashare-client/blob/master/src/pages/Search.vue#L50) | `search:after` |
