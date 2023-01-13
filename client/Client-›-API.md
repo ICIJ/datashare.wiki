@@ -31,6 +31,9 @@ datashare.replaceWidget('default-text', {
 <dt><a href="#HooksMixin">HooksMixin</a></dt>
 <dd><p>Mixin class extending the core to add helpers for hooks.</p>
 </dd>
+<dt><a href="#I18nMixin">I18nMixin</a></dt>
+<dd><p>Mixin class extending the core to add helpers for i18n.</p>
+</dd>
 <dt><a href="#PipelinesMixin">PipelinesMixin</a></dt>
 <dd><p>Mixin class extending the core to add helpers for pipelines.</p>
 </dd>
@@ -56,7 +59,7 @@ datashare.replaceWidget('default-text', {
 Class representing the core application with public methods for plugins.
 
 **Kind**: global class  
-**Mixes**: [<code>FiltersMixin</code>](#FiltersMixin), [<code>HooksMixin</code>](#HooksMixin), [<code>PipelinesMixin</code>](#PipelinesMixin), [<code>ProjectsMixin</code>](#ProjectsMixin), [<code>WidgetsMixin</code>](#WidgetsMixin)  
+**Mixes**: [<code>FiltersMixin</code>](#FiltersMixin), [<code>HooksMixin</code>](#HooksMixin), [<code>I18nMixin</code>](#I18nMixin), [<code>PipelinesMixin</code>](#PipelinesMixin), [<code>ProjectsMixin</code>](#ProjectsMixin), [<code>WidgetsMixin</code>](#WidgetsMixin)  
 
 * [Core](#Core)
     * [new Core(LocalVue, api, mode)](#new_Core_new)
@@ -422,6 +425,60 @@ Register a hook for a specific project
 | options.target | <code>String</code> | Target of the hook |
 | options.order | <code>Number</code> | Priority of the hook |
 | options.definition | <code>Object</code> | Options to pass to the hook constructor |
+
+<a name="I18nMixin"></a>
+
+## I18nMixin
+Mixin class extending the core to add helpers for i18n.
+
+**Kind**: global mixin  
+
+* [I18nMixin](#I18nMixin)
+    * [.initializeI18n()](#I18nMixin+initializeI18n) ⇒ <code>Promise</code>
+    * [.setI18nLocale(locale)](#I18nMixin+setI18nLocale) ⇒ <code>String</code>
+    * [.hasI18Locale(locale)](#I18nMixin+hasI18Locale) ⇒ <code>Boolean</code>
+    * [.loadI18Locale(locale)](#I18nMixin+loadI18Locale) ⇒ <code>Promise</code>
+
+<a name="I18nMixin+initializeI18n"></a>
+
+### datashare.initializeI18n() ⇒ <code>Promise</code>
+Initialize i18N using the local storage and load
+the necessary locale's messages
+
+**Kind**: instance method of [<code>I18nMixin</code>](#I18nMixin)  
+<a name="I18nMixin+setI18nLocale"></a>
+
+### datashare.setI18nLocale(locale) ⇒ <code>String</code>
+Set the active locale both in local stoage and VueI18n.
+
+**Kind**: instance method of [<code>I18nMixin</code>](#I18nMixin)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| locale | <code>String</code> | Key of the local (fr, de, en, ja, ...) |
+
+<a name="I18nMixin+hasI18Locale"></a>
+
+### datashare.hasI18Locale(locale) ⇒ <code>Boolean</code>
+Check the given locale storage was loaded.
+
+**Kind**: instance method of [<code>I18nMixin</code>](#I18nMixin)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| locale | <code>String</code> | Key of the local (fr, de, en, ja, ...) |
+
+<a name="I18nMixin+loadI18Locale"></a>
+
+### datashare.loadI18Locale(locale) ⇒ <code>Promise</code>
+Load i18n messages for the given locale (if needed)
+and set it as the current locale.
+
+**Kind**: instance method of [<code>I18nMixin</code>](#I18nMixin)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| locale | <code>String</code> | Key of the local (fr, de, en, ja, ...) |
 
 <a name="PipelinesMixin"></a>
 
