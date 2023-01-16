@@ -80,12 +80,14 @@ All pages components.
 * [DocumentTabExtractedText](Client-›-Components-›-Document-›-DocumentTabExtractedText) <br />— _A panel displaying the extracted text of a document._
 * [DocumentTabNamedEntities](Client-›-Components-›-Document-›-DocumentTabNamedEntities) <br />— _A panel to navigate through the named entities of a document_
 * [DocumentTabPreview](Client-›-Components-›-Document-›-DocumentTabPreview) <br />— _A panel displaying a preview for a document._
+* [AudioViewer](Client-›-Components-›-Document-›-Viewers-›-AudioViewer) <br />— _Display a preview video of the document._
 * [ImageViewer](Client-›-Components-›-Document-›-Viewers-›-ImageViewer) <br />— _Display a preview image of the document._
 * [JsonViewer](Client-›-Components-›-Document-›-Viewers-›-JsonViewer) <br />— _Display an interactive preview of JSON for a document._
 * [LegacySpreadsheetViewer](Client-›-Components-›-Document-›-Viewers-›-LegacySpreadsheetViewer) <br />— _Display a legacy preview of spreadsheet for a document, using the XLXS library._
 * [PaginatedViewer](Client-›-Components-›-Document-›-Viewers-›-PaginatedViewer) <br />— _Display a paginated preview of a document using the preview server._
 * [SpreadsheetViewer](Client-›-Components-›-Document-›-Viewers-›-SpreadsheetViewer) <br />— _Display a spreadsheet preview of a document_
 * [TiffViewer](Client-›-Components-›-Document-›-Viewers-›-TiffViewer) <br />— _Display a Tiff preview of a document_
+* [VideoViewer](Client-›-Components-›-Document-›-Viewers-›-VideoViewer) <br />— _Display a preview video of the document._
 * [DocumentActions](Client-›-Components-›-DocumentActions) <br />— _A list actions to apply to a document_
 * [DocumentAttachments](Client-›-Components-›-DocumentAttachments) <br />— _A list of attachments for a document (usually, it&#x27;s child documents)_
 * [DocumentContent](Client-›-Components-›-DocumentContent) <br />— _Display a document&#x27;s extract text after applying a series of transformation with a pipeline._
