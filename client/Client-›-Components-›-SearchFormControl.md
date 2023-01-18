@@ -15,6 +15,7 @@
 | autofocus       | Set the autofocus on the search bar on load                                                | boolean        | -      | true    |
 | rounded         | Round the border of the input                                                              | boolean        | -      | true    |
 | loading         | Change the state of the input to "loading" (with a spinner)                                | boolean        | -      | false   |
+| dark            | Display the input and button on a dark background                                          | boolean        | -      | false   |
 
 ## Events
 
