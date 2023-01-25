@@ -14,6 +14,5 @@
 | Event name | Properties | Description |
 | ---------- | ---------- | ----------- |
 | input      |            |
-| ocr-error  |            |
 
 ---

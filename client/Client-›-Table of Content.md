@@ -106,6 +106,7 @@ All pages components.
 * [EmailString](Client-›-Components-›-EmailString) <br />— _Rich email display with shortcuts to the global search._
 * [Extensions](Client-›-Components-›-Extensions) <br />— _A list of available extensions._
 * [ExtractingForm](Client-›-Components-›-ExtractingForm) <br />— _A form to start indexing documents in the data directory._
+* [ExtractingFormOcrControl](Client-›-Components-›-ExtractingFormOcrControl) <br />— _A form-control to select the extracting language._
 * [ExtractingLanguageFormControl](Client-›-Components-›-ExtractingLanguageFormControl) <br />— _A form-control to select the extracting language._
 * [FiltersPanel](Client-›-Components-›-FiltersPanel) <br />— _A panel displaying all registered filters._
 * [FindNamedEntitiesForm](Client-›-Components-›-FindNamedEntitiesForm) <br />— _A form to start indexing named entities in indexed documents._
