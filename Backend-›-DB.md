@@ -47,8 +47,8 @@ query_number|integer|not null|
 query|text|not null|
 query_results|integer||0
 ### Constraints and Indexes
-*     "batch_search_query_search_id" btree (search_uuid)
 *     "idx_query_result_batch_unique" UNIQUE, btree (search_uuid, query)
+*     "batch_search_query_search_id" btree (search_uuid)
 # batch_search_result
 Column | Type | Nullable | Default
 --- | --- | --- | --- 
@@ -97,10 +97,10 @@ prj_id|character varying(96)||
 user_id|character varying(255)||
 creation_date|timestamp without time zone|not null|'1970-01-01 00:00:00'::timestamp without time zone
 ### Constraints and Indexes
+*     "idx_document_tag_unique" UNIQUE, btree (doc_id, label)
 *     "document_tag_doc_id" btree (doc_id)
 *     "document_tag_label" btree (label)
 *     "document_tag_project_id" btree (prj_id)
-*     "idx_document_tag_unique" UNIQUE, btree (doc_id, label)
 # document_user_recommendation
 Column | Type | Nullable | Default
 --- | --- | --- | --- 
@@ -108,10 +108,10 @@ doc_id|character varying(96)|not null|
 user_id|character varying(96)|not null|
 prj_id|character varying(96)||
 ### Constraints and Indexes
+*     "idx_document_mark_read_unique" UNIQUE, btree (doc_id, user_id, prj_id)
 *     "document_user_mark_read_doc_id" btree (doc_id)
 *     "document_user_mark_read_project_id" btree (prj_id)
 *     "document_user_mark_read_user_id" btree (user_id)
-*     "idx_document_mark_read_unique" UNIQUE, btree (doc_id, user_id, prj_id)
 # document_user_star
 Column | Type | Nullable | Default
 --- | --- | --- | --- 
@@ -119,10 +119,10 @@ doc_id|character varying(96)|not null|
 user_id|character varying(96)|not null|
 prj_id|character varying(96)||
 ### Constraints and Indexes
+*     "idx_document_star_unique" UNIQUE, btree (doc_id, user_id, prj_id)
 *     "document_user_star_doc_id" btree (doc_id)
 *     "document_user_star_project_id" btree (prj_id)
 *     "document_user_star_user_id" btree (user_id)
-*     "idx_document_star_unique" UNIQUE, btree (doc_id, user_id, prj_id)
 # named_entity
 Column | Type | Nullable | Default
 --- | --- | --- | --- 
