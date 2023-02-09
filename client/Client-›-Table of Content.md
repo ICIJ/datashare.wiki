@@ -36,7 +36,7 @@ All pages components.
 
 * [App](Client-›-Pages-›-App) 
 * [BatchDownload](Client-›-Pages-›-BatchDownload) <br />— _This mixin provides an unified way to poll data from an arbitrary source_
-* [BatchSearches](Client-›-Pages-›-BatchSearch) <br />— _This mixin provides an unified way to poll data from an arbitrary source_
+* [BatchSearches](Client-›-Pages-›-BatchSearch) 
 * [BatchSearchResults](Client-›-Pages-›-BatchSearchResults) <br />— _This page will list all the results of a batch search._
 * [DocumentModal](Client-›-Pages-›-DocumentModal) 
 * [DocumentStandalone](Client-›-Pages-›-DocumentStandalone) 
