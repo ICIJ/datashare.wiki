@@ -1,4 +1,4 @@
-# BatchSearchFilterDropdown
+# ColumnFilterDropdown
 
 ## Props
 

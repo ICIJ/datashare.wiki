@@ -1,4 +1,4 @@
-# BatchSearchFilter
+# ColumnFilter
 
 ## Props
 

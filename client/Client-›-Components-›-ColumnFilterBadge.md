@@ -1,4 +1,4 @@
-# BatchSearchFilterBadge
+# ColumnFilterBadge
 
 ## Props
 

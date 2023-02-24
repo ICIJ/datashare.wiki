@@ -50,7 +50,7 @@ All pages components.
 * [Settings](Client-›-Pages-›-Settings) 
 * [Tasks](Client-›-Pages-›-Tasks) 
 * [UserHistory](Client-›-Pages-›-UserHistory) 
-* [UserHistorySaveSearchForm](Client-›-Pages-›-UserHistoryDocument) 
+* [UserHistoryDocument](Client-›-Pages-›-UserHistoryDocument) 
 * [UserHistorySearch](Client-›-Pages-›-UserHistorySearch) 
 
 ## Others
@@ -64,15 +64,15 @@ All pages components.
 * [BatchSearchActions](Client-›-Components-›-BatchSearchActions) <br />— _A set of buttons to manage a batch search_
 * [BatchSearchClearFilters](Client-›-Components-›-BatchSearchClearFilters) 
 * [BatchSearchAction](Client-›-Components-›-BatchSearchCopyForm) <br />— _A form to copy batch search_
-* [BatchSearchFilter](Client-›-Components-›-BatchSearchFilter) 
-* [BatchSearchFilterBadge](Client-›-Components-›-BatchSearchFilterBadge) 
 * [BatchSearchFilterDate](Client-›-Components-›-BatchSearchFilterDate) 
-* [BatchSearchFilterDropdown](Client-›-Components-›-BatchSearchFilterDropdown) 
 * [BatchSearchFilterQuery](Client-›-Components-›-BatchSearchFilterQuery) 
 * [BatchSearchForm](Client-›-Components-›-BatchSearchForm) <br />— _A form to create a new batch search._
 * [BatchSearchResultsFilters](Client-›-Components-›-BatchSearchResultsFilters) <br />— _Form to filter a batch search results by query_
 * [BatchSearchStatus](Client-›-Components-›-BatchSearchStatus) <br />— _A badge to display batch search status._
 * [BatchSearchTable](Client-›-Components-›-BatchSearchTable) <br />— _This mixin provides an unified way to poll data from an arbitrary source_
+* [ColumnFilter](Client-›-Components-›-ColumnFilter) 
+* [ColumnFilterBadge](Client-›-Components-›-ColumnFilterBadge) 
+* [ColumnFilterDropdown](Client-›-Components-›-ColumnFilterDropdown) 
 * [ContentTypeBadge](Client-›-Components-›-ContentTypeBadge) <br />— _A small badge to display content type nicely._
 * [SearchDocumentNavbar](Client-›-Components-›-Document-›-DocumentNavbar) <br />— _Document navbar in the context of a search._
 * [DocumentNotes](Client-›-Components-›-Document-›-DocumentNotes) <br />— _A list of notes related to a document&#x27;s path and provided by the backend_
