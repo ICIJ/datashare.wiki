@@ -6,7 +6,7 @@
 
 | Prop name                | Description                                                                                  | Type    | Values | Default             |
 | ------------------------ | -------------------------------------------------------------------------------------------- | ------- | ------ | ------------------- |
-| v-model                  | List directories from this path.&lt;br/&gt;`@model` true                                     | string  | -      |                     |
+| v-model                  | List directories from this path.<br/>`@model` true                                           | string  | -      |                     |
 | projects                 | The ES indices                                                                               | array   | -      | ['local-datashare'] |
 | selectedPaths            | A list of selected paths                                                                     | array   | -      | []                  |
 | selectable               | Either or not paths can be selected                                                          | boolean | -      | false               |

@@ -6,7 +6,7 @@
 
 | Prop name | Description                         | Type    | Values | Default |
 | --------- | ----------------------------------- | ------- | ------ | ------- |
-| v-model   | Input value&lt;br/&gt;`@model` true | string  | -      |         |
+| v-model   | Input value<br/>`@model` true       | string  | -      |         |
 | dark      | Enable dark mode for this component | boolean | -      |         |
 
 ## Events

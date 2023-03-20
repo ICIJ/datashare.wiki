@@ -4,8 +4,8 @@
 
 ## Props
 
-| Prop name | Description                         | Type   | Values | Default |
-| --------- | ----------------------------------- | ------ | ------ | ------- |
-| v-model   | Input value&lt;br/&gt;`@model` true | string | -      |         |
+| Prop name | Description                   | Type   | Values | Default |
+| --------- | ----------------------------- | ------ | ------ | ------- |
+| v-model   | Input value<br/>`@model` true | string | -      |         |
 
 ---
