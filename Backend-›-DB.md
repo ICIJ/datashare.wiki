@@ -154,6 +154,13 @@ Column | Type | Nullable | Default
 id|character varying(255)|not null|
 path|character varying(4096)||
 allow_from_mask|character varying(64)||
+label|character varying(255)||
+publisher_name|character varying(255)||''::character varying
+maintainer_name|character varying(255)||''::character varying
+source_url|character varying(2048)||''::character varying
+logo_url|character varying(2048)||''::character varying
+creation_date|timestamp without time zone||now()
+update_date|timestamp without time zone||now()
 ### Constraints and Indexes
 *     "project_pkey" PRIMARY KEY, btree (id)
 # user_history
