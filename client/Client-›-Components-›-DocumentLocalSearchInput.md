@@ -11,6 +11,7 @@
 | searchIndex       | The position of the current occurrence of the term<br/>`@default` 0                       | number  | -      | 0                                                 |
 | searchOccurrences | The total number of occurrences found in the document<br/>`@default` 0                    | number  | -      | 0                                                 |
 | loading           | Switch to loading state                                                                   | boolean | -      |                                                   |
+| disabled          | Disable input                                                                             | boolean | -      |                                                   |
 
 ## Events
 

@@ -1,4 +1,4 @@
-# SearchDocumentNavbar
+# DocumentNavbar
 
 > Document navbar in the context of a search.
 
