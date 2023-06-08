@@ -1,11 +1,11 @@
 # Datashare
 
-* [Home](https://github.com/ICIJ/datashare/wiki)
+* [Documetation](https://icij.gitbook.io/datashare/)
 * [Download](https://datashare.icij.org)
 * [ADR](https://github.com/ICIJ/datashare/wiki/ADR-%E2%80%BA-Table-of-Content)
-* [Help](https://github.com/ICIJ/datashare/wiki/Datashare-Support)
+* [Help](https://icij.gitbook.io/datashare/ask-for-help)
 
-## Customize
+## Customize (Legacy)
 
 * [Plugins](https://github.com/ICIJ/datashare/wiki/Client-%E2%80%BA-Plugins)
 * [Extensions](https://github.com/ICIJ/datashare/wiki/Backend-%E2%80%BA-Extensions)
