@@ -140,6 +140,7 @@ All pages components.
 * [SearchResultsTable](Client-›-Components-›-SearchResultsTable) <br />— _Display search results as table._
 * [ServerSettings](Client-›-Components-›-ServerSettings) <br />— _A list of settings for the backend (only available in local mode)._
 * [ShortkeysModal](Client-›-Components-›-ShortkeysModal) <br />— _A button to display global shortcuts in a modal._
+* [TaskItemStatus](Client-›-Components-›-TaskItemStatus) <br />— _A badge to display batch search status._
 * [TasksList](Client-›-Components-›-TasksList) 
 * [TreeBreadcrumb](Client-›-Components-›-TreeBreadcrumb) <br />— _A clickable path breadcrumb._
 * [TreeView](Client-›-Components-›-TreeView) <br />— _A view listing directories from a specific path._
