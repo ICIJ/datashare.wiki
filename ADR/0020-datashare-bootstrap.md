@@ -25,7 +25,7 @@ Datashare will create a children injector for CLI extensions and pass it to an i
 In a near future we will refactor the CLI:
 
 - to use multi-command cli mode
-- to separate intrinsic and extrinsic application parameters
+- to separate intrinsic (named as Config in the above chart) and extrinsic application parameters (named as App command parameters in the above chart)
 
 [[/images/adr20/app_and_config.png]]
 
