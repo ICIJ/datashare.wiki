@@ -1,4 +1,4 @@
-# 1. Record architecture decisions
+# 20. Datashare bootstrap process and CLI extensions
 
 Date: 2023-10-24
 
@@ -8,12 +8,27 @@ Accepted
 
 ## Context
 
-We need to record the architectural decisions made on this project.
+For now Datashare initialization process is:
+
+- reading command line arguments and passing them to `DatashareCli` that returns properties.
+- calling apps (`CliApp`, `WebApp`, `BatchApp`...) start method accordingly to the CLI `--mode` option
+- each app is creating its mode with `CommonMode.create(properties)` and doing its own init process
+
+![UML diagrams](images/adr20/datashare_bootstrap.drawio.png)
+
+For complex CLI extensions, it would be convenient to use dependency injection and specifically services that are defined in the app. As the injector is in `CommonMode` it is not possible.
 
 ## Decision
 
-We will use Architecture Decision Records, as [described by Michael Nygard](http://thinkrelevance.com/blog/2011/11/15/documenting-architecture-decisions).
+Datashare will create a children injector for CLI extensions and pass it to an init method.
+
+In a near future we will refactor the CLI:
+
+- to use multi-command cli mode
+- to separate intrinsic and extrinsic application parameters
+
+![bootstrap diagram](images/adr20/app_and_config.png)
 
 ## Consequences
 
-See Michael Nygard's article, linked above. For a lightweight ADR toolset, see Nat Pryce's [adr-tools](https://github.com/npryce/adr-tools).
+It will impact the `datashare-cli` module and `datashare-app`.
