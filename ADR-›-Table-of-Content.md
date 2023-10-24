@@ -2,7 +2,7 @@ generated with [adr-tool](https://github.com/npryce/adr-tools) : `adr generate t
 
 # Architecture Decision Records
 
-* [2. Use Elasticsearch as index](ADR/0002-use-elasticsearch-as-index.md)
+* [2. Use Elasticsearch as index](ADR/0002-use-elasticsearch-as-index)
 * [3. Use java as backend language](ADR/0003-use-java-as-backend-language.md)
 * [4. Use VueJS/Bootstrap as frontend](ADR/0004-use-vuejs-bootstrap-as-frontend.md)
 * [5. Integrate ICIJ extract java library as backend library](ADR/0005-integrate-extract-as-backend-library.md)
