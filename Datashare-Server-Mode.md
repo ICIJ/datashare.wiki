@@ -70,6 +70,13 @@ $ redis-cli -h my.redis-server.org
 redis-server.org:6379> set foo '{"uid":"foo", "password":"fcde2b2edba56bf408601fb721fe9b5c338d10ee429ea04fae5511b68fbf8fb9", "groups_by_applications":{"datashare":["local-datashare"]}}'
 ```
 
+If you use other indices, you'll have to include them in the `group_by_applications`, but `local-datashare` should remain. For exammple if you use `myindex`:
+
+```
+$ redis-cli -h my.redis-server.org
+redis-server.org:6379> set foo '{"uid":"foo", "password":"fcde2b2edba56bf408601fb721fe9b5c338d10ee429ea04fae5511b68fbf8fb9", "groups_by_applications":{"datashare":["myindex","local-datashare"]}}'
+```
+
 Then you should see this popup: 
 
 ![oauth](https://i.imgur.com/qec6c2k.jpg)
