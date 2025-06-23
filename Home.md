@@ -1,4 +1,4 @@
-![Datashare: Better analyze information, in all its forms](https://i.imgur.com/9SPU1x2.png)
+![Datashare: find stories in any files](https://github.com/user-attachments/assets/e02069e3-e819-4bd2-9063-a8ac1b59adaa)
 
 <p align="center">
 <a href="https://datashare-demo.icij.org">Demo</a> |
